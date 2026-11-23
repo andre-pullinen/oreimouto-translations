@@ -310,6 +310,9 @@ NOVEL_TOAST_QSAVE_EMPTY,Быстрое сохранение отсутствуе
 NOVEL_AUTOSAVE_BG_REASON,Фоновый режим
 NOVEL_AUTOSAVE_CLOSE_REASON,Выход из игры
 COLLECTION_PROMPT_TABS,Вкладки
+COLLECTION_PROMPT_DISC,Сменить диск
+COLLECTION_PROMPT_FILTER,Фильтр
+COLLECTION_PROMPT_LOOP,Повтор
 CG_MODAL_DEFAULT_TITLE,Название события
 CG_VARIANT_FORMAT,Вариант %d / %d
 CG_COMM_BTN,Комм. %d
@@ -410,8 +413,12 @@ ACTION_UI_TAB_NEXT_TITLE,Следующая вкладка
 ACTION_UI_TAB_NEXT_DESC,Переключение на следующую категорию или страницу
 ACTION_UI_FOCUS_NEXT_TITLE,Следующий элемент / Фокус
 ACTION_UI_FOCUS_NEXT_DESC,Переключение фокуса или выбор следующего элемента
-ACTION_UI_RESET_TITLE,Сброс к стандарту
-ACTION_UI_RESET_DESC,Сброс настроек или параметров к исходным
+ACTION_UI_SECONDARY_TITLE,Дополнительное действие
+ACTION_UI_SECONDARY_DESC,"Смена фильтра, повтор трека или скрытие интерфейса в CG"
+ACTION_UI_SWITCH_DISC_TITLE,Смена диска
+ACTION_UI_SWITCH_DISC_DESC,Переключение между Диском 1 и Диском 2 в Коллекции
+ACTION_UI_PLAY_PAUSE_TITLE,Воспроизведение / Пауза
+ACTION_UI_PLAY_PAUSE_DESC,Переключение воспроизведения в музыкальном плеере Коллекции
 ACTION_UI_INSTALLER_TITLE,Установщик ресурсов
 ACTION_UI_INSTALLER_DESC,Открыть экран установки и проверки игровых ресурсов
 ACTION_UI_HEROINE_TITLE,Смена героини
@@ -955,3 +962,20 @@ COND_D2_SENA_BRANCH,Выбрана ветка рута Сэны #%d
 COND_AFFECTION_CMP,Симпатия %s %s %d
 COND_INACTIVE_FORMAT,%s (не выполнено)
 COND_GENERIC_CMP,%s %s %d
+SETTINGS_REBIND_SWAPPED,Поменяно местами с «%s»
+SETTINGS_HEADER_GAMEPAD,Геймпад
+SETTINGS_GAMEPAD_LAYOUT_TITLE,Кнопка подтверждения
+SETTINGS_GAMEPAD_LAYOUT_DESC,"Кнопка подтверждения на геймпаде (Авто: правая на Switch, нижняя на PlayStation/Xbox)"
+SETTINGS_GAMEPAD_LAYOUT_AUTO,Авто
+SETTINGS_GAMEPAD_LAYOUT_SOUTH,Нижняя
+SETTINGS_GAMEPAD_LAYOUT_EAST,Правая
+SETTINGS_GAMEPAD_DEADZONE_TITLE,Мёртвая зона стика
+SETTINGS_GAMEPAD_DEADZONE_DESC,Минимальный наклон стика для срабатывания навигации
+SETTINGS_GAMEPAD_VIBRATION_TITLE,Вибрация контроллера
+SETTINGS_GAMEPAD_VIBRATION_DESC,Тактильная отдача при действиях на геймпаде
+SETTINGS_REBIND_HOLD_CANCEL,Удерживайте [%s] — Отмена
+SETTINGS_REBIND_CANCELLING,Отмена...
+JOY_BTN_PS_TOUCHPAD,Тачпад
+JOY_BTN_PS_MUTE,Микрофон
+JOY_BTN_SW_CAPTURE,Снимок
+BACKLOG_GAMEPAD_HINT,[%s] Озвучка  •  [%s] Закрыть

@@ -306,6 +306,9 @@ NOVEL_TOAST_QSAVE_EMPTY,Quick save not found
 NOVEL_AUTOSAVE_BG_REASON,Background Mode
 NOVEL_AUTOSAVE_CLOSE_REASON,Game Exit
 COLLECTION_PROMPT_TABS,Tabs
+COLLECTION_PROMPT_DISC,Switch Disc
+COLLECTION_PROMPT_FILTER,Filter
+COLLECTION_PROMPT_LOOP,Loop
 CG_MODAL_DEFAULT_TITLE,Event Name
 CG_VARIANT_FORMAT,Variant %d / %d
 CG_COMM_BTN,Comm. %d
@@ -406,8 +409,12 @@ ACTION_UI_TAB_NEXT_TITLE,Next Tab
 ACTION_UI_TAB_NEXT_DESC,Switch to next category or page
 ACTION_UI_FOCUS_NEXT_TITLE,Next Element / Focus
 ACTION_UI_FOCUS_NEXT_DESC,Cycle focus or switch element
-ACTION_UI_RESET_TITLE,Reset to Default
-ACTION_UI_RESET_DESC,Reset settings or parameters to defaults
+ACTION_UI_SECONDARY_TITLE,Secondary Action
+ACTION_UI_SECONDARY_DESC,"Cycle filters, toggle loop, or hide CG overlay"
+ACTION_UI_SWITCH_DISC_TITLE,Switch Disc
+ACTION_UI_SWITCH_DISC_DESC,Toggle between Disc 1 and Disc 2 in Collection
+ACTION_UI_PLAY_PAUSE_TITLE,Play / Pause
+ACTION_UI_PLAY_PAUSE_DESC,Toggle music playback in Collection Music Player
 ACTION_UI_INSTALLER_TITLE,Asset Installer
 ACTION_UI_INSTALLER_DESC,Open Game Asset Setup and Validation Screen
 ACTION_UI_HEROINE_TITLE,Cycle Heroine
@@ -951,3 +958,20 @@ COND_D2_SENA_BRANCH,Sena Route Branch #%d Selected
 COND_AFFECTION_CMP,%s Affection %s %d
 COND_INACTIVE_FORMAT,%s (Not Met)
 COND_GENERIC_CMP,%s %s %d
+SETTINGS_REBIND_SWAPPED,Swapped with %s
+SETTINGS_HEADER_GAMEPAD,Gamepad
+SETTINGS_GAMEPAD_LAYOUT_TITLE,Confirm Button
+SETTINGS_GAMEPAD_LAYOUT_DESC,"Gamepad button used to confirm (Auto: East on Switch, South on PlayStation/Xbox)"
+SETTINGS_GAMEPAD_LAYOUT_AUTO,Auto
+SETTINGS_GAMEPAD_LAYOUT_SOUTH,Bottom
+SETTINGS_GAMEPAD_LAYOUT_EAST,Right
+SETTINGS_GAMEPAD_DEADZONE_TITLE,Analog Stick Deadzone
+SETTINGS_GAMEPAD_DEADZONE_DESC,Minimum stick tilt required to register movement
+SETTINGS_GAMEPAD_VIBRATION_TITLE,Controller Vibration
+SETTINGS_GAMEPAD_VIBRATION_DESC,Haptic rumble feedback for gamepad interactions
+SETTINGS_REBIND_HOLD_CANCEL,Hold [%s] — Cancel
+SETTINGS_REBIND_CANCELLING,Cancelling...
+JOY_BTN_PS_TOUCHPAD,Touchpad
+JOY_BTN_PS_MUTE,Mute
+JOY_BTN_SW_CAPTURE,Capture
+BACKLOG_GAMEPAD_HINT,[%s] Voice  •  [%s] Close
