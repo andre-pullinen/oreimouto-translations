@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-11-20T17:56:00Z",
+  "last_updated": "2026-11-24T09:23:45Z",
   "packages": [
     {
       "id": "lang_en",
@@ -27,8 +27,8 @@
       "total_lines": 37383,
       "translated_lines": 37383,
       "url": "https://github.com/andre-pullinen/oreimouto-translations/releases/download/v1.0.3/lang_en.pck",
-      "sha256": "6e69ff057c260587b426870b4268ca42b8932f5ca581792ce12daea5b1bb6954",
-      "size_bytes": 2472528,
+      "sha256": "dbac38ad39818ac49055c560df73867eb911cee8072952139884a8f4592d4fe7",
+      "size_bytes": 2473808,
       "tags": {},
       "tag_notes": {},
       "links": {
@@ -55,8 +55,8 @@
       "total_lines": 0,
       "translated_lines": 0,
       "url": "https://github.com/andre-pullinen/oreimouto-translations/releases/download/v1.0.3/lang_ja.pck",
-      "sha256": "6ef11049784783dc5e1dcf18c75f29d301d7697abaa26972f09879299f63a743",
-      "size_bytes": 52220,
+      "sha256": "83e9c54ea51fa4e98d7ab8108c10ee65265186e03765334948e50c48e1cc1932",
+      "size_bytes": 53756,
       "tags": {
         "ai": "UI文字列は**AI翻訳**によって作成されています。\n\nUI strings in this package were generated using **AI translation**.",
         "partial": "UIのみの翻訳パッケージです。\n\n- **シナリオ・O.R.E.・O.S.I.S.・BGM**などのゲーム内日本語テキストは、**日本語版のオリジナルディスク（ISO）**をインストールした場合のみ利用できます（BYOG）。\n\nUI-only pack: Japanese scenario/in-game text is available only when installed from a legal **Japanese UMD ISO**."
@@ -89,8 +89,8 @@
       "total_lines": 37383,
       "translated_lines": 31601,
       "url": "https://github.com/andre-pullinen/oreimouto-translations/releases/download/v1.0.3/lang_ru.pck",
-      "sha256": "07e5b5d213c79358ceee50e26c9ec5a4fc036c0d2588fc7e2e5001d4dff99f51",
-      "size_bytes": 3514208,
+      "sha256": "6a97b0f247f0c2962c80057689d11e361251eff1849f831841077f5b87baec27",
+      "size_bytes": 3516032,
       "tags": {
         "partial": "Общий прогресс: **84%**\n\n- **Диск 1**: переведён полностью\n- **Диск 2**: не переведены руты **Манами** и **Сэны**"
       },
@@ -147,8 +147,8 @@
       "total_lines": 37383,
       "translated_lines": 37383,
       "url": "https://github.com/andre-pullinen/oreimouto-translations/releases/download/v1.0.3/lang_zh_cn.pck",
-      "sha256": "85078f7844dd494985ea622f14b35d39abb84b24c6e21fb35c08fc0ea877b26a",
-      "size_bytes": 18945272,
+      "sha256": "582832e3446c53228bc3701d753e9000ae7ba984921f0b2a417034eb7d08bbd9",
+      "size_bytes": 18946584,
       "tags": {
         "beta": "当前版本为**测试版（Beta）**。\n\n- PC移植版**未经完整实机测试**\n- 游戏UI界面由**AI辅助翻译**"
       },

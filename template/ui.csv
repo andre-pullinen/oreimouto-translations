@@ -53,7 +53,7 @@ ABOUT_ENGINE_DESC,"High-performance native C++ GDExtension decoders (ATRAC3+ via
 ABOUT_SEC_CONTROLS,Controls
 ABOUT_CONTROLS_KB,Mouse & Keyboard: [↑/↓] — Select • [Enter] — Activate • [H] — Cycle Heroine • [J] — Language • [Click] — Interact
 ABOUT_CONTROLS_PAD,Gamepad: [D-Pad / Stick] — Select • [%s] — Activate • [%s] — Back • [%s] — Cycle Heroine • [%s] — Language
-ABOUT_CONTROLS_TOUCH,Touch Controls: Tap buttons to select • Swipe or two-finger tap for menu
+ABOUT_CONTROLS_TOUCH,Touch Controls: Tap to advance • Hold screen to skip • Tap/Hold auto tab for Auto/Skip • Swipe Up: Backlog • Swipe Down: Hide UI • Top-left button or 2-finger tap: Menu
 ABOUT_SEC_LICENSES,Third-Party Licenses
 ABOUT_LICENSES_DESC,Godot Engine (MIT) • godot-cpp (MIT) • FFmpeg ATRAC3+ (LGPL v2.1) • OpenH264 (BSD-2-Clause) • Live2D Reimplementation (MIT) • Comfortaa (SIL OFL 1.1) • Dela Gothic One (SIL OFL 1.1). Full details: THIRD_PARTY_LICENSES.md.
 SETTINGS_TAB_TEXT,Text
@@ -140,10 +140,7 @@ SETTINGS_RESET_TAB,Reset Current Tab
 SETTINGS_RESET_ALL,Reset All to Defaults
 SETTINGS_RESET_CONFIRM_TITLE,Reset Settings
 SETTINGS_RESET_CONFIRM_MSG,Reset all settings to default values?
-SETTINGS_BTN_RESET,Reset
-SETTINGS_BTN_SAVE,Save
 SETTINGS_BTN_BACK,Back
-SETTINGS_PROMPT_TABS,Tabs
 SAVELOAD_TITLE_SAVE,Save Game
 SAVELOAD_TITLE_LOAD,Load Game
 SAVELOAD_WATERMARK_SAVE,SAVE
@@ -202,7 +199,6 @@ INGAME_CONFIRM_REPLAY_QUIT_TITLE,Back to Collections
 INGAME_CONFIRM_REPLAY_QUIT_MSG,"Return to Collection menu?
 Scene replay will end."
 COLLECTION_TITLE,Collection
-COLLECTION_BACK_BTN,Menu
 COLLECTION_FOOTER_STATUS,OreImouto Re:Port • Collection Mode
 COLLECTION_TAB_CG,CG
 COLLECTION_TAB_MUSIC,Music
@@ -317,7 +313,10 @@ CG_VOICE_PLAYING,Playing commentary %d...
 CG_AUDIO_NOT_FOUND,Audio file not found
 CG_PREV_ALBUM,Previous Album
 CG_NEXT_ALBUM,Next Album
-CG_TOGGLE_UI,Hide UI (Space)
+CG_SAVE_BTN,Save...
+CG_SAVE_DIALOG_TITLE,Save CG Image
+CG_SAVE_SUCCESS,CG saved: %s
+CG_SAVE_FAILED,Failed to save CG
 CG_VARIANT_LOCKED,Locked
 ORE_MODAL_HEADER,O.R.E. Card (Ota Replies & Emotions)
 ORE_DEFAULT_TITLE,O.R.E. Title
@@ -975,3 +974,22 @@ JOY_BTN_PS_TOUCHPAD,Touchpad
 JOY_BTN_PS_MUTE,Mute
 JOY_BTN_SW_CAPTURE,Capture
 BACKLOG_GAMEPAD_HINT,[%s] Voice  •  [%s] Close
+ANDROID_NOTIF_ACTION_CANCEL,Cancel
+ANDROID_NOTIF_UPSCALE_TITLE,Building HD Texture Packs
+ANDROID_NOTIF_UPSCALE_START,Preparing texture pipeline...
+ANDROID_NOTIF_UPSCALE_DONE,Texture packs ready
+ANDROID_NOTIF_UPSCALE_FAILED,Texture build failed
+ANDROID_NOTIF_INSTALL_TITLE,Installing Game Assets
+ANDROID_NOTIF_INSTALL_START,Reading disc images...
+ANDROID_NOTIF_INSTALL_DONE,Game assets installed
+ANDROID_NOTIF_INSTALL_FAILED,Asset installation failed
+SETTINGS_HAPTICS_TITLE,Haptic Feedback
+SETTINGS_HAPTICS_DESC,"Tactile vibration for screen shakes, choices, and prompts"
+SAVE_CORRUPT_GLOBAL_TITLE,Global Save Corrupted
+SAVE_CORRUPT_GLOBAL_MSG,Your global progress file and its backup could not be read and have been moved to quarantine. You can reset global progress (with an archive copy) or continue in read-only mode.
+SAVE_CORRUPT_RESET_BTN,Reset Progress
+SAVE_CORRUPT_READONLY_BTN,Continue Read-Only
+SAVE_FUTURE_GLOBAL_TITLE,Newer Save Version Detected
+SAVE_FUTURE_GLOBAL_MSG,Your global progress file was created by a newer version of the game. Global progress is currently read-only to prevent data loss.
+TOAST_SAVE_NEWER_VERSION,This save was created by a newer version of the game and cannot be loaded.
+TOAST_SAVE_MIGRATION_PARTIAL,Some legacy save slots could not be migrated and were moved to quarantine.

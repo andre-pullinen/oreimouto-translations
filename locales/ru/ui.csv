@@ -53,7 +53,7 @@ ABOUT_ENGINE_DESC,"Высокопроизводительный нативный
 ABOUT_SEC_CONTROLS,Управление
 ABOUT_CONTROLS_KB,Мышь и клавиатура: [↑/↓] — Выбор • [Enter] — Активировать • [H] — Сменить героиню • [J] — Язык • [Клик] — Интерактив
 ABOUT_CONTROLS_PAD,Геймпад: [D-Pad / Стик] — Выбор • [%s] — Активировать • [%s] — Назад • [%s] — Сменить героиню • [%s] — Язык
-ABOUT_CONTROLS_TOUCH,Сенсорное управление: Тап по кнопкам — выбор и переход • Свайп / Тап двумя пальцами — меню
+ABOUT_CONTROLS_TOUCH,Сенсорное управление: Тап — далее • Удержание экрана — пропуск • Тап/удержание ушка — Авто/Пропуск • Свайп вверх — история • Свайп вниз — скрыть UI • Кнопка слева или 2 пальца — меню
 ABOUT_SEC_LICENSES,Сторонние лицензии
 ABOUT_LICENSES_DESC,Godot Engine (MIT) • godot-cpp (MIT) • FFmpeg ATRAC3+ (LGPL v2.1) • OpenH264 (BSD-2-Clause) • Live2D Reimplementation (MIT) • Comfortaa (SIL OFL 1.1) • Dela Gothic One (SIL OFL 1.1). Полный текст лицензий: THIRD_PARTY_LICENSES.md.
 SETTINGS_TAB_TEXT,Текст
@@ -144,10 +144,7 @@ SETTINGS_RESET_TAB,Сбросить вкладку
 SETTINGS_RESET_ALL,Сбросить все настройки
 SETTINGS_RESET_CONFIRM_TITLE,Сброс настроек
 SETTINGS_RESET_CONFIRM_MSG,Сбросить все параметры к значениям по умолчанию?
-SETTINGS_BTN_RESET,Сброс
-SETTINGS_BTN_SAVE,Сохранить
 SETTINGS_BTN_BACK,Назад
-SETTINGS_PROMPT_TABS,Вкладки
 SAVELOAD_TITLE_SAVE,Сохранить
 SAVELOAD_TITLE_LOAD,Загрузить
 SAVELOAD_WATERMARK_SAVE,SAVE
@@ -206,7 +203,6 @@ INGAME_CONFIRM_REPLAY_QUIT_TITLE,В коллекции
 INGAME_CONFIRM_REPLAY_QUIT_MSG,"Вернуться в меню коллекций?
 Просмотр сцены будет завершен."
 COLLECTION_TITLE,КОЛЛЕКЦИЯ
-COLLECTION_BACK_BTN,Меню
 COLLECTION_FOOTER_STATUS,OreImouto Re:Port • Режим Коллекций
 COLLECTION_TAB_CG,CG
 COLLECTION_TAB_MUSIC,Музыка
@@ -321,7 +317,10 @@ CG_VOICE_PLAYING,Звучит комментарий %d...
 CG_AUDIO_NOT_FOUND,Аудиофайл не найден
 CG_PREV_ALBUM,Пред. альбом
 CG_NEXT_ALBUM,След. альбом
-CG_TOGGLE_UI,Скрыть интерфейс (Пробел)
+CG_SAVE_BTN,Сохранить...
+CG_SAVE_DIALOG_TITLE,Сохранить CG
+CG_SAVE_SUCCESS,CG сохранён: %s
+CG_SAVE_FAILED,Не удалось сохранить CG
 CG_VARIANT_LOCKED,Заблокировано
 ORE_MODAL_HEADER,КАРТОЧКА O.R.E. (ОТА-РЕПЛИКИ И ЭМОЦИИ)
 ORE_DEFAULT_TITLE,Название O.R.E.
@@ -979,3 +978,22 @@ JOY_BTN_PS_TOUCHPAD,Тачпад
 JOY_BTN_PS_MUTE,Микрофон
 JOY_BTN_SW_CAPTURE,Снимок
 BACKLOG_GAMEPAD_HINT,[%s] Озвучка  •  [%s] Закрыть
+ANDROID_NOTIF_ACTION_CANCEL,Отмена
+ANDROID_NOTIF_UPSCALE_TITLE,Сборка HD-паков текстур
+ANDROID_NOTIF_UPSCALE_START,Подготовка пайплайна текстур...
+ANDROID_NOTIF_UPSCALE_DONE,Паки текстур готовы
+ANDROID_NOTIF_UPSCALE_FAILED,Ошибка сборки текстур
+ANDROID_NOTIF_INSTALL_TITLE,Установка ресурсов игры
+ANDROID_NOTIF_INSTALL_START,Чтение образов дисков...
+ANDROID_NOTIF_INSTALL_DONE,Ресурсы игры установлены
+ANDROID_NOTIF_INSTALL_FAILED,Ошибка установки ресурсов
+SETTINGS_HAPTICS_TITLE,Тактильный отклик
+SETTINGS_HAPTICS_DESC,"Вибрация при тряске экрана, выборах и интерактивных сценах"
+SAVE_CORRUPT_GLOBAL_TITLE,Глобальное сохранение повреждено
+SAVE_CORRUPT_GLOBAL_MSG,"Файл глобального прогресса и его резервная копия повреждены и перемещены в карантин. Вы можете сбросить прогресс (с сохранением архивной копии) или продолжить в режиме чтения."
+SAVE_CORRUPT_RESET_BTN,Сбросить прогресс
+SAVE_CORRUPT_READONLY_BTN,Режим чтения
+SAVE_FUTURE_GLOBAL_TITLE,Обнаружена более новая версия сохранения
+SAVE_FUTURE_GLOBAL_MSG,"Файл глобального прогресса создан в более новой версии игры. Чтобы избежать потери данных, глобальный прогресс переведён в режим чтения."
+TOAST_SAVE_NEWER_VERSION,Это сохранение создано в более новой версии игры и не может быть загружено.
+TOAST_SAVE_MIGRATION_PARTIAL,Некоторые устаревшие слоты не удалось мигрировать; они перемещены в карантин.

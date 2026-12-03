@@ -53,7 +53,7 @@ ABOUT_ENGINE_DESC,高性能なネイティブC++ GDExtensionデコーダ（FFmpe
 ABOUT_SEC_CONTROLS,操作方法
 ABOUT_CONTROLS_KB,マウス＆キーボード: [↑/↓] 選択 • [Enter] 決定 • [H] ヒロイン切替 • [J] 言語切替 • [クリック] 対話
 ABOUT_CONTROLS_PAD,ゲームパッド: [十字キー/スティック] 選択 • [%s] 決定 • [%s] 戻る • [%s] ヒロイン切替 • [%s] 言語切替
-ABOUT_CONTROLS_TOUCH,タッチ操作: ボタンをタップで決定 • スワイプ／2本指タップでメニュー
+ABOUT_CONTROLS_TOUCH,タッチ操作: タップで進む • 長押しでスキップ • 右タブのタップ／長押しでオート・スキップ • 上スワイプ: ログ • 下スワイプ: UI非表示 • 左上ボタン／2本指タップ: メニュー
 ABOUT_SEC_LICENSES,サードパーティライセンス
 ABOUT_LICENSES_DESC,Godot Engine (MIT) • godot-cpp (MIT) • FFmpeg ATRAC3+ (LGPL v2.1) • OpenH264 (BSD-2-Clause) • Live2D Reimplementation (MIT) • Comfortaa (SIL OFL 1.1) • Dela Gothic One (SIL OFL 1.1)。詳細は THIRD_PARTY_LICENSES.md をご覧ください。
 SETTINGS_TAB_TEXT,メッセージ
@@ -144,10 +144,7 @@ SETTINGS_RESET_TAB,このタブを初期化
 SETTINGS_RESET_ALL,すべて初期値に戻す
 SETTINGS_RESET_CONFIRM_TITLE,設定の初期化
 SETTINGS_RESET_CONFIRM_MSG,すべての設定を初期値に戻しますか？
-SETTINGS_BTN_RESET,リセット
-SETTINGS_BTN_SAVE,保存
 SETTINGS_BTN_BACK,戻る
-SETTINGS_PROMPT_TABS,タブ切替
 SAVELOAD_TITLE_SAVE,セーブ
 SAVELOAD_TITLE_LOAD,ロード
 SAVELOAD_WATERMARK_SAVE,SAVE
@@ -206,7 +203,6 @@ INGAME_CONFIRM_REPLAY_QUIT_TITLE,コレクションへ戻る
 INGAME_CONFIRM_REPLAY_QUIT_MSG,"コレクション画面に戻りますか？
 （シーン回想を終了します）"
 COLLECTION_TITLE,コレクション
-COLLECTION_BACK_BTN,戻る
 COLLECTION_FOOTER_STATUS,OreImouto Re:Port • コレクション
 COLLECTION_TAB_CG,イベントCG
 COLLECTION_TAB_MUSIC,サウンド
@@ -321,7 +317,10 @@ CG_VOICE_PLAYING,コメント %d を再生中...
 CG_AUDIO_NOT_FOUND,音声ファイルが見つかりません
 CG_PREV_ALBUM,前のアルバム
 CG_NEXT_ALBUM,次のアルバム
-CG_TOGGLE_UI,UIを非表示 (Space)
+CG_SAVE_BTN,保存...
+CG_SAVE_DIALOG_TITLE,CGを保存
+CG_SAVE_SUCCESS,CGを保存しました: %s
+CG_SAVE_FAILED,CGの保存に失敗しました
 CG_VARIANT_LOCKED,ロック中
 ORE_MODAL_HEADER,O.R.E. カード（オタツッコミ・エモーション）
 ORE_DEFAULT_TITLE,O.R.E. 名
@@ -979,3 +978,22 @@ JOY_BTN_PS_TOUCHPAD,タッチパッド
 JOY_BTN_PS_MUTE,ミュート
 JOY_BTN_SW_CAPTURE,キャプチャー
 BACKLOG_GAMEPAD_HINT,[%s] ボイス再生  •  [%s] 閉じる
+ANDROID_NOTIF_ACTION_CANCEL,キャンセル
+ANDROID_NOTIF_UPSCALE_TITLE,HDテクスチャパック作成中
+ANDROID_NOTIF_UPSCALE_START,テクスチャ処理パイプラインを準備中...
+ANDROID_NOTIF_UPSCALE_DONE,テクスチャパックの作成完了
+ANDROID_NOTIF_UPSCALE_FAILED,テクスチャ作成に失敗しました
+ANDROID_NOTIF_INSTALL_TITLE,ゲームアセットをインストール中
+ANDROID_NOTIF_INSTALL_START,ディスクイメージを読み込み中...
+ANDROID_NOTIF_INSTALL_DONE,ゲームアセットのインストール完了
+ANDROID_NOTIF_INSTALL_FAILED,アセットのインストールに失敗しました
+SETTINGS_HAPTICS_TITLE,触覚フィードバック
+SETTINGS_HAPTICS_DESC,画面の揺れや選択肢・イベント時の振動フィードバック
+SAVE_CORRUPT_GLOBAL_TITLE,グローバルセーブの破損
+SAVE_CORRUPT_GLOBAL_MSG,グローバル進行データとバックアップが読み込めないため隔離しました。アーカイブを残して進行データをリセットするか、読み取り専用モードで続行できます。
+SAVE_CORRUPT_RESET_BTN,進行データをリセット
+SAVE_CORRUPT_READONLY_BTN,読み取り専用で続行
+SAVE_FUTURE_GLOBAL_TITLE,新しいバージョンのセーブデータ
+SAVE_FUTURE_GLOBAL_MSG,グローバル進行データはより新しいバージョンのゲームで作成されています。データ損失を防ぐため、現在は読み取り専用モードになっています。
+TOAST_SAVE_NEWER_VERSION,このセーブデータはより新しいバージョンのゲームで作成されたため読み込めません。
+TOAST_SAVE_MIGRATION_PARTIAL,一部の旧セーブスロットを移行できなかったため隔離しました。
