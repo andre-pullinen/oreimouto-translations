@@ -6,12 +6,12 @@ Public community localization repository for **OreImouto Re:Port** using a clean
 
 ## 1. Repository Layout
 
-- `template/` — Canonical source files (`manifest.json`, `speakers.csv`, `scene_titles.csv`, `toasts.csv`, `ores.csv`, `osis.csv`, `bgm.csv`, `ui.csv`, `scenarios/*.csv`). Do not break template ID alignment. `template/ui.csv` (`KEY,TEXT`) is synchronized from `oreimo/translations/ui.csv` via `oreimo/scripts/tools/sync_i18n.py`.
+- `template/` — Canonical source files (`manifest.json`, `speakers.csv`, `scene_titles.csv`, `toasts.csv`, `ores.csv`, `osis.csv`, `bgm.csv`, `ui.csv`, `scenarios/*.csv`). Do not break template ID alignment. `template/ui.csv` (`KEY,TEXT`) is synchronized from `oreimouto/translations/ui.csv` via `oreimouto/tools/dev/sync_i18n.py`.
 - `locales/<locale>/` — Individual language packs (`en/`, `ja/`, `ru/`, `zh/`, etc.), each containing `manifest.json`, root CSVs, `scenarios/*.csv`, optional `choices.csv`, and optional locale `fonts/`. Packs with `"ui_only": true` (such as `ja/`) carry only `manifest.json` and `ui.csv` and rely on the user's installed Base ISO (`lang_base.pck`) for scenario and database text.
 - `docs/TRANSLATION_GUIDE.md` — Contributor guide covering pack structure, manifest schema, CSV tables, keyword highlight markup, and local testing.
 - `schema/manifest.schema.json` — JSON Schema for `manifest.json` (required keys: `id`, `locale`, `name`, `short`, `version`, `description`, `team`, `translators`; optional `$schema`, `ui_only`, `progress`, `tags`, `fonts`, `links`).
 - `catalog.json` — Release index consumed by the in-game language downloader.
-- `tools/` — Pure-Python >=3.11 core CI/CLI tools (`validate.py`, `build_pck.py`, `generate_catalog.py`). Synchronization of `template/ui.csv`, `locales/en/osis.csv`, and `catalog.json` with the engine repository (`oreimo`) is performed via `oreimo/scripts/tools/sync_i18n.py` (`check`, `push`, `pull`, `sync`).
+- `tools/` — Pure-Python >=3.11 core CI/CLI tools (`validate.py`, `build_pck.py`, `generate_catalog.py`). Synchronization of `template/ui.csv`, `locales/en/osis.csv`, and `catalog.json` with the engine repository (`oreimouto`) is performed via `oreimouto/tools/dev/sync_i18n.py` (`check`, `push`, `pull`, `sync`).
 - `.github/workflows/{validate,release}.yml` — CI validation and GitHub Releases publishing pipelines.
 
 ---
@@ -36,7 +36,7 @@ Public community localization repository for **OreImouto Re:Port** using a clean
 
 ## 3. CLI & CI Verification Commands
 
-Run these from the repository root (`/home/andre/Documents/oreimouto-translations`) before pushing or packaging:
+Run these from the repository root (`oreimouto-translations/`) before pushing or packaging:
 
 ```bash
 # 1. Validate all locales against schema and template
