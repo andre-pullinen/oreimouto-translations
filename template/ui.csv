@@ -85,7 +85,7 @@ SETTINGS_SKIP_R_TITLE,Skip via R-Button
 SETTINGS_SKIP_R_DESC,Behavior when holding down the skip trigger
 SETTINGS_HL_TEXT_TITLE,Highlight Read Text
 SETTINGS_HL_TEXT_DESC,Color tint for previously viewed dialogue lines
-SETTINGS_TSUKKOMI_HD_TITLE,Tsukkomi Bubbles
+SETTINGS_TSUKKOMI_HD_TITLE,Two-Shot Dialogue Bubbles
 SETTINGS_TSUKKOMI_HD_DESC,Use crisp HD vector bubbles instead of original low-res PSP assets
 SETTINGS_PREVIEW_TEXT,"Ah-h... I'm exhausted... Big brother, this is how dialogue looks in-game!"
 SETTINGS_THEME_DISC1,Disc 1
@@ -129,7 +129,7 @@ ACTION_NOVEL_FAST_SKIP,Fast Skip
 ACTION_NOVEL_HIDE_WINDOW,Hide Window
 ACTION_NOVEL_BACKLOG,Backlog / History
 ACTION_NOVEL_MENU,In-Game Menu
-ACTION_NOVEL_TSUKKOMI,Tsukkomi (L1)
+ACTION_NOVEL_TSUKKOMI,Two-Shot Dialogue (L1)
 ACTION_NOVEL_QUICK_SAVE,Quick Save
 ACTION_NOVEL_QUICK_LOAD,Quick Load
 SETTINGS_AUTOSAVE_TITLE,Autosave
@@ -188,7 +188,7 @@ INGAME_MENU_MAIN_MENU_DESC,Return to main title screen
 INGAME_MENU_CLOSE,Close
 INGAME_TOAST_QSAVE_DONE,Quick Save [Slot Q] completed
 INGAME_TOAST_NO_QSAVE,No quick save data found
-INGAME_TOAST_CANNOT_SAVE,Cannot save during interactive dialogue
+INGAME_TOAST_CANNOT_SAVE,Cannot save during Two-Shot Dialogue
 INGAME_CONFIRM_QLOAD_TITLE,Quick Load
 INGAME_CONFIRM_QLOAD_MSG,"Load quick save data?
 Unsaved progress will be lost."
@@ -223,10 +223,10 @@ MUSIC_VOLUME,Volume
 SCENE_REPLAY_STATS,Completed Scenes: %d of %d (showing %d)
 SCENE_FILTER_ALL,All
 SCENE_BTN_REPLAY,Replay
-ORE_STATS,Collected O.R.E.: %d / %d
+ORE_STATS,O.R.E. Obtained: %d / %d
 ORE_FILTER_ALL,All (%d)
-ORE_FILTER_UNLOCKED,Unlocked
-ORE_FILTER_LOCKED,Locked
+ORE_FILTER_UNLOCKED,Obtained
+ORE_FILTER_LOCKED,Not Obtained
 ORE_DISC_1_BTN,Disc 1
 ORE_DISC_2_BTN,Disc 2
 ORE_SEARCH_HINT,Search O.R.E. by title...
@@ -241,10 +241,10 @@ FLOWMAP_SCENE_HIDDEN,Hidden Scene
 FLOWMAP_SCENE_LOCKED,"Scene not yet unlocked.
 
 Progress through the story or make the required choice at preceding branch."
-FLOWMAP_BRANCHES_HEADER,Branches & Transitions (%d)
+FLOWMAP_BRANCHES_HEADER,Story Paths (%d)
 FLOWMAP_BRANCH_FINISH,Route completed (Ending).
-FLOWMAP_ORE_REWARDS,O.R.E. Rewards
-FLOWMAP_AFFINITY_HEADER,Characters & Affinity
+FLOWMAP_ORE_REWARDS,O.R.E. Obtained
+FLOWMAP_AFFINITY_HEADER,Characters
 INSTALLER_TITLE,OreImouto Re:Port
 INSTALLER_SUBTITLE,Asset Manager & UMD Verification
 INSTALLER_NOTICE,NOTICE: Both discs (Disc 1 and Disc 2) are required for full gameplay. Game launch is locked until both discs are installed.
@@ -253,9 +253,10 @@ INSTALLER_DISC2_TITLE,Disc 2: Ore no Imouto Tsuzuku (NPJH-50569)
 INSTALLER_DISCS_HEADER,Original UMD Disc Images
 INSTALLER_STATUS_NOT_INSTALLED,Not Installed
 INSTALLER_STATUS_INSTALLED,Installed (%s)
+INSTALLER_BADGE_INSTALLED,Installed
 INSTALLER_BROWSE_BTN,Browse...
-INSTALLER_PATH_EDIT1,Path to Disc 1 ISO (oreimo-v1.1.iso)...
-INSTALLER_PATH_EDIT2,Path to Disc 2 ISO (oreimo2-v0.2.iso)...
+INSTALLER_PATH_EDIT1,Path to Disc 1 ISO...
+INSTALLER_PATH_EDIT2,Path to Disc 2 ISO...
 INSTALLER_BTN_UNIFIED,Install Game Assets
 INSTALLER_BTN_REINSTALL,Reinstall Game Assets
 INSTALLER_BTN_LAUNCH,Launch Game
@@ -299,6 +300,7 @@ SAVELOAD_CARD_HEADER,Save Data
 NOVEL_TOAST_SAVE_DISABLED_INTERACTIVE,Saving is unavailable during interactive scenes
 NOVEL_TOAST_QSAVE_DONE,Quick save [Slot Q] completed
 NOVEL_TOAST_QSAVE_EMPTY,Quick save not found
+NOVEL_TOAST_VIDEO_SKIP_LOCKED,Cutscene cannot be skipped on first viewing
 NOVEL_AUTOSAVE_BG_REASON,Background Mode
 NOVEL_AUTOSAVE_CLOSE_REASON,Game Exit
 COLLECTION_PROMPT_TABS,Tabs
@@ -318,11 +320,11 @@ CG_SAVE_DIALOG_TITLE,Save CG Image
 CG_SAVE_SUCCESS,CG saved: %s
 CG_SAVE_FAILED,Failed to save CG
 CG_VARIANT_LOCKED,Locked
-ORE_MODAL_HEADER,O.R.E. Card (Ota Replies & Emotions)
+ORE_MODAL_HEADER,O.R.E.
 ORE_DEFAULT_TITLE,O.R.E. Title
-ORE_DEFAULT_DESC,Description of topic and usage context...
+ORE_DEFAULT_DESC,O.R.E. description and usage context...
 ORE_SCENE_HEAD,Appears in story scenes:
-ORE_GENERIC_DESC,Special topic for story dialogue discussions. Unlocked during playthrough by choosing correct choices and actions.
+ORE_GENERIC_DESC,Special O.R.E. used during story dialogues. Obtained by making the right choices and actions during your playthrough.
 ORE_NO_SCENES_FOUND,Related story scenes not found on current disc.
 SCENE_FILTER_AKYO,Prologue (Kyousuke)
 SCENE_FILTER_BKIR,Kirino
@@ -343,23 +345,24 @@ FLOWMAP_STATS_BADGE,Scenes: %d/%d  •  Endings: %d/%d  •  O.R.E.: %d/%d
 FLOWMAP_SCENE_UNEXPLORED,Unexplored
 FLOWMAP_ENDING_BADGE,Ending
 FLOWMAP_BRANCH_FINISHED,Route completed (Ending).
-FLOWMAP_ORE_UNOBTAINED,#%02d: — (Unobtained)
+FLOWMAP_ORE_UNOBTAINED,O.R.E. #%02d: — (Not Obtained)
 FLOWMAP_ORE_CONDITION,Condition: %s
 FLOWMAP_ORE_COND_MET,Condition Met: %s
 FLOWMAP_ROUTE_COMPLETE,Route Completion
 FLOWMAP_UNEXPLORED_TARGET,%s (Unexplored)
-FLOWMAP_DIRECT_TRANSITION,Direct Transition
-FLOWMAP_TSUKKOMI_WIN,Tsukkomi Dialogue: Victory
-FLOWMAP_TSUKKOMI_LOSE,Tsukkomi Dialogue: Defeat
-FLOWMAP_CHOICE_VARIANTS,Choice variants (%d):
-FLOWMAP_ORE_CHOICE_HEADER,O.R.E. topic variants before dialogue:
+FLOWMAP_DIRECT_TRANSITION,Story Continues
+FLOWMAP_COND_OTHERWISE,Conditions for Other Paths Not Met
+FLOWMAP_TSUKKOMI_WIN,Two-Shot Dialogue: Victory
+FLOWMAP_TSUKKOMI_LOSE,Two-Shot Dialogue: Defeat
+FLOWMAP_CHOICE_VARIANTS,Ways to Reach (%d):
+FLOWMAP_ORE_CHOICE_HEADER,O.R.E. choices before dialogue:
 FLOWMAP_DEFAULT_VARIANT,Variant
-FLOWMAP_AFFINITY_FORMAT,Affinity: %s %+d
-FLOWMAP_TSUKKOMI_LABEL,Tsukkomi (%s)
+FLOWMAP_AFFINITY_FORMAT,Affection: %s %+d
+FLOWMAP_TSUKKOMI_LABEL,Two-Shot Dialogue (%s)
 FLOWMAP_WIN_TAG,[ Victory ]
 FLOWMAP_LOSE_TAG,[ Defeat ]
 FLOWMAP_REWARD_FORMAT,Reward: %s
-FLOWMAP_BRANCH_ALT_FORMAT,Branch: otherwise -> %s
+FLOWMAP_BRANCH_ALT_FORMAT,Otherwise -> %s
 INSTALLER_FILTER_ALL,* ; All Files (*.*)
 INSTALLER_ERR_INVALID_ISO,Error: File is not a valid PSP ISO image!
 INSTALLER_WARN_NOT_DISC1,Warning: Selected image does not look like Disc 1 (%s)
@@ -442,8 +445,8 @@ BACKLOG_CLOSE_TOOLTIP,Close (Esc / RMB)
 BACKLOG_REPLAY_VOICE,Play Voice Line
 BACKLOG_EMPTY,Dialogue History is Empty
 PROTAGONIST_NAME,Kyosuke
-ACTION_VN_TSUKKOMI_TITLE,Tsukkomi (O.R.E.)
-ACTION_VN_TSUKKOMI_DESC,Trigger tsukkomi reaction during dialogue
+ACTION_VN_TSUKKOMI_TITLE,Two-Shot Dialogue / O.R.E.
+ACTION_VN_TSUKKOMI_DESC,Trigger reaction during Two-Shot Dialogue or select O.R.E.
 ACTION_VN_HIDE_UI_TITLE,Hide Interface
 ACTION_VN_HIDE_UI_DESC,Temporarily hide textbox to view background
 SETTINGS_PREVIEW_TITLE,Dialogue Preview
@@ -476,7 +479,7 @@ ROUTE_MGIM,MGIM
 ROUTE_LAKA,Akagi
 ROUTE_OTHER,Other
 ROUTE_BONUS_FORMAT,Bonus Route · %s
-TOAST_SAVE_DISABLED_OSIS,Cannot save during interactive dialogue
+TOAST_SAVE_DISABLED_OSIS,Cannot save during Two-Shot Dialogue
 TOAST_QSAVE_CREATED,Quick Save created
 TOAST_SLOT_SAVED,Saved to Slot No. %02d
 TOAST_AUTOSAVE_CREATED,Autosave%s
@@ -489,7 +492,7 @@ TOAST_DISC2_CG_COMPLETE,All Disc 2 CGs collected! Bonus CGs and Commentary #2 un
 TOAST_DISC1_MASTER_CLEAR,All Disc 1 main endings cleared! Disc 1 Master Clear unlocked.
 TOAST_BGM_SECRET_UNLOCKED,Bonus BGM unlocked: %s
 AUTOSAVE_REASON_ORE,O.R.E. Choice
-AUTOSAVE_REASON_OSIS,Before Interactive Dialogue
+AUTOSAVE_REASON_OSIS,Before Two-Shot Dialogue
 HEROINE_KIRINO,Kirino
 HEROINE_KURONEKO,Kuroneko
 HEROINE_AYASE,Ayase
@@ -535,24 +538,24 @@ VAR_DESC_GENERIC,Variable #%d
 SETTINGS_WATERMARK,SETTINGS
 INGAME_WATERMARK_OPTION,OPTION
 INGAME_WATERMARK_MENU,MENU
-FLOWMAP_CHAR_AFFINITY,Character Affection & Affinity
+FLOWMAP_CHAR_AFFINITY,Characters
 FLOWMAP_TSUKKOMI_WIN_SHORT,Victory
 FLOWMAP_TSUKKOMI_LOSE_SHORT,Defeat
 FLOWMAP_ROUNDS_FORMAT,Rounds: %d
 FLOWMAP_ENDING_NORMAL_TITLE,Normal Ending (Game Clear)
 FLOWMAP_ENDING_BADGE_NORMAL,Normal Ending
 FLOWMAP_ENDING_NORMAL,Normal Ending
-FLOWMAP_TSUKKOMI_FAIL_TIMEOUT,Tsukkomi Defeat / Timeout
-FLOWMAP_TSUKKOMI_WIN_DEFAULT,Tsukkomi Victory
-FLOWMAP_ORE_TIMEOUT,O.R.E. Timeout (Skip Topics)
-FLOWMAP_ORE_TOPICS,O.R.E. Topics
-FLOWMAP_ORE_TWICE,O.R.E. #%d (Twice)
+FLOWMAP_TSUKKOMI_FAIL_TIMEOUT,Two-Shot Dialogue Defeat
+FLOWMAP_TSUKKOMI_WIN_DEFAULT,Two-Shot Dialogue Victory
+FLOWMAP_ORE_TIMEOUT,Skip O.R.E.
+FLOWMAP_ORE_TOPICS,O.R.E.
+FLOWMAP_ORE_TWICE,Use O.R.E. #%02d (Twice)
 FLOWMAP_METHOD_N,Method %d
 FLOWMAP_TRANSITION_CONDITION,Transition Condition
 FLOWMAP_AVAILABLE_METHODS,Available Transition Methods: %d
-FLOWMAP_TSUKKOMI_BRANCH_ORE,Tsukkomi (%s) · O.R.E. #%d
-FLOWMAP_TSUKKOMI_BRANCH_TIMEOUT,Tsukkomi (%s) · O.R.E. Timeout
-FLOWMAP_ORE_NUMBER,O.R.E. #%d
+FLOWMAP_TSUKKOMI_BRANCH_ORE,Two-Shot Dialogue (%s) · Use O.R.E. #%02d
+FLOWMAP_TSUKKOMI_BRANCH_TIMEOUT,Two-Shot Dialogue (%s) · Skip O.R.E.
+FLOWMAP_ORE_NUMBER,Use O.R.E. #%02d
 FLOWMAP_VARIANT_WITH_SUFFIX,%s (%s)
 FLOWMAP_VARIANT_COLLISION_FORMAT,%s (%d)
 FLOWMAP_AFFECTION_FORMAT,%s %s
@@ -561,91 +564,96 @@ VAR_KURONEKO_AFFECTION,Kuroneko Affection Points
 VAR_SAORI_AFFECTION,Saori Affection Points
 VAR_MANAMI_AFFECTION,Manami Affection Points
 VAR_AYASE_AFFECTION,Ayase Affection Points
-VAR_CHOICE_TEAM_KIRINO,Choose Team Kirino in Akiba
-VAR_CHOICE_TEAM_KURONEKO,Choose Team Kuroneko in Akiba
-VAR_CHOICE_TEAM_SAORI,Choose Team Saori in Akiba
-VAR_CRISIS_EVENT_PART1,Sis-pocalypse: Choice 1
-VAR_CRISIS_EVENT_PART2,Sis-pocalypse: Choice 2
-VAR_TSUKKOMI_CRITICAL_OPTION,Tsukkomi: Critical Choice
-VAR_TSUKKOMI_SUCCESS_FLAG,Tsukkomi: Round Victory Flag
-VAR_TSUKKOMI_CORRECT_COUNT,Tsukkomi: Correct Answers Counter
-VAR_EVENT_AKYO_90_FLAG,Story Event Flag AKYO_0090A
-VAR_TSUKKOMI_SAORI_SUBFLAG,Saori Tsukkomi Sub-Flag
-VAR_KIRINO_SUB_BRANCH,Kirino Route Branch
-VAR_KIRINO_SUB_EVENT,Kirino Story Flag
-VAR_KURONEKO_SUB_EVENT_1,Kuroneko Story Flag 1
-VAR_KURONEKO_SUB_EVENT_2,Kuroneko Story Flag 2
-VAR_KURONEKO_DISPUTE_ERRORS,Debate Errors with Kuroneko
-VAR_KURONEKO_TRUE_ROUTE,Kuroneko True Route Flag
-VAR_MANAMI_KEY_ORE_TOPIC,Manami Key O.R.E. Topic
-VAR_MANAMI_ROUTE_CHOICE,Manami Route Choice
-VAR_AYASE_FIRST_INTERROGATION,Ayase First Interrogation
-VAR_AYASE_FINAL_INTERROGATION,Ayase Final Interrogation (True End)
-VAR_SAORI_TRUST_LEVEL,Saori Trust Level
+VAR_CHOICE_TEAM_KIRINO,Team Kirino Chosen in Akiba
+VAR_CHOICE_TEAM_KURONEKO,Team Kuroneko Chosen in Akiba
+VAR_CHOICE_TEAM_SAORI,Team Saori Chosen in Akiba
+VAR_CRISIS_EVENT_PART1,Declined Siscaly Tournament
+VAR_CRISIS_EVENT_PART2,Skipped Siscaly Tournament
+VAR_TSUKKOMI_CRITICAL_OPTION,Two-Shot Dialogue: Critical Choice
+VAR_TSUKKOMI_SUCCESS_FLAG,Two-Shot Dialogue: Scene Victory
+VAR_TSUKKOMI_CORRECT_COUNT,Two-Shot Dialogue: Correct Answers
+VAR_EVENT_AKYO_90_FLAG,Told Ayase Honestly About Siscaly
+VAR_TSUKKOMI_SAORI_SUBFLAG,Asked Saori About Arranged Marriage
+VAR_KIRINO_SUB_BRANCH,Has Regional Edition Meruru
+VAR_KIRINO_SUB_EVENT,Viewed Kirino Room Incident
+VAR_KURONEKO_SUB_EVENT_1,Left Voice Message for Kuroneko
+VAR_KURONEKO_SUB_EVENT_2,Agreed to Assist Kuroneko
+VAR_KURONEKO_DISPUTE_ERRORS,Promised to Stay by Kuroneko's Side
+VAR_KURONEKO_TRUE_ROUTE,Accepted Kuroneko's Confession
+VAR_MANAMI_KEY_ORE_TOPIC,Calmed Conflict with Kirino in Manami Route
+VAR_MANAMI_ROUTE_CHOICE,Chose Manami Over Kuroneko
+VAR_AYASE_FIRST_INTERROGATION,Teased Kanako (Kanako IF Branch)
+VAR_AYASE_FINAL_INTERROGATION,Told Kirino About Dating Ayase
+VAR_SAORI_TRUST_LEVEL,Convinced Saori to Be Herself
 VAR_ROUTE_SELECTED_KIRINO,Dispatcher: Kirino Route Selected
 VAR_ROUTE_SELECTED_KURONEKO,Dispatcher: Kuroneko Route Selected
 VAR_ROUTE_SELECTED_SAORI,Dispatcher: Saori Route Selected
 VAR_ROUTE_SELECTED_MANAMI,Dispatcher: Manami Route Selected
 VAR_ROUTE_SELECTED_AYASE,Dispatcher: Ayase Route Selected
 VAR_ROUTE_SELECTED_IF_BAD,Dispatcher: IF / Bad End Route Selected
-VAR_KURONEKO_PROPOSAL,Kuroneko Proposal
-VAR_PROLOGUE_INTRO_CHOICE,Prologue Intro Choice
+VAR_KURONEKO_PROPOSAL,Obtained O.R.E. #30 (Kuroneko Route)
+VAR_PROLOGUE_INTRO_CHOICE,Akagi Route Stage Progress
+VAR_DEBUG_MENU_FLAG,Debug Menu Flag
 VAR_GLOBAL_ROUTE_CLEARED_KIRINO,Kirino Route Cleared
 VAR_GLOBAL_ROUTE_CLEARED_KURONEKO,Kuroneko Route Cleared
 VAR_GLOBAL_ROUTE_CLEARED_SAORI,Saori Route Cleared
 VAR_GLOBAL_ROUTE_CLEARED_MANAMI,Manami Route Cleared
 VAR_GLOBAL_ROUTE_CLEARED_AYASE,Ayase Route Cleared
-VAR_GLOBAL_ROUTE_CLEARED_KANAKO_IF,Kanako IF Bonus Route Cleared
-VAR_GLOBAL_PROLOGUE_COMPLETED,Prologue Completed
-VAR_GLOBAL_BONUS_ROUTE_UNLOCKED,Bonus Route Unlocked
-VAR_GLOBAL_MANAMI_EPILOGUE,Manami Epilogue Unlocked
-VAR_GLOBAL_SPECIAL_SCENE_UNLOCKED,Special Scene Unlocked After All Endings
-VAR_GLOBAL_QUIZ_COMPLETED,Prologue Quiz Completed
-VAR_GLOBAL_AKAGI_ROUTE_UNLOCKED,Akagi Route Unlocked
-VAR_GLOBAL_ROOM_INVASION_SEEN,Room Invasion Scene Viewed
+VAR_GLOBAL_ROUTE_CLEARED_KANAKO_IF,MGIM Bonus Route Cleared
+VAR_GLOBAL_PROLOGUE_COMPLETED,Cleared All 5 Main Routes (O.R.E. #63 Unlocked)
+VAR_GLOBAL_BONUS_ROUTE_UNLOCKED,O.R.E. #62 'Other Side' Unlocked
+VAR_GLOBAL_MANAMI_EPILOGUE,Manami Good Ending Cleared
+VAR_GLOBAL_SPECIAL_SCENE_UNLOCKED,O.R.E. #64 Unlocked
+VAR_GLOBAL_QUIZ_COMPLETED,Akagi Route Global Progress
+VAR_GLOBAL_AKAGI_ROUTE_UNLOCKED,O.R.E. #61 'Explore the Inn' Unlocked
+VAR_GLOBAL_ROOM_INVASION_SEEN,Disc 1 Opening Viewed
 VAR_GLOBAL_CREDITS_SEEN,Final Credits Viewed
-VAR_GLOBAL_KIRINO_BONUS_SEEN,Kirino Bonus Branch Viewed
+VAR_GLOBAL_KIRINO_BONUS_SEEN,Kirino Special Video Viewed
 VAR_GLOBAL_AYASE_BAD_END_SEEN,Ayase Bad End Viewed
-VAR_GLOBAL_MANAMI_SUMMER_SEEN,Manami Summer Scene Viewed
-VAR_GLOBAL_ALL_CLEAR_CHECK,All Routes Clear Check
+VAR_GLOBAL_MANAMI_SUMMER_SEEN,Both Manami Endings Cleared
+VAR_GLOBAL_ALL_CLEAR_CHECK,First Ending Cleared (Two-Shot Options Unlocked)
 VAR_GLOBAL_ENDING_NUMBER,Ending Number Obtained (1..11)
 VAR_GLOBAL_ENDING_REGISTERED,Ending Gallery Registered Flag
-VAR_GLOBAL_AYASE_CARNAGE_SEEN,Secret Ending 'Ayase Carnage'
-VAR_GLOBAL_BONUS_MGIM_SEEN,MGIM Bonus Route Viewed
-VAR_GLOBAL_BONUS_LAKA_SEEN,LAKA Bonus Route Viewed
+VAR_GLOBAL_AYASE_CARNAGE_SEEN,O.R.E. #64 Unlock Toast Shown
+VAR_GLOBAL_BONUS_MGIM_SEEN,O.R.E. #62 Unlock Toast Shown
+VAR_GLOBAL_BONUS_LAKA_SEEN,O.R.E. #61 Unlock Toast Shown
 VAR_GLOBAL_CG_COMMENTARY_UNLOCKED,CG Commentary #2 Unlocked (100% CG) Disc 1
 VAR_GLOBAL_DISC1_MASTER_CLEAR,Disc 1 Master Clear Flag
-VAR_D2_MANAMI_TRIP_FLAG_1,Manami Trip: Route 1
-VAR_D2_MANAMI_TRIP_FLAG_2,Manami Trip: Final Morning
-VAR_D2_TSUKKOMI_ROUND_COUNTER,Tsukkomi Disc 2: Round Counter
-VAR_D2_TSUKKOMI_SUCCESS_FLAG,Tsukkomi Disc 2: Round Victory
+VAR_D2_MANAMI_TRIP_FLAG_1,Debug / CERO Inspection Flag
+VAR_D2_MANAMI_TRIP_FLAG_2,CERO Inspection Mode
+VAR_D2_TSUKKOMI_ROUND_COUNTER,Two-Shot Dialogue Disc 2: Rounds
+VAR_D2_TSUKKOMI_SUCCESS_FLAG,Two-Shot Dialogue Disc 2: Round Victory
+VAR_D2_DISC1_SAVE_STATUS,Disc 1 Save Status (UMD)
+VAR_D2_DISC1_ROUTE_STATUS,Disc 1 Save Status (PSN)
 VAR_D2_PROLOGUE_SELECTION_A,Disc 2 Prologue: Branch A Choice
 VAR_D2_PROLOGUE_SELECTION_B,Disc 2 Prologue: Branch B Choice
-VAR_D2_SENA_BRANCH_ID,Sena Route: Selected Branch ID
-VAR_D2_KIRINO_EVENT_FLAG,Kirino Story Flag Disc 2
+VAR_D2_SENA_BRANCH_ID,Sena Route: Galge Event Countdown
+VAR_D2_KIRINO_EVENT_FLAG,Promised Ayase to Make Kirino Happy
 VAR_D2_KIRINO_AFFECTION,Kirino Affection Points Disc 2
-VAR_D2_KURONEKO_BRANCH_FLAG,Kuroneko Route Branch Disc 2
+VAR_D2_KURONEKO_BRANCH_FLAG,Kuroneko Two-Shot Dialogue Victory Disc 2
 VAR_D2_KURONEKO_AFFECTION,Kuroneko Affection Points Disc 2
-VAR_D2_SAORI_BRANCH_FLAG,Saori Route Branch Disc 2
-VAR_D2_SAORI_QUIZ_SCORE,Saori Quiz Score Disc 2
-VAR_D2_MANAMI_KYOTO_PROGRESS,Manami Kyoto Trip Progress
-VAR_D2_MANAMI_HOTEL_NIGHT,Night at Hotel with Manami
+VAR_D2_SAORI_BRANCH_FLAG,Accepted the True Saori
+VAR_D2_SAORI_QUIZ_SCORE,Saori Appearance Preference
+VAR_D2_MANAMI_KYOTO_PROGRESS,Manami Glasses Choice
+VAR_D2_MANAMI_HOTEL_NIGHT,Manami Inn Two-Shot Dialogue Victory
 VAR_D2_MANAMI_AFFECTION,Manami Affection Points Disc 2
-VAR_D2_MANAMI_FUTON_EVENT,Bedtime Event with Manami
-VAR_D2_KANAKO_KARAOKE_FLAG,Karaoke with Kanako
-VAR_D2_SENA_DUTY_CHOICE,Duty Choice with Sena
-VAR_D2_SENA_KISS_BRANCH,Sena Kiss Branch
+VAR_D2_MANAMI_FUTON_EVENT,Manami Point Card Event
+VAR_D2_KANAKO_KARAOKE_FLAG,Teased Kanako
+VAR_D2_SENA_DUTY_CHOICE,Sena Clubroom Two-Shot Dialogue Victory
+VAR_D2_SENA_KISS_BRANCH,Sena Clubroom Event Viewed
 VAR_D2_KANAKO_AFFECTION,Kanako Affection Points Disc 2
-VAR_D2_KANAKO_DISPUTE_1,Debate with Kanako Round 1
-VAR_D2_KANAKO_DISPUTE_2,Debate with Kanako Round 2
-VAR_D2_KANAKO_LOVE_PROOF,Proof of Love from Kanako
-VAR_D2_KANAKO_KIRINO_TALK,Talk with Kirino About Kanako
-VAR_D2_YAMINEKO_ROUTE_CLEAR,Yamineko Route Branch & Clear
-VAR_D2_KANAKO_LOVE_EVENT,Kanako Falling in Love Flag
-VAR_D2_KANAKO_ADVICE_FLAG,Kanako Life Advice Flag
-VAR_D2_GLOBAL_DISC1_TRANSFER,Disc 1 Save Import Flag
-VAR_D2_GLOBAL_DAISUKE_ROUTE_CLEARED,Daisuke Route Cleared
-VAR_D2_GLOBAL_COMMON_EPILOGUE,Disc 2 Common Epilogue Unlocked
+VAR_D2_KANAKO_DISPUTE_1,Kanako Two-Shot Dialogue 1 Victory
+VAR_D2_KANAKO_DISPUTE_2,Kanako Two-Shot Dialogue 2 Victory
+VAR_D2_KANAKO_LOVE_PROOF,Kanako Flustered Reaction
+VAR_D2_KANAKO_KIRINO_TALK,Convinced Kirino About Kanako
+VAR_D2_YAMINEKO_ROUTE_CLEAR,Yamineko Two-Shot Dialogue Victory
+VAR_D2_KANAKO_LOVE_EVENT,Kanako Proof of Love Event Viewed
+VAR_D2_KANAKO_ADVICE_FLAG,Kanako Magnifying Glass Event Viewed
+VAR_D2_GLOBAL_DISC1_TRANSFER,First Disc 2 Ending Cleared (Two-Shot Options Unlocked)
+VAR_D2_GLOBAL_PROLOGUE_ORES_GIVEN,Disc 2 Starting O.R.E.s Granted
+VAR_D2_GLOBAL_KIRINO_ORE_111_GIVEN,Kirino Route O.R.E. #111 Granted
+VAR_D2_GLOBAL_DAISUKE_ROUTE_CLEARED,Manami Glasses Choice (Persistent)
+VAR_D2_GLOBAL_COMMON_EPILOGUE,Disc 2 Credits Viewed
 VAR_D2_GLOBAL_ENDING_ID,Ending ID Obtained Disc 2 (2..16)
 VAR_D2_GLOBAL_ENDING_REGISTERED,Disc 2 Ending Gallery Registered
 VAR_D2_GLOBAL_KANAKO_BONUS_FLAG,Kanako Bonus Flag Disc 2
@@ -815,8 +823,8 @@ DISCORD_ROUTE_BONUS,Bonus Route
 DISCORD_DISC,Disc
 DISCORD_PLAYING_GAME,Playing Game
 DISCORD_READING_STORY,Reading Story
-DISCORD_TSUKKOMI_TITLE,O.S.I.S. Mode (Tsukkomi)
-DISCORD_TSUKKOMI_DESC,2Shot Interactive Dialogue
+DISCORD_TSUKKOMI_TITLE,Two-Shot Dialogue
+DISCORD_TSUKKOMI_DESC,In Two-Shot Dialogue
 DISCORD_ORE_TITLE,O.R.E. Decision
 DISCORD_ORE_DESC,Choosing Route Option
 DISCORD_WATCHING_VIDEO,Watching Cutscene
@@ -831,7 +839,7 @@ DISCORD_SUBMENU_CG,CG Gallery
 DISCORD_SUBMENU_MUSIC,Music Player
 DISCORD_SUBMENU_SCENES,Scene Replay
 DISCORD_SUBMENU_FLOWMAP,Flowmap
-DISCORD_SUBMENU_ORE,O.R.E. Notes
+DISCORD_SUBMENU_ORE,O.R.E.
 DISCORD_SUBMENU_SETTINGS,Settings
 MENU_REACTION_KIRINO_TRUE,...Clean your ears! Well... thanks.
 MENU_REACTION_KIRINO_NORMAL,Just wait! I'll do something about my memory!
@@ -917,43 +925,53 @@ FLOWMAP_ENDING_SHORT_NORMAL,End
 FLOWMAP_WIN_SCORE_COND,Score %d+ Points
 FLOWMAP_WIN_ANSWERS_COND,Give %d+ Correct Answers
 FLOWMAP_TSUKKOMI_FLAG_FORMAT,Flag v%d = 1
-FLOWMAP_TSUKKOMI_STEP_TITLE,Tsukkomi %s
-FLOWMAP_ORE_STEP,"O.R.E. #%d ""%s""%s"
-FLOWMAP_ORE_ANY_STEP,Any Topic: %s%s
-FLOWMAP_ORE_ITEM_QUOTE,"#%d ""%s"""
-FLOWMAP_ORE_TIMEOUT_SINGLE,Skip O.R.E. (Timeout)
-FLOWMAP_ORE_TIMEOUT_SPECIFIC,Skip O.R.E. #%d (Timeout)
-FLOWMAP_ORE_TIMEOUT_MULTI,%d× Skip O.R.E. (Timeout)
+FLOWMAP_TSUKKOMI_STEP_TITLE,Two-Shot Dialogue (%s)
+FLOWMAP_ORE_STEP,"Use O.R.E. #%02d ""%s""%s"
+FLOWMAP_ORE_ANY_STEP,Use Any O.R.E.: %s%s
+FLOWMAP_ORE_ITEM_QUOTE,"#%02d ""%s"""
+FLOWMAP_ORE_TIMEOUT_SINGLE,Skip O.R.E.
+FLOWMAP_ORE_TIMEOUT_SPECIFIC,Skip O.R.E. #%02d
+FLOWMAP_ORE_TIMEOUT_MULTI,%d× Skip O.R.E.
+FLOWMAP_ORE_SKIP_LIST,Skip O.R.E. %s
 FLOWMAP_LINES_SINGULAR,line
 FLOWMAP_LINES_FEW,lines
 FLOWMAP_LINES_PLURAL,lines
 FLOWMAP_LINES_SUFFIX, (%d %s)
-COND_CKUR_DISPUTE_ERRORS,Debate Errors with Kuroneko (Bad Branch)
-COND_CKUR_DISPUTE_SUCCESS,Success in Debate with Kuroneko (Route Continues)
-COND_CKUR_TRUE_ROUTE,True Path: Correct O.R.E. Choices (True Ending)
-COND_CKUR_GOOD_ROUTE,Good Path: Mistakes Made in O.R.E. Choices (Good Ending)
-COND_EMAN_KEY_ORE_USED,Manami Key O.R.E. Topic Used
-COND_EMAN_KEY_ORE_UNUSED,Manami Key O.R.E. Topic Unused
-COND_EMAN_ROUTE_ACCEPT,Manami Path Chosen (Success)
-COND_EMAN_ROUTE_REJECT,Manami Path Declined
-COND_FAYA_INTERROGATION1_WIN,Success in Ayase's First Interrogation
-COND_FAYA_INTERROGATION1_FAIL,Failure in Ayase's First Interrogation
-COND_FAYA_FINAL_WIN,Success in Ayase's Final Interrogation (True Ending)
-COND_FAYA_FINAL_FAIL,Failure in Ayase's Final Interrogation
-COND_DSAO_TRUST_HIGH,High Saori Trust Level
-COND_DSAO_TRUST_LOW,Insufficient Saori Trust Level
+COND_CKUR_DISPUTE_ERRORS,Did Not Promise to Stay by Kuroneko's Side
+COND_CKUR_DISPUTE_SUCCESS,Promised to Stay by Kuroneko's Side
+COND_CKUR_TRUE_ROUTE,Accepted Kuroneko's Confession
+COND_CKUR_GOOD_ROUTE,Did Not Accept Kuroneko's Confession
+COND_EMAN_KEY_ORE_USED,Calmed Conflict with Kirino in Manami Route
+COND_EMAN_KEY_ORE_UNUSED,Did Not Resolve Conflict with Kirino
+COND_EMAN_ROUTE_ACCEPT,Chose Manami Over Kuroneko
+COND_EMAN_ROUTE_REJECT,Did Not Choose Manami
+COND_FAYA_INTERROGATION1_WIN,Provoked Kanako (Kanako IF Branch)
+COND_FAYA_INTERROGATION1_FAIL,Played Dumb with Kanako
+COND_FAYA_FINAL_WIN,Told Kirino About Dating Ayase
+COND_FAYA_FINAL_FAIL,Hid Relationship with Ayase from Kirino
+COND_DSAO_TRUST_HIGH,Convinced Saori to Be Herself
+COND_DSAO_TRUST_LOW,Did Not Convince Saori
+COND_D1_SISCALY_DECLINED,Declined Siscaly Tournament
+COND_D1_SISCALY_JOINED,Joined Siscaly Tournament
+COND_D1_MERURU_HAS,Has Regional Edition Meruru
+COND_D1_MERURU_LOST,Without Regional Edition Meruru
+COND_D2_SAORI_PREF_GLASSES,Chose Glasses Saori (Saori Bajeena)
+COND_D2_SAORI_PREF_TRUE,Chose True Saori (Without Glasses)
+COND_D2_SAORI_PREF_BOTH,Chose Both Versions of Saori
+COND_D2_MANAMI_GLASSES_ON,Manami With Glasses Chosen
+COND_D2_MANAMI_GLASSES_OFF,Manami Without Glasses Chosen
 COND_ROUTE_IF_BAD,IF / Bad Ending
 COND_ROUTE_SELECTED,%s Route Selected
 COND_ROUTE_NOT_SELECTED,%s Route Not Selected
 COND_TEAM_SELECTED,Team %s Chosen in Akiba
 COND_TEAM_NOT_SELECTED,Team %s Not Chosen
-COND_TSUKKOMI_WIN,Victory in Tsukkomi Dialogue
-COND_TSUKKOMI_FAIL,Defeat / Timeout in Tsukkomi Dialogue
-COND_TSUKKOMI_CORRECT_COUNT,Tsukkomi Correct Answers %s %d
-COND_TSUKKOMI_CRITICAL,Tsukkomi Critical Choice (%s %d)
-COND_D2_DISC1_SAVE,Disc 1 SYSTEM.DAT Check (%s %d)
-COND_D2_DISC1_ROUTE,Disc 1 Key Routes Completion Check (%s %d)
-COND_D2_SENA_BRANCH,Sena Route Branch #%d Selected
+COND_TSUKKOMI_WIN,Victory in Two-Shot Dialogue
+COND_TSUKKOMI_FAIL,Defeat in Two-Shot Dialogue
+COND_TSUKKOMI_CORRECT_COUNT,Two-Shot Dialogue Correct Answers %s %d
+COND_TSUKKOMI_CRITICAL,Two-Shot Dialogue Critical Choice (%s %d)
+COND_D2_DISC1_SAVE,Disc 1 Save Data (%s %d)
+COND_D2_DISC1_ROUTE,Disc 1 Cleared Routes (%s %d)
+COND_D2_SENA_BRANCH,Sena Route: Galge Event Countdown (%d)
 COND_AFFECTION_CMP,%s Affection %s %d
 COND_INACTIVE_FORMAT,%s (Not Met)
 COND_GENERIC_CMP,%s %s %d
@@ -993,3 +1011,142 @@ SAVE_FUTURE_GLOBAL_TITLE,Newer Save Version Detected
 SAVE_FUTURE_GLOBAL_MSG,Your global progress file was created by a newer version of the game. Global progress is currently read-only to prevent data loss.
 TOAST_SAVE_NEWER_VERSION,This save was created by a newer version of the game and cannot be loaded.
 TOAST_SAVE_MIGRATION_PARTIAL,Some legacy save slots could not be migrated and were moved to quarantine.
+COMMON_DELETE,Delete
+INSTALLER_TAB_ISO,ISO Install
+INSTALLER_TAB_LAN,LAN Transfer
+INSTALLER_TAB_PACKS,Manage Packs
+INSTALLER_BTN_OPEN_FOLDER,Open Packs Folder
+INSTALLER_BTN_RESET_BASE,Reset Base Packs
+INSTALLER_BTN_VERIFY_PACKS,Verify Integrity
+INSTALLER_PROGRESS_META,Elapsed: %s · Remaining: %s
+INSTALLER_SUMMARY_LINE,Installed %d files · Saved %s via deduplication · Time: %s
+INSTALLER_STATUS_CANCELLED,Installation cancelled. Existing packs were not modified.
+INSTALLER_STATUS_CANCELLING,Cancelling installation...
+INSTALLER_FOOTER_BUSY,Operation in progress...
+INSTALLER_FOOTER_READY,Ready to play · Base: %s · Optional packs: %d
+INSTALLER_FOOTER_REQUIRED,"Base assets required · Install from UMD ISOs, receive over Wi-Fi (LAN), or import .pck files."
+INSTALLER_PACKS_GROUP_BASE,Base Game Packs
+INSTALLER_PACKS_GROUP_HD,HD Texture Packs (1080p)
+INSTALLER_PACKS_GROUP_4K,4K UHD Texture Packs
+INSTALLER_PACKS_GROUP_LANG,Language Packs
+INSTALLER_PACKS_NONE_INSTALLED,None installed
+INSTALLER_PACKS_DND_HINT,Tip: Drag and drop .pck or .iso files directly onto this window to import or select them.
+INSTALLER_PACK_VALID,Valid
+INSTALLER_PACK_CORRUPT,Corrupted
+INSTALLER_PACK_VERIFIED,Verified (%d files)
+INSTALLER_IMPORTING_PROGRESS,Importing pack %d/%d: %s
+INSTALLER_IMPORT_MULTI_OK,Successfully imported %d pack(s).
+INSTALLER_IMPORT_MULTI_PARTIAL,"Imported %d pack(s), %d failed."
+INSTALLER_VERIFYING_PROGRESS,Verifying pack %d/%d: %s
+INSTALLER_VERIFY_ALL_OK,All %d pack(s) passed integrity verification.
+INSTALLER_VERIFY_ISSUES,"Integrity check finished: %d valid, %d corrupted."
+INSTALLER_CONFIRM_DELETE_TITLE,Delete Pack?
+INSTALLER_CONFIRM_DELETE_MSG,Are you sure you want to delete %s? You can re-import or rebuild it anytime.
+INSTALLER_CONFIRM_RESET_TITLE,Reset Base Game Packs?
+INSTALLER_CONFIRM_RESET_MSG,"This will delete the installed base packs (media, images, misc, scenarios, lang_base). Your save files will not be deleted."
+INSTALLER_TOAST_PACK_DELETED,Deleted pack: %s
+INSTALLER_TOAST_BASE_RESET,Base game packs have been removed.
+INSTALLER_ERR_DELETE_FAILED,Failed to delete pack: %s
+LAN_ROLE_RECEIVE,Receive Packs
+LAN_ROLE_SEND,Send Packs
+LAN_GUIDE_TITLE,Step-by-Step Wi-Fi Transfer Guide
+LAN_GUIDE_THIS_DEVICE,On This Device
+LAN_GUIDE_OTHER_DEVICE,On Second Device
+LAN_STEP_1_SHORT,Prepare Wi-Fi
+LAN_STEP_2_SHORT,Connect
+LAN_STEP_3_SHORT,Approve & Select
+LAN_STEP_4_SHORT,Transfer
+LAN_GUIDE_RECV_S1_THIS,"Keep both devices on the same Wi-Fi network, stay in 'Receive Packs', and wait for the Sender to appear below."
+LAN_GUIDE_RECV_S1_OTHER,"Open the Asset Installer on the device that already has the game installed, switch to 'LAN Transfer' -> 'Send Packs', and press 'Start Sharing'."
+LAN_GUIDE_RECV_S2_THIS,"Tap 'Connect' next to the discovered device, or type its IP:Port into Manual Connect."
+LAN_GUIDE_RECV_S2_OTHER,Watch for the incoming connection prompt and press 'Accept' to allow this device to read the pack list.
+LAN_GUIDE_RECV_S3_THIS,"Choose which packs to download (Base, HD, 4K, Languages). Already matching files are auto-skipped. Press 'Start Download'."
+LAN_GUIDE_RECV_S3_OTHER,Keep the app open while the Receiver chooses packs and starts the transfer.
+LAN_GUIDE_RECV_S4_THIS,"Downloading and verifying SHA-256 checksums. If Wi-Fi drops, reconnecting resumes automatically from the saved offset."
+LAN_GUIDE_RECV_S4_OTHER,Sending selected packs over local Wi-Fi. Keep the app open until the transfer completes.
+LAN_GUIDE_SEND_S1_THIS,Press 'Start Sharing' below to broadcast this device on your local Wi-Fi network.
+LAN_GUIDE_SEND_S1_OTHER,"Open the Asset Installer on the second device, switch to 'LAN Transfer', and stay in 'Receive Packs'."
+LAN_GUIDE_SEND_S2_THIS,"Wait for the Receiver to connect. If auto-discovery is blocked by your router, share the IP:Port shown below."
+LAN_GUIDE_SEND_S2_OTHER,Select this device in 'Devices on Local Wi-Fi' (or type the IP:Port manually) and press 'Connect'.
+LAN_GUIDE_SEND_S3_THIS,"Tap 'Accept' on the incoming request card below, then wait for the Receiver to pick which packs to download."
+LAN_GUIDE_SEND_S3_OTHER,"Once accepted, pick the desired packs (Base, HD, 4K, Languages) and press 'Start Download'."
+LAN_GUIDE_SEND_S4_THIS,Streaming packs over local Wi-Fi. Keep this screen open until all files are verified by the Receiver.
+LAN_GUIDE_SEND_S4_OTHER,"Receiving and verifying packs. Once finished, press 'Launch Game' to start playing."
+LAN_RADAR_TITLE,Devices on Local Wi-Fi
+LAN_RADAR_EMPTY,Searching local Wi-Fi for devices in 'Send Packs' mode... Make sure both devices are on the same network.
+LAN_BTN_REFRESH,Refresh
+LAN_MANUAL_TITLE,Manual Connect (Fallback if Auto-Discovery is Blocked)
+LAN_MANUAL_PLACEHOLDER,Enter Sender IP:Port (e.g. 192.168.1.42:54321)
+LAN_BTN_CONNECT,Connect
+LAN_BTN_DISCONNECT,Disconnect
+LAN_BTN_START_DOWNLOAD,Start Download
+LAN_BTN_START_SHARING,Start Sharing
+LAN_BTN_STOP_SHARING,Stop Sharing
+LAN_BTN_COPY_ADDR,Copy Address
+LAN_BTN_ACCEPT,Accept
+LAN_BTN_REJECT,Reject
+LAN_SEND_ADDR_LABEL,Local Address (for Manual Connect)
+LAN_SEND_NO_PACKS,No installed packs found on this device. Install from ISO or import .pck files first.
+LAN_SEND_PACKS_SUMMARY,Ready to share %d installed pack(s) (%s total).
+LAN_APPROVAL_TITLE,Incoming Connection Request
+LAN_APPROVAL_BODY,"%s (%s, %s) wants to view and download your installed game packs. Allow this connection?"
+LAN_CATALOG_TITLE,Available Packs on Sender
+LAN_CATALOG_SUMMARY,Selected: %d pack(s) (%s to download) · %d already matching (auto-skipped)
+LAN_PACKS_UNIT,packs
+LAN_TAG_NEW,New
+LAN_TAG_UPDATE,Update
+LAN_TAG_MATCHING,Already Installed
+LAN_TAG_RESUMED,Resumed from
+LAN_TAG_RESUME_PCT,Resume (%d%%)
+LAN_STATUS_LISTENING,Waiting for a Receiver device to connect on your Wi-Fi...
+LAN_STATUS_INCOMING_REQUEST,Incoming connection — tap Accept or Reject below.
+LAN_STATUS_PREPARING_CATALOG,Computing pack checksums for transfer catalog...
+LAN_STATUS_WAITING_RECEIVER_CHOICE,Connected · Waiting for Receiver to select packs...
+LAN_STATUS_SENDING,Sending packs to Receiver...
+LAN_STATUS_CONNECTING,Connecting to Sender...
+LAN_STATUS_WAIT_APPROVAL,Connected · Waiting for Sender to tap 'Accept'...
+LAN_STATUS_ANALYZING_CATALOG,Comparing Sender catalog with local packs...
+LAN_STATUS_TRANSFERRING,Transferring game packs over Wi-Fi...
+LAN_PHASE_HASHING,Preparing checksums (%d/%d)...
+LAN_PHASE_SENDING,Sending pack %d/%d
+LAN_PHASE_RECEIVING,Downloading pack %d/%d
+LAN_PHASE_VERIFYING,Verifying SHA-256 & PCK integrity: %s
+LAN_PROGRESS_METRICS,Overall: %.1f%% (%s / %s) · Speed: %s · Remaining: %s
+LAN_RESULT_SUCCESS,Transfer complete! %d pack(s) transferred (%s) · %d skipped.
+LAN_RESULT_ALL_UP_TO_DATE,All %d pack(s) are already up to date on this device!
+LAN_RESULT_CANCELLED,Transfer cancelled. Partial downloads are saved and will resume on reconnect.
+LAN_RESULT_FAILED,Transfer failed: %s
+LAN_ERR_INVALID_ADDR,Invalid address format. Use IP:Port (for example 192.168.1.42:54321).
+LAN_ERR_REJECTED,Connection was rejected by the Sender.
+LAN_ERR_TIMEOUT,Approval request timed out on the Sender.
+LAN_ERR_START_SERVER,Failed to start local transfer server.
+LAN_ERR_CONNECT_FAILED,Failed to connect to the specified device.
+LAN_TOAST_ADDR_COPIED,Copied address: %s
+LAN_NOTIF_SENDING_TITLE,Sending Packs Over Wi-Fi
+LAN_NOTIF_RECEIVING_TITLE,Receiving Packs Over Wi-Fi
+LAN_NOTIF_DONE_OK,LAN Pack Transfer Complete
+LAN_NOTIF_DONE_FAIL,LAN Pack Transfer Failed
+LAN_HELP_TITLE,Device Not Found? Troubleshooting
+LAN_HELP_BODY,"1) Ensure both devices are on the same Wi-Fi network (Guest Wi-Fi / AP isolation blocks local connections).  2) On Windows or Linux, allow OreImouto Re:Port through the firewall (UDP 47582 and local TCP).  3) If the device does not appear automatically, type the IP:Port shown on the Sender into Manual Connect.  4) If Wi-Fi drops mid-file, reconnect — partially downloaded packs automatically resume from the last saved offset."
+FLOWMAP_NEXT_SCENE_HEADER,Next Scene
+FLOWMAP_UNEXPLORED_SCENE,Unexplored Scene
+FLOWMAP_TWOSHOT_HEADER,Two-Shot Dialogue
+FLOWMAP_TWOSHOT_REPLY,Reply
+FLOWMAP_TWOSHOT_PASS,Pass
+FLOWMAP_ORE_TOOLTIP_ID,O.R.E. #%02d
+FLOWMAP_ORE_TOOLTIP_LOCKED,Not Obtained
+FLOWMAP_COND_JOIN_AND, and 
+FLOWMAP_COND_JOIN_OR, or 
+FLOWMAP_ORE_OBTAINED,O.R.E. Obtained
+FLOWMAP_CHARACTERS_HEADER,Characters
+FLOWMAP_ORE_REQUIRES_UNOBTAINED,Requires Unobtained O.R.E.
+FLOWMAP_STORY_CONTINUES,Story Continues
+FLOWMAP_MULTI_ENDINGS_HEADER,Endings (%d/%d)
+FLOWMAP_STAGE_CLEARED,Cleared
+FLOWMAP_STAGE_LOCKED,Not Cleared
+FLOWMAP_LAKA_STAGE_1_TITLE,Ending 1: Comiket Chaos
+FLOWMAP_LAKA_STAGE_1_DESC,First visit to Akagi's bonus chapter. Survive the crowd together at Comiket.
+FLOWMAP_LAKA_STAGE_2_TITLE,Ending 2: Bathhouse Reunion
+FLOWMAP_LAKA_STAGE_2_DESC,Revisit after clearing Ending 1 to unlock O.R.E. #61.
+FLOWMAP_LAKA_STAGE_3_TITLE,Ending 3: Sena's Intervention
+FLOWMAP_LAKA_STAGE_3_DESC,Final visit after clearing Ending 2 or completing Disc 1 Master Clear.

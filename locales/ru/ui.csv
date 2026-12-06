@@ -85,7 +85,7 @@ SETTINGS_SKIP_R_TITLE,Пропуск по кнопке R
 SETTINGS_SKIP_R_DESC,Действие при удержании клавиши/триггера пропуска
 SETTINGS_HL_TEXT_TITLE,Подсветка прочитанного
 SETTINGS_HL_TEXT_DESC,Особый оттенок шрифта для уже просмотренных строк
-SETTINGS_TSUKKOMI_HD_TITLE,Выноски Цуккоми
+SETTINGS_TSUKKOMI_HD_TITLE,Выноски Two-Shot диалога
 SETTINGS_TSUKKOMI_HD_DESC,Чёткие векторные выноски вместо оригинальных текстур PSP
 SETTINGS_PREVIEW_TEXT,"Ах-х... Я выдохся... Братик, так диалоги выглядят в игре!"
 SETTINGS_THEME_DISC1,Диск 1
@@ -115,10 +115,6 @@ SETTINGS_MODE_FULLSCREEN,Полноэкранный
 SETTINGS_MODE_BORDERLESS,Без рамок
 SETTINGS_RESOLUTION_TITLE,Разрешение окна
 SETTINGS_RESOLUTION_DESC,Разрешение окна игры в оконном режиме
-SETTINGS_ASPECT_TITLE,Соотношение сторон
-SETTINGS_ASPECT_DESC,Отображение игры на широкоформатных и мобильных экранах
-SETTINGS_ASPECT_COVER,Заполнение
-SETTINGS_ASPECT_ORIGINAL,Оригинал 16:9
 SETTINGS_VSYNC_TITLE,Вертикальная синхронизация
 SETTINGS_VSYNC_DESC,Устранение разрывов кадров (синхронизация с частотой монитора)
 SETTINGS_REBIND_DESC,Кликните по действию для назначения новой клавиши или кнопки геймпада
@@ -133,7 +129,7 @@ ACTION_NOVEL_FAST_SKIP,Пропуск
 ACTION_NOVEL_HIDE_WINDOW,Скрыть окно
 ACTION_NOVEL_BACKLOG,История (Бэклог)
 ACTION_NOVEL_MENU,Меню в игре
-ACTION_NOVEL_TSUKKOMI,Цуккоми (L1)
+ACTION_NOVEL_TSUKKOMI,Two-Shot диалог (L1)
 ACTION_NOVEL_QUICK_SAVE,Быстрое сохранение
 ACTION_NOVEL_QUICK_LOAD,Быстрая загрузка
 SETTINGS_AUTOSAVE_TITLE,Автосохранение
@@ -192,7 +188,7 @@ INGAME_MENU_MAIN_MENU_DESC,Выход в главное меню игры
 INGAME_MENU_CLOSE,Закрыть
 INGAME_TOAST_QSAVE_DONE,Быстрое сохранение [Слот Q] выполнено
 INGAME_TOAST_NO_QSAVE,Быстрое сохранение отсутствует
-INGAME_TOAST_CANNOT_SAVE,Сохранение во время интерактивного диалога невозможно
+INGAME_TOAST_CANNOT_SAVE,Сохранение во время Two-Shot диалога невозможно
 INGAME_CONFIRM_QLOAD_TITLE,Быстрая загрузка
 INGAME_CONFIRM_QLOAD_MSG,"Загрузить быстрое сохранение?
 Несохраненный прогресс будет потерян."
@@ -227,10 +223,10 @@ MUSIC_VOLUME,Громкость
 SCENE_REPLAY_STATS,Пройдено сцен: %d из %d (отображается %d)
 SCENE_FILTER_ALL,Все
 SCENE_BTN_REPLAY,Сцена
-ORE_STATS,Собрано O.R.E.: %d / %d
+ORE_STATS,Получено O.R.E.: %d / %d
 ORE_FILTER_ALL,Все (%d)
-ORE_FILTER_UNLOCKED,Открытые
-ORE_FILTER_LOCKED,Закрытые
+ORE_FILTER_UNLOCKED,Полученные
+ORE_FILTER_LOCKED,Не полученные
 ORE_DISC_1_BTN,Диск 1
 ORE_DISC_2_BTN,Диск 2
 ORE_SEARCH_HINT,Поиск по названию O.R.E....
@@ -245,10 +241,10 @@ FLOWMAP_SCENE_HIDDEN,Сцена скрыта
 FLOWMAP_SCENE_LOCKED,"Сцена ещё не открыта.
 
 Продвигайтесь по сюжету или совершите необходимый выбор на развилке предшествующей сцены."
-FLOWMAP_BRANCHES_HEADER,РАЗВИЛКИ И ПЕРЕХОДЫ (%d)
+FLOWMAP_BRANCHES_HEADER,Развилки (%d)
 FLOWMAP_BRANCH_FINISH,Ветка завершена (финал маршрута).
-FLOWMAP_ORE_REWARDS,НАГРАДЫ O.R.E.
-FLOWMAP_AFFINITY_HEADER,ПЕРСОНАЖИ И СИМПАТИЯ
+FLOWMAP_ORE_REWARDS,Полученные O.R.E.
+FLOWMAP_AFFINITY_HEADER,Персонажи
 INSTALLER_TITLE,OreImouto Re:Port
 INSTALLER_SUBTITLE,Менеджер ресурсов и верификация дисков UMD
 INSTALLER_NOTICE,ВНИМАНИЕ: Для полноценной игры требуются ОБА диска (Диск 1 и Диск 2). До тех пор пока оба диска не установлены — запуск игры заблокирован.
@@ -257,9 +253,10 @@ INSTALLER_DISC2_TITLE,Диск 2: Ore no Imouto Tsuzuku (NPJH-50569)
 INSTALLER_DISCS_HEADER,Оригинальные образы дисков UMD
 INSTALLER_STATUS_NOT_INSTALLED,НЕ УСТАНОВЛЕН
 INSTALLER_STATUS_INSTALLED,УСТАНОВЛЕН (%s)
+INSTALLER_BADGE_INSTALLED,Installed
 INSTALLER_BROWSE_BTN,Обзор...
-INSTALLER_PATH_EDIT1,Путь к образу первого диска oreimo-v1.1.iso...
-INSTALLER_PATH_EDIT2,Путь к образу второго диска oreimo2-v0.2.iso...
+INSTALLER_PATH_EDIT1,Путь к образу первого диска...
+INSTALLER_PATH_EDIT2,Путь к образу второго диска...
 INSTALLER_BTN_UNIFIED,УСТАНОВИТЬ РЕСУРСЫ ИГРЫ
 INSTALLER_BTN_REINSTALL,Переустановить ресурсы игры
 INSTALLER_BTN_LAUNCH,ЗАПУСТИТЬ ИГРУ
@@ -303,6 +300,7 @@ SAVELOAD_CARD_HEADER,ДАННЫЕ СОХРАНЕНИЯ
 NOVEL_TOAST_SAVE_DISABLED_INTERACTIVE,Сохранение во время интерактива недоступно
 NOVEL_TOAST_QSAVE_DONE,Быстрое сохранение [Слот Q] выполнено
 NOVEL_TOAST_QSAVE_EMPTY,Быстрое сохранение отсутствует
+NOVEL_TOAST_VIDEO_SKIP_LOCKED,Катсцену нельзя пропустить при первом просмотре
 NOVEL_AUTOSAVE_BG_REASON,Фоновый режим
 NOVEL_AUTOSAVE_CLOSE_REASON,Выход из игры
 COLLECTION_PROMPT_TABS,Вкладки
@@ -322,11 +320,11 @@ CG_SAVE_DIALOG_TITLE,Сохранить CG
 CG_SAVE_SUCCESS,CG сохранён: %s
 CG_SAVE_FAILED,Не удалось сохранить CG
 CG_VARIANT_LOCKED,Заблокировано
-ORE_MODAL_HEADER,КАРТОЧКА O.R.E. (ОТА-РЕПЛИКИ И ЭМОЦИИ)
+ORE_MODAL_HEADER,O.R.E.
 ORE_DEFAULT_TITLE,Название O.R.E.
-ORE_DEFAULT_DESC,Описание темы и контекста использования...
+ORE_DEFAULT_DESC,Описание O.R.E. и контекста использования...
 ORE_SCENE_HEAD,Встречается в сценах сюжета:
-ORE_GENERIC_DESC,Особая тема для обсуждения в сюжетных диалогах. Разблокируется в процессе прохождения новеллы при правильном выборе реплик и действий.
+ORE_GENERIC_DESC,Особая O.R.E. для сюжетных диалогов. Получается при правильном выборе реплик и действий во время прохождения.
 ORE_NO_SCENES_FOUND,Связанные сюжетные сцены не найдены в текущем диске.
 SCENE_FILTER_AKYO,Пролог (Кёсукэ)
 SCENE_FILTER_BKIR,Кирино
@@ -347,23 +345,24 @@ FLOWMAP_STATS_BADGE,Сцены: %d/%d  •  Концовки: %d/%d  •  O.R.E.
 FLOWMAP_SCENE_UNEXPLORED,Не исследовано
 FLOWMAP_ENDING_BADGE,Концовка
 FLOWMAP_BRANCH_FINISHED,Ветка завершена (финал маршрута).
-FLOWMAP_ORE_UNOBTAINED,#%02d: — (Не получено)
+FLOWMAP_ORE_UNOBTAINED,O.R.E. #%02d: — (Не получено)
 FLOWMAP_ORE_CONDITION,Условие: %s
 FLOWMAP_ORE_COND_MET,Условие выполнено: %s
 FLOWMAP_ROUTE_COMPLETE,Завершение маршрута
 FLOWMAP_UNEXPLORED_TARGET,%s (Не исследовано)
-FLOWMAP_DIRECT_TRANSITION,Прямой переход
-FLOWMAP_TSUKKOMI_WIN,Диалог Цуккоми: Победа
-FLOWMAP_TSUKKOMI_LOSE,Диалог Цуккоми: Поражение
-FLOWMAP_CHOICE_VARIANTS,Варианты выбора (%d):
-FLOWMAP_ORE_CHOICE_HEADER,Варианты тем O.R.E. перед диалогом:
+FLOWMAP_DIRECT_TRANSITION,Продолжение сюжета
+FLOWMAP_COND_OTHERWISE,Условия других веток не выполнены
+FLOWMAP_TSUKKOMI_WIN,Two-Shot диалог: Победа
+FLOWMAP_TSUKKOMI_LOSE,Two-Shot диалог: Поражение
+FLOWMAP_CHOICE_VARIANTS,Способы перехода (%d):
+FLOWMAP_ORE_CHOICE_HEADER,Варианты O.R.E. перед диалогом:
 FLOWMAP_DEFAULT_VARIANT,Вариант
 FLOWMAP_AFFINITY_FORMAT,Симпатия: %s %+d
-FLOWMAP_TSUKKOMI_LABEL,Цуккоми (%s)
+FLOWMAP_TSUKKOMI_LABEL,Two-Shot диалог (%s)
 FLOWMAP_WIN_TAG,[ Победа ]
 FLOWMAP_LOSE_TAG,[ Поражение ]
 FLOWMAP_REWARD_FORMAT,Награда: %s
-FLOWMAP_BRANCH_ALT_FORMAT,Развилка: иначе -> %s
+FLOWMAP_BRANCH_ALT_FORMAT,Иначе -> %s
 INSTALLER_FILTER_ALL,* ; Все файлы (*.*)
 INSTALLER_ERR_INVALID_ISO,Ошибка: Файл не является корректным PSP ISO образом!
 INSTALLER_WARN_NOT_DISC1,Предупреждение: Выбранный образ не похож на Диск 1 (%s)
@@ -446,8 +445,8 @@ BACKLOG_CLOSE_TOOLTIP,Закрыть (Esc / ПКМ)
 BACKLOG_REPLAY_VOICE,Воспроизвести реплику
 BACKLOG_EMPTY,История диалогов пуста
 PROTAGONIST_NAME,Кёсукэ
-ACTION_VN_TSUKKOMI_TITLE,Цуккоми (O.R.E.)
-ACTION_VN_TSUKKOMI_DESC,Активация реакции цуккоми во время диалога
+ACTION_VN_TSUKKOMI_TITLE,Two-Shot диалог / O.R.E.
+ACTION_VN_TSUKKOMI_DESC,Активация реакции в Two-Shot диалоге или выбор O.R.E.
 ACTION_VN_HIDE_UI_TITLE,Скрыть интерфейс
 ACTION_VN_HIDE_UI_DESC,Временное скрытие диалогового окна для просмотра фона
 SETTINGS_PREVIEW_TITLE,Предпросмотр диалога
@@ -480,7 +479,7 @@ ROUTE_MGIM,MGIM
 ROUTE_LAKA,Акаги
 ROUTE_OTHER,Прочие
 ROUTE_BONUS_FORMAT,Бонусный рут · %s
-TOAST_SAVE_DISABLED_OSIS,Сохранение во время интерактивного диалога невозможно
+TOAST_SAVE_DISABLED_OSIS,Сохранение во время Two-Shot диалога невозможно
 TOAST_QSAVE_CREATED,Быстрое сохранение создано
 TOAST_SLOT_SAVED,Сохранено в слот No. %02d
 TOAST_AUTOSAVE_CREATED,Автосохранение%s
@@ -493,7 +492,7 @@ TOAST_DISC2_CG_COMPLETE,Собраны все CG Disc 2! Открыты бону
 TOAST_DISC1_MASTER_CLEAR,Пройдены все основные финалы Disc 1! Мастер-флаг Disc 1 активирован.
 TOAST_BGM_SECRET_UNLOCKED,Открыта бонусная мелодия: %s
 AUTOSAVE_REASON_ORE,Выбор O.R.E.
-AUTOSAVE_REASON_OSIS,Перед интерактивным диалогом
+AUTOSAVE_REASON_OSIS,Перед Two-Shot диалогом
 HEROINE_KIRINO,Кирино
 HEROINE_KURONEKO,Куронэко
 HEROINE_AYASE,Аясэ
@@ -539,24 +538,24 @@ VAR_DESC_GENERIC,Переменная #%d
 SETTINGS_WATERMARK,НАСТРОЙКИ
 INGAME_WATERMARK_OPTION,ОПЦИИ
 INGAME_WATERMARK_MENU,МЕНЮ
-FLOWMAP_CHAR_AFFINITY,Связи и симпатия персонажей
+FLOWMAP_CHAR_AFFINITY,Персонажи
 FLOWMAP_TSUKKOMI_WIN_SHORT,Победа
 FLOWMAP_TSUKKOMI_LOSE_SHORT,Поражение
 FLOWMAP_ROUNDS_FORMAT,Раундов: %d
 FLOWMAP_ENDING_NORMAL_TITLE,Обычная концовка (Завершение игры)
 FLOWMAP_ENDING_BADGE_NORMAL,Обычная концовка (Normal Ending)
 FLOWMAP_ENDING_NORMAL,Обычная концовка
-FLOWMAP_TSUKKOMI_FAIL_TIMEOUT,Поражение / таймаут в Цуккоми
-FLOWMAP_TSUKKOMI_WIN_DEFAULT,Победа в Цуккоми
-FLOWMAP_ORE_TIMEOUT,Таймаут O.R.E. (пропуск тем)
-FLOWMAP_ORE_TOPICS,Темы O.R.E.
-FLOWMAP_ORE_TWICE,O.R.E. #%d (дважды)
+FLOWMAP_TSUKKOMI_FAIL_TIMEOUT,Поражение в Two-Shot диалоге
+FLOWMAP_TSUKKOMI_WIN_DEFAULT,Победа в Two-Shot диалоге
+FLOWMAP_ORE_TIMEOUT,Пропустить O.R.E.
+FLOWMAP_ORE_TOPICS,O.R.E.
+FLOWMAP_ORE_TWICE,Использовать O.R.E. #%02d (дважды)
 FLOWMAP_METHOD_N,Способ %d
 FLOWMAP_TRANSITION_CONDITION,Условие перехода
 FLOWMAP_AVAILABLE_METHODS,Доступно способов перехода: %d
-FLOWMAP_TSUKKOMI_BRANCH_ORE,Цуккоми (%s) · O.R.E. #%d
-FLOWMAP_TSUKKOMI_BRANCH_TIMEOUT,Цуккоми (%s) · Таймаут O.R.E.
-FLOWMAP_ORE_NUMBER,O.R.E. #%d
+FLOWMAP_TSUKKOMI_BRANCH_ORE,Two-Shot диалог (%s) · Использовать O.R.E. #%02d
+FLOWMAP_TSUKKOMI_BRANCH_TIMEOUT,Two-Shot диалог (%s) · Пропустить O.R.E.
+FLOWMAP_ORE_NUMBER,Использовать O.R.E. #%02d
 FLOWMAP_VARIANT_WITH_SUFFIX,%s (%s)
 FLOWMAP_VARIANT_COLLISION_FORMAT,%s (%d)
 FLOWMAP_AFFECTION_FORMAT,%s %s
@@ -565,91 +564,96 @@ VAR_KURONEKO_AFFECTION,Очки симпатии Куронэко
 VAR_SAORI_AFFECTION,Очки симпатии Саори
 VAR_MANAMI_AFFECTION,Очки симпатии Манами
 VAR_AYASE_AFFECTION,Очки симпатии Аясэ
-VAR_CHOICE_TEAM_KIRINO,Выбор команды Кирино в Акибе
-VAR_CHOICE_TEAM_KURONEKO,Выбор команды Куронэко в Акибе
-VAR_CHOICE_TEAM_SAORI,Выбор команды Саори в Акибе
-VAR_CRISIS_EVENT_PART1,Сестрокалипсис: выбор реплики 1
-VAR_CRISIS_EVENT_PART2,Сестрокалипсис: выбор реплики 2
-VAR_TSUKKOMI_CRITICAL_OPTION,Цуккоми: выбор критической реплики
-VAR_TSUKKOMI_SUCCESS_FLAG,Цуккоми: флаг победы в раунде
-VAR_TSUKKOMI_CORRECT_COUNT,Цуккоми: счетчик правильных ответов
-VAR_EVENT_AKYO_90_FLAG,Флаг сюжетного события AKYO_0090A
-VAR_TSUKKOMI_SAORI_SUBFLAG,Вспомогательный флаг Цуккоми Саори
-VAR_KIRINO_SUB_BRANCH,Ветвление в руте Кирино
-VAR_KIRINO_SUB_EVENT,Сюжетный флаг Кирино
-VAR_KURONEKO_SUB_EVENT_1,Сюжетный флаг Куронэко 1
-VAR_KURONEKO_SUB_EVENT_2,Сюжетный флаг Куронэко 2
-VAR_KURONEKO_DISPUTE_ERRORS,Ошибки в споре с Куронэко
-VAR_KURONEKO_TRUE_ROUTE,Флаг истинного финала Куронэко
-VAR_MANAMI_KEY_ORE_TOPIC,Ключевая тема O.R.E. Манами
-VAR_MANAMI_ROUTE_CHOICE,Выбор пути Манами
-VAR_AYASE_FIRST_INTERROGATION,Первый допрос Аясэ
-VAR_AYASE_FINAL_INTERROGATION,Финальный допрос Аясэ (True End)
-VAR_SAORI_TRUST_LEVEL,Уровень доверия Саори
+VAR_CHOICE_TEAM_KIRINO,Выбрана команда Кирино в Акибе
+VAR_CHOICE_TEAM_KURONEKO,Выбрана команда Куронэко в Акибе
+VAR_CHOICE_TEAM_SAORI,Выбрана команда Саори в Акибе
+VAR_CRISIS_EVENT_PART1,Отказ от участия в турнире Сискали
+VAR_CRISIS_EVENT_PART2,Пропуск турнира Сискали
+VAR_TSUKKOMI_CRITICAL_OPTION,Two-Shot диалог: критический выбор
+VAR_TSUKKOMI_SUCCESS_FLAG,Two-Shot диалог: победа в сцене
+VAR_TSUKKOMI_CORRECT_COUNT,Two-Shot диалог: верные ответы
+VAR_EVENT_AKYO_90_FLAG,Честно рассказал Аясэ про Сискали
+VAR_TSUKKOMI_SAORI_SUBFLAG,Расспросил Саори о смотринах
+VAR_KIRINO_SUB_BRANCH,Есть региональная «Мэруру»
+VAR_KIRINO_SUB_EVENT,Просмотрен инцидент в комнате Кирино
+VAR_KURONEKO_SUB_EVENT_1,Оставил голосовое сообщение Куронэко
+VAR_KURONEKO_SUB_EVENT_2,Согласился помочь Куронэко
+VAR_KURONEKO_DISPUTE_ERRORS,Пообещал быть рядом с Куронэко
+VAR_KURONEKO_TRUE_ROUTE,Принял признание Куронэко
+VAR_MANAMI_KEY_ORE_TOPIC,Успокоил конфликт с Кирино в руте Манами
+VAR_MANAMI_ROUTE_CHOICE,Выбрал Манами в разговоре с Куронэко
+VAR_AYASE_FIRST_INTERROGATION,Поддразнил Канако (ветка Канако IF)
+VAR_AYASE_FINAL_INTERROGATION,Сказал Кирино об отношениях с Аясэ
+VAR_SAORI_TRUST_LEVEL,Убедил Саори оставаться собой
 VAR_ROUTE_SELECTED_KIRINO,Диспетчер: выбран рут Кирино
 VAR_ROUTE_SELECTED_KURONEKO,Диспетчер: выбран рут Куронэко
 VAR_ROUTE_SELECTED_SAORI,Диспетчер: выбран рут Саори
 VAR_ROUTE_SELECTED_MANAMI,Диспетчер: выбран рут Манами
 VAR_ROUTE_SELECTED_AYASE,Диспетчер: выбран рут Аясэ
 VAR_ROUTE_SELECTED_IF_BAD,Диспетчер: выбран рут IF / Bad End
-VAR_KURONEKO_PROPOSAL,Предложение Куронэко
-VAR_PROLOGUE_INTRO_CHOICE,Выбор ответа в прологе
+VAR_KURONEKO_PROPOSAL,Получен O.R.E. #30 (рут Куронэко)
+VAR_PROLOGUE_INTRO_CHOICE,Этап прохождения рута Акаги
+VAR_DEBUG_MENU_FLAG,Отладочный флаг меню
 VAR_GLOBAL_ROUTE_CLEARED_KIRINO,Завершен рут Кирино
 VAR_GLOBAL_ROUTE_CLEARED_KURONEKO,Завершен рут Куронэко
 VAR_GLOBAL_ROUTE_CLEARED_SAORI,Завершен рут Саори
 VAR_GLOBAL_ROUTE_CLEARED_MANAMI,Завершен рут Манами
 VAR_GLOBAL_ROUTE_CLEARED_AYASE,Завершен рут Аясэ
-VAR_GLOBAL_ROUTE_CLEARED_KANAKO_IF,Завершен бонусный рут Канако IF
-VAR_GLOBAL_PROLOGUE_COMPLETED,Пролог пройден
-VAR_GLOBAL_BONUS_ROUTE_UNLOCKED,Открыт бонусный рут
-VAR_GLOBAL_MANAMI_EPILOGUE,Открыт эпилог Манами
-VAR_GLOBAL_SPECIAL_SCENE_UNLOCKED,Особая сцена после всех концовок
-VAR_GLOBAL_QUIZ_COMPLETED,Пройден опросник пролога
-VAR_GLOBAL_AKAGI_ROUTE_UNLOCKED,Открыт рут друга Акаги
-VAR_GLOBAL_ROOM_INVASION_SEEN,Просмотрено вторжение в комнату
+VAR_GLOBAL_ROUTE_CLEARED_KANAKO_IF,Завершён бонусный рут MGIM
+VAR_GLOBAL_PROLOGUE_COMPLETED,Пройдены все 5 основных рутов (открыт O.R.E. #63)
+VAR_GLOBAL_BONUS_ROUTE_UNLOCKED,Открыт O.R.E. #62 «Обратная сторона»
+VAR_GLOBAL_MANAMI_EPILOGUE,Завершена хорошая концовка Манами
+VAR_GLOBAL_SPECIAL_SCENE_UNLOCKED,Открыт O.R.E. #64
+VAR_GLOBAL_QUIZ_COMPLETED,Глобальный прогресс рута Акаги
+VAR_GLOBAL_AKAGI_ROUTE_UNLOCKED,Открыт O.R.E. #61 «Осмотр гостиницы»
+VAR_GLOBAL_ROOM_INVASION_SEEN,Просмотрен опенинг Disc 1
 VAR_GLOBAL_CREDITS_SEEN,Просмотрены финальные титры
-VAR_GLOBAL_KIRINO_BONUS_SEEN,Бонусная ветка Кирино
+VAR_GLOBAL_KIRINO_BONUS_SEEN,Просмотрен особый ролик Кирино
 VAR_GLOBAL_AYASE_BAD_END_SEEN,Просмотрен плохой финал Аясэ
-VAR_GLOBAL_MANAMI_SUMMER_SEEN,Просмотрено лето Манами
-VAR_GLOBAL_ALL_CLEAR_CHECK,Проверка открытия всех веток
+VAR_GLOBAL_MANAMI_SUMMER_SEEN,Пройдены обе концовки Манами
+VAR_GLOBAL_ALL_CLEAR_CHECK,Первая концовка пройдена (открыты опции Two-Shot)
 VAR_GLOBAL_ENDING_NUMBER,Номер полученной концовки (1..11)
 VAR_GLOBAL_ENDING_REGISTERED,Флаг фиксации концовки в галерее
-VAR_GLOBAL_AYASE_CARNAGE_SEEN,Секретная концовка 'Резня Аясэ'
-VAR_GLOBAL_BONUS_MGIM_SEEN,Просмотрен бонусный рут MGIM
-VAR_GLOBAL_BONUS_LAKA_SEEN,Просмотрен бонусный рут LAKA
+VAR_GLOBAL_AYASE_CARNAGE_SEEN,Показано уведомление об открытии O.R.E. #64
+VAR_GLOBAL_BONUS_MGIM_SEEN,Показано уведомление об открытии O.R.E. #62
+VAR_GLOBAL_BONUS_LAKA_SEEN,Показано уведомление об открытии O.R.E. #61
 VAR_GLOBAL_CG_COMMENTARY_UNLOCKED,Комментарии к CG №2 (100% CG) Disc 1
 VAR_GLOBAL_DISC1_MASTER_CLEAR,Мастер-флаг завершения Disc 1
-VAR_D2_MANAMI_TRIP_FLAG_1,Поездка Манами: маршрут 1
-VAR_D2_MANAMI_TRIP_FLAG_2,Поездка Манами: финальное утро
-VAR_D2_TSUKKOMI_ROUND_COUNTER,Цуккоми Disc 2: счётчик раундов
-VAR_D2_TSUKKOMI_SUCCESS_FLAG,Цуккоми Disc 2: победа в раунде
+VAR_D2_MANAMI_TRIP_FLAG_1,Флаг отладки / CERO-проверки
+VAR_D2_MANAMI_TRIP_FLAG_2,Режим проверки CERO
+VAR_D2_TSUKKOMI_ROUND_COUNTER,Two-Shot диалог Disc 2: раунды
+VAR_D2_TSUKKOMI_SUCCESS_FLAG,Two-Shot диалог Disc 2: победа в раунде
+VAR_D2_DISC1_SAVE_STATUS,Статус сохранения Disc 1 (UMD)
+VAR_D2_DISC1_ROUTE_STATUS,Статус сохранения Disc 1 (PSN)
 VAR_D2_PROLOGUE_SELECTION_A,Пролог Disc 2: выбор ветки A
 VAR_D2_PROLOGUE_SELECTION_B,Пролог Disc 2: выбор ветки B
-VAR_D2_SENA_BRANCH_ID,Рут Сэны: ID выбранной ветки
-VAR_D2_KIRINO_EVENT_FLAG,Сюжетный флаг Кирино Disc 2
+VAR_D2_SENA_BRANCH_ID,Рут Сэны: обратный отсчёт событий
+VAR_D2_KIRINO_EVENT_FLAG,Пообещал Аясэ сделать Кирино счастливой
 VAR_D2_KIRINO_AFFECTION,Очки симпатии Кирино Disc 2
-VAR_D2_KURONEKO_BRANCH_FLAG,Развилка рута Куронэко Disc 2
+VAR_D2_KURONEKO_BRANCH_FLAG,Победа в Two-Shot диалоге с Куронэко
 VAR_D2_KURONEKO_AFFECTION,Очки симпатии Куронэко Disc 2
-VAR_D2_SAORI_BRANCH_FLAG,Развилка рута Саори Disc 2
-VAR_D2_SAORI_QUIZ_SCORE,Очки викторины Саори Disc 2
-VAR_D2_MANAMI_KYOTO_PROGRESS,Прогресс поездки в Киото с Манами
-VAR_D2_MANAMI_HOTEL_NIGHT,Ночь в гостинице с Манами
+VAR_D2_SAORI_BRANCH_FLAG,Принял настоящую Саори
+VAR_D2_SAORI_QUIZ_SCORE,Выбор образа Саори
+VAR_D2_MANAMI_KYOTO_PROGRESS,Выбор очков Манами
+VAR_D2_MANAMI_HOTEL_NIGHT,Победа в Two-Shot диалоге в гостинице с Манами
 VAR_D2_MANAMI_AFFECTION,Очки симпатии Манами Disc 2
-VAR_D2_MANAMI_FUTON_EVENT,Событие перед сном с Манами
-VAR_D2_KANAKO_KARAOKE_FLAG,Поход в караоке с Канако
-VAR_D2_SENA_DUTY_CHOICE,Выбор дежурства с Сэной
-VAR_D2_SENA_KISS_BRANCH,Развилка поцелуя Сэны
+VAR_D2_MANAMI_FUTON_EVENT,Событие с картой баллов Манами
+VAR_D2_KANAKO_KARAOKE_FLAG,Подшутил над Канако
+VAR_D2_SENA_DUTY_CHOICE,Победа в Two-Shot диалоге с Сэной в клубе
+VAR_D2_SENA_KISS_BRANCH,Просмотрено событие с Сэной в клубе
 VAR_D2_KANAKO_AFFECTION,Очки симпатии Канако Disc 2
-VAR_D2_KANAKO_DISPUTE_1,Спор с Канако раунд 1
-VAR_D2_KANAKO_DISPUTE_2,Спор с Канако раунд 2
-VAR_D2_KANAKO_LOVE_PROOF,Доказательство любви Канако
-VAR_D2_KANAKO_KIRINO_TALK,Разговор с Кирино о Канако
-VAR_D2_YAMINEKO_ROUTE_CLEAR,Развилка и завершение рута Яминэко
-VAR_D2_KANAKO_LOVE_EVENT,Флаг влюблённости Канако
-VAR_D2_KANAKO_ADVICE_FLAG,Жизненная консультация Канако
-VAR_D2_GLOBAL_DISC1_TRANSFER,Флаг импорта сохранений Disc 1
-VAR_D2_GLOBAL_DAISUKE_ROUTE_CLEARED,Завершен рут Дайсукэ
-VAR_D2_GLOBAL_COMMON_EPILOGUE,Открыт общий эпилог Disc 2
+VAR_D2_KANAKO_DISPUTE_1,Победа в 1-м Two-Shot диалоге с Канако
+VAR_D2_KANAKO_DISPUTE_2,Победа во 2-м Two-Shot диалоге с Канако
+VAR_D2_KANAKO_LOVE_PROOF,Смущённая реакция Канако
+VAR_D2_KANAKO_KIRINO_TALK,Убедил Кирино насчёт Канако
+VAR_D2_YAMINEKO_ROUTE_CLEAR,Победа в Two-Shot диалоге с Яминэко
+VAR_D2_KANAKO_LOVE_EVENT,Просмотрено событие доказательства любви Канако
+VAR_D2_KANAKO_ADVICE_FLAG,Просмотрено событие с лупой Канако
+VAR_D2_GLOBAL_DISC1_TRANSFER,Первая концовка Disc 2 пройдена (открыты опции Two-Shot)
+VAR_D2_GLOBAL_PROLOGUE_ORES_GIVEN,Выданы стартовые O.R.E. Disc 2
+VAR_D2_GLOBAL_KIRINO_ORE_111_GIVEN,Выдан O.R.E. #111 в руте Кирино
+VAR_D2_GLOBAL_DAISUKE_ROUTE_CLEARED,Выбор очков Манами (глобальный)
+VAR_D2_GLOBAL_COMMON_EPILOGUE,Просмотрены титры Disc 2
 VAR_D2_GLOBAL_ENDING_ID,Номер полученного финала Disc 2 (2..16)
 VAR_D2_GLOBAL_ENDING_REGISTERED,Фиксация финала в галерее Disc 2
 VAR_D2_GLOBAL_KANAKO_BONUS_FLAG,Бонусный флаг Канако Disc 2
@@ -819,8 +823,8 @@ DISCORD_ROUTE_BONUS,Бонусная ветка
 DISCORD_DISC,Диск
 DISCORD_PLAYING_GAME,В игре
 DISCORD_READING_STORY,Чтение истории
-DISCORD_TSUKKOMI_TITLE,Режим O.S.I.S. (Цуккоми)
-DISCORD_TSUKKOMI_DESC,2Shot диалог
+DISCORD_TSUKKOMI_TITLE,Two-Shot диалог
+DISCORD_TSUKKOMI_DESC,В Two-Shot диалоге
 DISCORD_ORE_TITLE,Выбор O.R.E.
 DISCORD_ORE_DESC,Принятие ключевого решения
 DISCORD_WATCHING_VIDEO,Просмотр видеоролика
@@ -835,7 +839,7 @@ DISCORD_SUBMENU_CG,Галерея CG
 DISCORD_SUBMENU_MUSIC,Музыкальная комната
 DISCORD_SUBMENU_SCENES,Просмотр сцен
 DISCORD_SUBMENU_FLOWMAP,Карта переходов
-DISCORD_SUBMENU_ORE,Блокнот O.R.E.
+DISCORD_SUBMENU_ORE,O.R.E.
 DISCORD_SUBMENU_SETTINGS,Настройки
 MENU_REACTION_KIRINO_TRUE,...Уши прочисти! Я... спасибо тебе.
 MENU_REACTION_KIRINO_NORMAL,Просто подожди! Я обязательно всё вспомню!
@@ -921,43 +925,53 @@ FLOWMAP_ENDING_SHORT_NORMAL,Финал
 FLOWMAP_WIN_SCORE_COND,Набрать от %d очков
 FLOWMAP_WIN_ANSWERS_COND,Дать от %d верных ответов
 FLOWMAP_TSUKKOMI_FLAG_FORMAT,Флаг v%d = 1
-FLOWMAP_TSUKKOMI_STEP_TITLE,Цуккоми %s
-FLOWMAP_ORE_STEP,O.R.E. #%d «%s»%s
-FLOWMAP_ORE_ANY_STEP,Любая тема: %s%s
-FLOWMAP_ORE_ITEM_QUOTE,#%d «%s»
-FLOWMAP_ORE_TIMEOUT_SINGLE,Пропуск O.R.E. (таймаут)
-FLOWMAP_ORE_TIMEOUT_SPECIFIC,Пропуск O.R.E. #%d (таймаут)
-FLOWMAP_ORE_TIMEOUT_MULTI,%d× Пропуск O.R.E. (таймаут)
+FLOWMAP_TSUKKOMI_STEP_TITLE,Two-Shot диалог (%s)
+FLOWMAP_ORE_STEP,Использовать O.R.E. #%02d «%s»%s
+FLOWMAP_ORE_ANY_STEP,Использовать любую O.R.E.: %s%s
+FLOWMAP_ORE_ITEM_QUOTE,#%02d «%s»
+FLOWMAP_ORE_TIMEOUT_SINGLE,Пропустить O.R.E.
+FLOWMAP_ORE_TIMEOUT_SPECIFIC,Пропустить O.R.E. #%02d
+FLOWMAP_ORE_TIMEOUT_MULTI,%d× Пропустить O.R.E.
+FLOWMAP_ORE_SKIP_LIST,Пропустить O.R.E. %s
 FLOWMAP_LINES_SINGULAR,реплика
 FLOWMAP_LINES_FEW,реплики
 FLOWMAP_LINES_PLURAL,реплик
 FLOWMAP_LINES_SUFFIX, (%d %s)
-COND_CKUR_DISPUTE_ERRORS,Ошибки в споре с Куронэко (уход на плохую ветку)
-COND_CKUR_DISPUTE_SUCCESS,Успех в споре с Куронэко (продолжение рута)
-COND_CKUR_TRUE_ROUTE,Истинный путь: правильный выбор тем O.R.E. (True Ending)
-COND_CKUR_GOOD_ROUTE,Хороший путь: допущены ошибки в темах O.R.E. (Good Ending)
-COND_EMAN_KEY_ORE_USED,Использована ключевая тема O.R.E. Манами
-COND_EMAN_KEY_ORE_UNUSED,Ключевая тема Манами не использована
-COND_EMAN_ROUTE_ACCEPT,Выбор пути Манами (успех)
-COND_EMAN_ROUTE_REJECT,Отказ от пути Манами
-COND_FAYA_INTERROGATION1_WIN,Успех в первом допросе Аясэ
-COND_FAYA_INTERROGATION1_FAIL,Провал в первом допросе Аясэ
-COND_FAYA_FINAL_WIN,Успех в финальном допросе Аясэ (True Ending)
-COND_FAYA_FINAL_FAIL,Провал в финальном допросе Аясэ
-COND_DSAO_TRUST_HIGH,Высокий уровень доверия Саори
-COND_DSAO_TRUST_LOW,Недостаточно доверия Саори
+COND_CKUR_DISPUTE_ERRORS,Не пообещал быть рядом с Куронэко
+COND_CKUR_DISPUTE_SUCCESS,Пообещал быть рядом с Куронэко
+COND_CKUR_TRUE_ROUTE,Принял признание Куронэко
+COND_CKUR_GOOD_ROUTE,Не принял признание Куронэко
+COND_EMAN_KEY_ORE_USED,Успокоил конфликт с Кирино в руте Манами
+COND_EMAN_KEY_ORE_UNUSED,Не успокоил конфликт с Кирино
+COND_EMAN_ROUTE_ACCEPT,Выбрал Манами в разговоре с Куронэко
+COND_EMAN_ROUTE_REJECT,Не выбрал Манами
+COND_FAYA_INTERROGATION1_WIN,Поддразнил Канако (ветка Канако IF)
+COND_FAYA_INTERROGATION1_FAIL,Притворился непонимающим с Канако
+COND_FAYA_FINAL_WIN,Сказал Кирино об отношениях с Аясэ
+COND_FAYA_FINAL_FAIL,Скрыл от Кирино отношения с Аясэ
+COND_DSAO_TRUST_HIGH,Убедил Саори оставаться собой
+COND_DSAO_TRUST_LOW,Не убедил Саори
+COND_D1_SISCALY_DECLINED,Отказ от турнира Сискали
+COND_D1_SISCALY_JOINED,Участие в турнире Сискали
+COND_D1_MERURU_HAS,Есть региональная «Мэруру»
+COND_D1_MERURU_LOST,Без региональной «Мэруру»
+COND_D2_SAORI_PREF_GLASSES,Выбрана Саори в очках (Саори Бадзина)
+COND_D2_SAORI_PREF_TRUE,Выбрана настоящая Саори (без очков)
+COND_D2_SAORI_PREF_BOTH,Выбраны оба образа Саори
+COND_D2_MANAMI_GLASSES_ON,Выбрана Манами в очках
+COND_D2_MANAMI_GLASSES_OFF,Выбрана Манами без очков
 COND_ROUTE_IF_BAD,IF / Плохой финал
 COND_ROUTE_SELECTED,Выбран маршрут %s
 COND_ROUTE_NOT_SELECTED,Маршрут %s не выбран
 COND_TEAM_SELECTED,Выбор команды %s в Акибе
 COND_TEAM_NOT_SELECTED,Команда %s не выбрана
-COND_TSUKKOMI_WIN,Победа в диалоге Цуккоми
-COND_TSUKKOMI_FAIL,Поражение / таймаут в диалоге Цуккоми
-COND_TSUKKOMI_CORRECT_COUNT,Правильных ответов в Цуккоми %s %d
-COND_TSUKKOMI_CRITICAL,Выбор критической реплики Цуккоми (%s %d)
-COND_D2_DISC1_SAVE,Проверка SYSTEM.DAT первой части (%s %d)
-COND_D2_DISC1_ROUTE,Проверка прохождения ключевых рутов первой части (%s %d)
-COND_D2_SENA_BRANCH,Выбрана ветка рута Сэны #%d
+COND_TSUKKOMI_WIN,Победа в Two-Shot диалоге
+COND_TSUKKOMI_FAIL,Поражение в Two-Shot диалоге
+COND_TSUKKOMI_CORRECT_COUNT,Верных ответов в Two-Shot диалоге %s %d
+COND_TSUKKOMI_CRITICAL,Критический выбор Two-Shot диалога (%s %d)
+COND_D2_DISC1_SAVE,Сохранение Disc 1 (%s %d)
+COND_D2_DISC1_ROUTE,Пройденные руты Disc 1 (%s %d)
+COND_D2_SENA_BRANCH,Рут Сэны: обратный отсчёт событий (%d)
 COND_AFFECTION_CMP,Симпатия %s %s %d
 COND_INACTIVE_FORMAT,%s (не выполнено)
 COND_GENERIC_CMP,%s %s %d
@@ -990,10 +1004,149 @@ ANDROID_NOTIF_INSTALL_FAILED,Ошибка установки ресурсов
 SETTINGS_HAPTICS_TITLE,Тактильный отклик
 SETTINGS_HAPTICS_DESC,"Вибрация при тряске экрана, выборах и интерактивных сценах"
 SAVE_CORRUPT_GLOBAL_TITLE,Глобальное сохранение повреждено
-SAVE_CORRUPT_GLOBAL_MSG,"Файл глобального прогресса и его резервная копия повреждены и перемещены в карантин. Вы можете сбросить прогресс (с сохранением архивной копии) или продолжить в режиме чтения."
+SAVE_CORRUPT_GLOBAL_MSG,Файл глобального прогресса и его резервная копия повреждены и перемещены в карантин. Вы можете сбросить прогресс (с сохранением архивной копии) или продолжить в режиме чтения.
 SAVE_CORRUPT_RESET_BTN,Сбросить прогресс
 SAVE_CORRUPT_READONLY_BTN,Режим чтения
 SAVE_FUTURE_GLOBAL_TITLE,Обнаружена более новая версия сохранения
 SAVE_FUTURE_GLOBAL_MSG,"Файл глобального прогресса создан в более новой версии игры. Чтобы избежать потери данных, глобальный прогресс переведён в режим чтения."
 TOAST_SAVE_NEWER_VERSION,Это сохранение создано в более новой версии игры и не может быть загружено.
 TOAST_SAVE_MIGRATION_PARTIAL,Некоторые устаревшие слоты не удалось мигрировать; они перемещены в карантин.
+COMMON_DELETE,Delete
+INSTALLER_TAB_ISO,ISO Install
+INSTALLER_TAB_LAN,LAN Transfer
+INSTALLER_TAB_PACKS,Manage Packs
+INSTALLER_BTN_OPEN_FOLDER,Open Packs Folder
+INSTALLER_BTN_RESET_BASE,Reset Base Packs
+INSTALLER_BTN_VERIFY_PACKS,Verify Integrity
+INSTALLER_PROGRESS_META,Elapsed: %s · Remaining: %s
+INSTALLER_SUMMARY_LINE,Installed %d files · Saved %s via deduplication · Time: %s
+INSTALLER_STATUS_CANCELLED,Installation cancelled. Existing packs were not modified.
+INSTALLER_STATUS_CANCELLING,Cancelling installation...
+INSTALLER_FOOTER_BUSY,Operation in progress...
+INSTALLER_FOOTER_READY,Ready to play · Base: %s · Optional packs: %d
+INSTALLER_FOOTER_REQUIRED,"Base assets required · Install from UMD ISOs, receive over Wi-Fi (LAN), or import .pck files."
+INSTALLER_PACKS_GROUP_BASE,Base Game Packs
+INSTALLER_PACKS_GROUP_HD,HD Texture Packs (1080p)
+INSTALLER_PACKS_GROUP_4K,4K UHD Texture Packs
+INSTALLER_PACKS_GROUP_LANG,Language Packs
+INSTALLER_PACKS_NONE_INSTALLED,None installed
+INSTALLER_PACKS_DND_HINT,Tip: Drag and drop .pck or .iso files directly onto this window to import or select them.
+INSTALLER_PACK_VALID,Valid
+INSTALLER_PACK_CORRUPT,Corrupted
+INSTALLER_PACK_VERIFIED,Verified (%d files)
+INSTALLER_IMPORTING_PROGRESS,Importing pack %d/%d: %s
+INSTALLER_IMPORT_MULTI_OK,Successfully imported %d pack(s).
+INSTALLER_IMPORT_MULTI_PARTIAL,"Imported %d pack(s), %d failed."
+INSTALLER_VERIFYING_PROGRESS,Verifying pack %d/%d: %s
+INSTALLER_VERIFY_ALL_OK,All %d pack(s) passed integrity verification.
+INSTALLER_VERIFY_ISSUES,"Integrity check finished: %d valid, %d corrupted."
+INSTALLER_CONFIRM_DELETE_TITLE,Delete Pack?
+INSTALLER_CONFIRM_DELETE_MSG,Are you sure you want to delete %s? You can re-import or rebuild it anytime.
+INSTALLER_CONFIRM_RESET_TITLE,Reset Base Game Packs?
+INSTALLER_CONFIRM_RESET_MSG,"This will delete the installed base packs (media, images, misc, scenarios, lang_base). Your save files will not be deleted."
+INSTALLER_TOAST_PACK_DELETED,Deleted pack: %s
+INSTALLER_TOAST_BASE_RESET,Base game packs have been removed.
+INSTALLER_ERR_DELETE_FAILED,Failed to delete pack: %s
+LAN_ROLE_RECEIVE,Receive Packs
+LAN_ROLE_SEND,Send Packs
+LAN_GUIDE_TITLE,Step-by-Step Wi-Fi Transfer Guide
+LAN_GUIDE_THIS_DEVICE,On This Device
+LAN_GUIDE_OTHER_DEVICE,On Second Device
+LAN_STEP_1_SHORT,Prepare Wi-Fi
+LAN_STEP_2_SHORT,Connect
+LAN_STEP_3_SHORT,Approve & Select
+LAN_STEP_4_SHORT,Transfer
+LAN_GUIDE_RECV_S1_THIS,"Keep both devices on the same Wi-Fi network, stay in 'Receive Packs', and wait for the Sender to appear below."
+LAN_GUIDE_RECV_S1_OTHER,"Open the Asset Installer on the device that already has the game installed, switch to 'LAN Transfer' -> 'Send Packs', and press 'Start Sharing'."
+LAN_GUIDE_RECV_S2_THIS,"Tap 'Connect' next to the discovered device, or type its IP:Port into Manual Connect."
+LAN_GUIDE_RECV_S2_OTHER,Watch for the incoming connection prompt and press 'Accept' to allow this device to read the pack list.
+LAN_GUIDE_RECV_S3_THIS,"Choose which packs to download (Base, HD, 4K, Languages). Already matching files are auto-skipped. Press 'Start Download'."
+LAN_GUIDE_RECV_S3_OTHER,Keep the app open while the Receiver chooses packs and starts the transfer.
+LAN_GUIDE_RECV_S4_THIS,"Downloading and verifying SHA-256 checksums. If Wi-Fi drops, reconnecting resumes automatically from the saved offset."
+LAN_GUIDE_RECV_S4_OTHER,Sending selected packs over local Wi-Fi. Keep the app open until the transfer completes.
+LAN_GUIDE_SEND_S1_THIS,Press 'Start Sharing' below to broadcast this device on your local Wi-Fi network.
+LAN_GUIDE_SEND_S1_OTHER,"Open the Asset Installer on the second device, switch to 'LAN Transfer', and stay in 'Receive Packs'."
+LAN_GUIDE_SEND_S2_THIS,"Wait for the Receiver to connect. If auto-discovery is blocked by your router, share the IP:Port shown below."
+LAN_GUIDE_SEND_S2_OTHER,Select this device in 'Devices on Local Wi-Fi' (or type the IP:Port manually) and press 'Connect'.
+LAN_GUIDE_SEND_S3_THIS,"Tap 'Accept' on the incoming request card below, then wait for the Receiver to pick which packs to download."
+LAN_GUIDE_SEND_S3_OTHER,"Once accepted, pick the desired packs (Base, HD, 4K, Languages) and press 'Start Download'."
+LAN_GUIDE_SEND_S4_THIS,Streaming packs over local Wi-Fi. Keep this screen open until all files are verified by the Receiver.
+LAN_GUIDE_SEND_S4_OTHER,"Receiving and verifying packs. Once finished, press 'Launch Game' to start playing."
+LAN_RADAR_TITLE,Devices on Local Wi-Fi
+LAN_RADAR_EMPTY,Searching local Wi-Fi for devices in 'Send Packs' mode... Make sure both devices are on the same network.
+LAN_BTN_REFRESH,Refresh
+LAN_MANUAL_TITLE,Manual Connect (Fallback if Auto-Discovery is Blocked)
+LAN_MANUAL_PLACEHOLDER,Enter Sender IP:Port (e.g. 192.168.1.42:54321)
+LAN_BTN_CONNECT,Connect
+LAN_BTN_DISCONNECT,Disconnect
+LAN_BTN_START_DOWNLOAD,Start Download
+LAN_BTN_START_SHARING,Start Sharing
+LAN_BTN_STOP_SHARING,Stop Sharing
+LAN_BTN_COPY_ADDR,Copy Address
+LAN_BTN_ACCEPT,Accept
+LAN_BTN_REJECT,Reject
+LAN_SEND_ADDR_LABEL,Local Address (for Manual Connect)
+LAN_SEND_NO_PACKS,No installed packs found on this device. Install from ISO or import .pck files first.
+LAN_SEND_PACKS_SUMMARY,Ready to share %d installed pack(s) (%s total).
+LAN_APPROVAL_TITLE,Incoming Connection Request
+LAN_APPROVAL_BODY,"%s (%s, %s) wants to view and download your installed game packs. Allow this connection?"
+LAN_CATALOG_TITLE,Available Packs on Sender
+LAN_CATALOG_SUMMARY,Selected: %d pack(s) (%s to download) · %d already matching (auto-skipped)
+LAN_PACKS_UNIT,packs
+LAN_TAG_NEW,New
+LAN_TAG_UPDATE,Update
+LAN_TAG_MATCHING,Already Installed
+LAN_TAG_RESUMED,Resumed from
+LAN_TAG_RESUME_PCT,Resume (%d%%)
+LAN_STATUS_LISTENING,Waiting for a Receiver device to connect on your Wi-Fi...
+LAN_STATUS_INCOMING_REQUEST,Incoming connection — tap Accept or Reject below.
+LAN_STATUS_PREPARING_CATALOG,Computing pack checksums for transfer catalog...
+LAN_STATUS_WAITING_RECEIVER_CHOICE,Connected · Waiting for Receiver to select packs...
+LAN_STATUS_SENDING,Sending packs to Receiver...
+LAN_STATUS_CONNECTING,Connecting to Sender...
+LAN_STATUS_WAIT_APPROVAL,Connected · Waiting for Sender to tap 'Accept'...
+LAN_STATUS_ANALYZING_CATALOG,Comparing Sender catalog with local packs...
+LAN_STATUS_TRANSFERRING,Transferring game packs over Wi-Fi...
+LAN_PHASE_HASHING,Preparing checksums (%d/%d)...
+LAN_PHASE_SENDING,Sending pack %d/%d
+LAN_PHASE_RECEIVING,Downloading pack %d/%d
+LAN_PHASE_VERIFYING,Verifying SHA-256 & PCK integrity: %s
+LAN_PROGRESS_METRICS,Overall: %.1f%% (%s / %s) · Speed: %s · Remaining: %s
+LAN_RESULT_SUCCESS,Transfer complete! %d pack(s) transferred (%s) · %d skipped.
+LAN_RESULT_ALL_UP_TO_DATE,All %d pack(s) are already up to date on this device!
+LAN_RESULT_CANCELLED,Transfer cancelled. Partial downloads are saved and will resume on reconnect.
+LAN_RESULT_FAILED,Transfer failed: %s
+LAN_ERR_INVALID_ADDR,Invalid address format. Use IP:Port (for example 192.168.1.42:54321).
+LAN_ERR_REJECTED,Connection was rejected by the Sender.
+LAN_ERR_TIMEOUT,Approval request timed out on the Sender.
+LAN_ERR_START_SERVER,Failed to start local transfer server.
+LAN_ERR_CONNECT_FAILED,Failed to connect to the specified device.
+LAN_TOAST_ADDR_COPIED,Copied address: %s
+LAN_NOTIF_SENDING_TITLE,Sending Packs Over Wi-Fi
+LAN_NOTIF_RECEIVING_TITLE,Receiving Packs Over Wi-Fi
+LAN_NOTIF_DONE_OK,LAN Pack Transfer Complete
+LAN_NOTIF_DONE_FAIL,LAN Pack Transfer Failed
+LAN_HELP_TITLE,Device Not Found? Troubleshooting
+LAN_HELP_BODY,"1) Ensure both devices are on the same Wi-Fi network (Guest Wi-Fi / AP isolation blocks local connections).  2) On Windows or Linux, allow OreImouto Re:Port through the firewall (UDP 47582 and local TCP).  3) If the device does not appear automatically, type the IP:Port shown on the Sender into Manual Connect.  4) If Wi-Fi drops mid-file, reconnect — partially downloaded packs automatically resume from the last saved offset."
+FLOWMAP_NEXT_SCENE_HEADER,Следующая сцена
+FLOWMAP_UNEXPLORED_SCENE,Неизведанная сцена
+FLOWMAP_TWOSHOT_HEADER,Two-Shot диалог
+FLOWMAP_TWOSHOT_REPLY,Ответить
+FLOWMAP_TWOSHOT_PASS,Промолчать
+FLOWMAP_ORE_TOOLTIP_ID,O.R.E. #%02d
+FLOWMAP_ORE_TOOLTIP_LOCKED,Не получено
+FLOWMAP_COND_JOIN_AND, и 
+FLOWMAP_COND_JOIN_OR, или 
+FLOWMAP_ORE_OBTAINED,Полученные O.R.E.
+FLOWMAP_CHARACTERS_HEADER,Персонажи
+FLOWMAP_ORE_REQUIRES_UNOBTAINED,Требуется неполученный O.R.E.
+FLOWMAP_STORY_CONTINUES,Продолжение сюжета
+FLOWMAP_MULTI_ENDINGS_HEADER,Концовки (%d/%d)
+FLOWMAP_STAGE_CLEARED,Пройдено
+FLOWMAP_STAGE_LOCKED,Не пройдено
+FLOWMAP_LAKA_STAGE_1_TITLE,Концовка 1: Хаос на Комикете
+FLOWMAP_LAKA_STAGE_1_DESC,Первое посещение бонусной главы Акаги. Прорваться сквозь толпу на Комикете.
+FLOWMAP_LAKA_STAGE_2_TITLE,Концовка 2: Встреча в бане
+FLOWMAP_LAKA_STAGE_2_DESC,Повторное прохождение после 1-й концовки. Открывает O.R.E. #61.
+FLOWMAP_LAKA_STAGE_3_TITLE,Концовка 3: Вмешательство Сэны
+FLOWMAP_LAKA_STAGE_3_DESC,Финальное прохождение после 2-й концовки или полного закрытия 1-го диска.

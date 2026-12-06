@@ -115,10 +115,6 @@ SETTINGS_MODE_FULLSCREEN,フルスクリーン
 SETTINGS_MODE_BORDERLESS,ボーダーレス
 SETTINGS_RESOLUTION_TITLE,解像度
 SETTINGS_RESOLUTION_DESC,ウィンドウモード時の画面解像度
-SETTINGS_ASPECT_TITLE,アスペクト比
-SETTINGS_ASPECT_DESC,画面比率の調整モード
-SETTINGS_ASPECT_COVER,画面全体に拡大
-SETTINGS_ASPECT_ORIGINAL,オリジナル（16:9）
 SETTINGS_VSYNC_TITLE,垂直同期（VSync）
 SETTINGS_VSYNC_DESC,画面のティアリングを抑える垂直同期
 SETTINGS_REBIND_DESC,項目をクリックしてキーまたはボタンを割り当てます
@@ -257,9 +253,10 @@ INSTALLER_DISC2_TITLE,ディスク2: 俺の妹がこんなに可愛いわけが�
 INSTALLER_DISCS_HEADER,オリジナルUMDディスクイメージ
 INSTALLER_STATUS_NOT_INSTALLED,未インストール
 INSTALLER_STATUS_INSTALLED,インストール済み (%s)
+INSTALLER_BADGE_INSTALLED,Installed
 INSTALLER_BROWSE_BTN,参照...
-INSTALLER_PATH_EDIT1,ディスク1のISOパス (oreimo-v1.1.iso)...
-INSTALLER_PATH_EDIT2,ディスク2のISOパス (oreimo2-v0.2.iso)...
+INSTALLER_PATH_EDIT1,ディスク1のISOパス...
+INSTALLER_PATH_EDIT2,ディスク2のISOパス...
 INSTALLER_BTN_UNIFIED,ゲームリソースをインストール
 INSTALLER_BTN_REINSTALL,ゲームリソースを再インストール
 INSTALLER_BTN_LAUNCH,ゲームを起動
@@ -303,6 +300,7 @@ SAVELOAD_CARD_HEADER,セーブデータ
 NOVEL_TOAST_SAVE_DISABLED_INTERACTIVE,インタラクティブ中はセーブできません
 NOVEL_TOAST_QSAVE_DONE,クイックセーブ [スロットQ] 完了
 NOVEL_TOAST_QSAVE_EMPTY,クイックセーブデータがありません
+NOVEL_TOAST_VIDEO_SKIP_LOCKED,初回再生中はムービーをスキップできません
 NOVEL_AUTOSAVE_BG_REASON,バックグラウンド
 NOVEL_AUTOSAVE_CLOSE_REASON,ゲーム終了
 COLLECTION_PROMPT_TABS,タブ
@@ -353,6 +351,7 @@ FLOWMAP_ORE_COND_MET,条件達成: %s
 FLOWMAP_ROUTE_COMPLETE,ルート完了
 FLOWMAP_UNEXPLORED_TARGET,%s (未探索)
 FLOWMAP_DIRECT_TRANSITION,直接遷移
+FLOWMAP_COND_OTHERWISE,Conditions for Other Paths Not Met
 FLOWMAP_TSUKKOMI_WIN,ツッコミ会話: 勝利
 FLOWMAP_TSUKKOMI_LOSE,ツッコミ会話: 敗北
 FLOWMAP_CHOICE_VARIANTS,選択肢 (%d):
@@ -594,6 +593,7 @@ VAR_ROUTE_SELECTED_AYASE,ディスパッチャー：あやせルート選択
 VAR_ROUTE_SELECTED_IF_BAD,ディスパッチャー：IF / バッドエンド選択
 VAR_KURONEKO_PROPOSAL,黒猫の提案
 VAR_PROLOGUE_INTRO_CHOICE,プロローグ選択肢
+VAR_DEBUG_MENU_FLAG,Debug Menu Flag
 VAR_GLOBAL_ROUTE_CLEARED_KIRINO,桐乃ルートクリア
 VAR_GLOBAL_ROUTE_CLEARED_KURONEKO,黒猫ルートクリア
 VAR_GLOBAL_ROUTE_CLEARED_SAORI,沙織ルートクリア
@@ -623,6 +623,8 @@ VAR_D2_MANAMI_TRIP_FLAG_1,麻奈実旅行：ルート1
 VAR_D2_MANAMI_TRIP_FLAG_2,麻奈実旅行：最後の朝
 VAR_D2_TSUKKOMI_ROUND_COUNTER,ツッコミ Disc 2：ラウンドカウント
 VAR_D2_TSUKKOMI_SUCCESS_FLAG,ツッコミ Disc 2：勝利フラグ
+VAR_D2_DISC1_SAVE_STATUS,Disc 1 Save Status (UMD)
+VAR_D2_DISC1_ROUTE_STATUS,Disc 1 Save Status (PSN)
 VAR_D2_PROLOGUE_SELECTION_A,Disc 2 プロローグ：ルートA選択
 VAR_D2_PROLOGUE_SELECTION_B,Disc 2 プロローグ：ルートB選択
 VAR_D2_SENA_BRANCH_ID,瀬菜ルート：選択分岐ID
@@ -648,6 +650,8 @@ VAR_D2_YAMINEKO_ROUTE_CLEAR,闇猫ルート分岐・クリア
 VAR_D2_KANAKO_LOVE_EVENT,加奈子恋心フラグ
 VAR_D2_KANAKO_ADVICE_FLAG,加奈子人生相談フラグ
 VAR_D2_GLOBAL_DISC1_TRANSFER,Disc 1 セーブ引き継ぎフラグ
+VAR_D2_GLOBAL_PROLOGUE_ORES_GIVEN,Disc 2 Starting O.R.E.s Granted
+VAR_D2_GLOBAL_KIRINO_ORE_111_GIVEN,Kirino Route O.R.E. #111 Granted
 VAR_D2_GLOBAL_DAISUKE_ROUTE_CLEARED,大介ルートクリア
 VAR_D2_GLOBAL_COMMON_EPILOGUE,Disc 2 共通エピローグ解放
 VAR_D2_GLOBAL_ENDING_ID,到達エンディング番号 Disc 2（2〜16）
@@ -928,6 +932,7 @@ FLOWMAP_ORE_ITEM_QUOTE,#%d「%s」
 FLOWMAP_ORE_TIMEOUT_SINGLE,O.R.E.スキップ（時間切れ）
 FLOWMAP_ORE_TIMEOUT_SPECIFIC,O.R.E. #%d スキップ（時間切れ）
 FLOWMAP_ORE_TIMEOUT_MULTI,%d回 O.R.E.スキップ（時間切れ）
+FLOWMAP_ORE_SKIP_LIST,Skip O.R.E. %s
 FLOWMAP_LINES_SINGULAR,セリフ
 FLOWMAP_LINES_FEW,セリフ
 FLOWMAP_LINES_PLURAL,セリフ
@@ -946,6 +951,15 @@ COND_FAYA_FINAL_WIN,あやせ最終尋問成功（True Ending）
 COND_FAYA_FINAL_FAIL,あやせ最終尋問失敗
 COND_DSAO_TRUST_HIGH,沙織の信頼度・高
 COND_DSAO_TRUST_LOW,沙織の信頼度不足
+COND_D1_SISCALY_DECLINED,Declined Siscaly Tournament
+COND_D1_SISCALY_JOINED,Joined Siscaly Tournament
+COND_D1_MERURU_HAS,Has Regional Edition Meruru
+COND_D1_MERURU_LOST,Without Regional Edition Meruru
+COND_D2_SAORI_PREF_GLASSES,Chose Glasses Saori (Saori Bajeena)
+COND_D2_SAORI_PREF_TRUE,Chose True Saori (Without Glasses)
+COND_D2_SAORI_PREF_BOTH,Chose Both Versions of Saori
+COND_D2_MANAMI_GLASSES_ON,Manami With Glasses Chosen
+COND_D2_MANAMI_GLASSES_OFF,Manami Without Glasses Chosen
 COND_ROUTE_IF_BAD,IF / バッドエンド
 COND_ROUTE_SELECTED,%sルート選択
 COND_ROUTE_NOT_SELECTED,%sルート未選択
@@ -997,3 +1011,142 @@ SAVE_FUTURE_GLOBAL_TITLE,新しいバージョンのセーブデータ
 SAVE_FUTURE_GLOBAL_MSG,グローバル進行データはより新しいバージョンのゲームで作成されています。データ損失を防ぐため、現在は読み取り専用モードになっています。
 TOAST_SAVE_NEWER_VERSION,このセーブデータはより新しいバージョンのゲームで作成されたため読み込めません。
 TOAST_SAVE_MIGRATION_PARTIAL,一部の旧セーブスロットを移行できなかったため隔離しました。
+COMMON_DELETE,Delete
+INSTALLER_TAB_ISO,ISO Install
+INSTALLER_TAB_LAN,LAN Transfer
+INSTALLER_TAB_PACKS,Manage Packs
+INSTALLER_BTN_OPEN_FOLDER,Open Packs Folder
+INSTALLER_BTN_RESET_BASE,Reset Base Packs
+INSTALLER_BTN_VERIFY_PACKS,Verify Integrity
+INSTALLER_PROGRESS_META,Elapsed: %s · Remaining: %s
+INSTALLER_SUMMARY_LINE,Installed %d files · Saved %s via deduplication · Time: %s
+INSTALLER_STATUS_CANCELLED,Installation cancelled. Existing packs were not modified.
+INSTALLER_STATUS_CANCELLING,Cancelling installation...
+INSTALLER_FOOTER_BUSY,Operation in progress...
+INSTALLER_FOOTER_READY,Ready to play · Base: %s · Optional packs: %d
+INSTALLER_FOOTER_REQUIRED,"Base assets required · Install from UMD ISOs, receive over Wi-Fi (LAN), or import .pck files."
+INSTALLER_PACKS_GROUP_BASE,Base Game Packs
+INSTALLER_PACKS_GROUP_HD,HD Texture Packs (1080p)
+INSTALLER_PACKS_GROUP_4K,4K UHD Texture Packs
+INSTALLER_PACKS_GROUP_LANG,Language Packs
+INSTALLER_PACKS_NONE_INSTALLED,None installed
+INSTALLER_PACKS_DND_HINT,Tip: Drag and drop .pck or .iso files directly onto this window to import or select them.
+INSTALLER_PACK_VALID,Valid
+INSTALLER_PACK_CORRUPT,Corrupted
+INSTALLER_PACK_VERIFIED,Verified (%d files)
+INSTALLER_IMPORTING_PROGRESS,Importing pack %d/%d: %s
+INSTALLER_IMPORT_MULTI_OK,Successfully imported %d pack(s).
+INSTALLER_IMPORT_MULTI_PARTIAL,"Imported %d pack(s), %d failed."
+INSTALLER_VERIFYING_PROGRESS,Verifying pack %d/%d: %s
+INSTALLER_VERIFY_ALL_OK,All %d pack(s) passed integrity verification.
+INSTALLER_VERIFY_ISSUES,"Integrity check finished: %d valid, %d corrupted."
+INSTALLER_CONFIRM_DELETE_TITLE,Delete Pack?
+INSTALLER_CONFIRM_DELETE_MSG,Are you sure you want to delete %s? You can re-import or rebuild it anytime.
+INSTALLER_CONFIRM_RESET_TITLE,Reset Base Game Packs?
+INSTALLER_CONFIRM_RESET_MSG,"This will delete the installed base packs (media, images, misc, scenarios, lang_base). Your save files will not be deleted."
+INSTALLER_TOAST_PACK_DELETED,Deleted pack: %s
+INSTALLER_TOAST_BASE_RESET,Base game packs have been removed.
+INSTALLER_ERR_DELETE_FAILED,Failed to delete pack: %s
+LAN_ROLE_RECEIVE,Receive Packs
+LAN_ROLE_SEND,Send Packs
+LAN_GUIDE_TITLE,Step-by-Step Wi-Fi Transfer Guide
+LAN_GUIDE_THIS_DEVICE,On This Device
+LAN_GUIDE_OTHER_DEVICE,On Second Device
+LAN_STEP_1_SHORT,Prepare Wi-Fi
+LAN_STEP_2_SHORT,Connect
+LAN_STEP_3_SHORT,Approve & Select
+LAN_STEP_4_SHORT,Transfer
+LAN_GUIDE_RECV_S1_THIS,"Keep both devices on the same Wi-Fi network, stay in 'Receive Packs', and wait for the Sender to appear below."
+LAN_GUIDE_RECV_S1_OTHER,"Open the Asset Installer on the device that already has the game installed, switch to 'LAN Transfer' -> 'Send Packs', and press 'Start Sharing'."
+LAN_GUIDE_RECV_S2_THIS,"Tap 'Connect' next to the discovered device, or type its IP:Port into Manual Connect."
+LAN_GUIDE_RECV_S2_OTHER,Watch for the incoming connection prompt and press 'Accept' to allow this device to read the pack list.
+LAN_GUIDE_RECV_S3_THIS,"Choose which packs to download (Base, HD, 4K, Languages). Already matching files are auto-skipped. Press 'Start Download'."
+LAN_GUIDE_RECV_S3_OTHER,Keep the app open while the Receiver chooses packs and starts the transfer.
+LAN_GUIDE_RECV_S4_THIS,"Downloading and verifying SHA-256 checksums. If Wi-Fi drops, reconnecting resumes automatically from the saved offset."
+LAN_GUIDE_RECV_S4_OTHER,Sending selected packs over local Wi-Fi. Keep the app open until the transfer completes.
+LAN_GUIDE_SEND_S1_THIS,Press 'Start Sharing' below to broadcast this device on your local Wi-Fi network.
+LAN_GUIDE_SEND_S1_OTHER,"Open the Asset Installer on the second device, switch to 'LAN Transfer', and stay in 'Receive Packs'."
+LAN_GUIDE_SEND_S2_THIS,"Wait for the Receiver to connect. If auto-discovery is blocked by your router, share the IP:Port shown below."
+LAN_GUIDE_SEND_S2_OTHER,Select this device in 'Devices on Local Wi-Fi' (or type the IP:Port manually) and press 'Connect'.
+LAN_GUIDE_SEND_S3_THIS,"Tap 'Accept' on the incoming request card below, then wait for the Receiver to pick which packs to download."
+LAN_GUIDE_SEND_S3_OTHER,"Once accepted, pick the desired packs (Base, HD, 4K, Languages) and press 'Start Download'."
+LAN_GUIDE_SEND_S4_THIS,Streaming packs over local Wi-Fi. Keep this screen open until all files are verified by the Receiver.
+LAN_GUIDE_SEND_S4_OTHER,"Receiving and verifying packs. Once finished, press 'Launch Game' to start playing."
+LAN_RADAR_TITLE,Devices on Local Wi-Fi
+LAN_RADAR_EMPTY,Searching local Wi-Fi for devices in 'Send Packs' mode... Make sure both devices are on the same network.
+LAN_BTN_REFRESH,Refresh
+LAN_MANUAL_TITLE,Manual Connect (Fallback if Auto-Discovery is Blocked)
+LAN_MANUAL_PLACEHOLDER,Enter Sender IP:Port (e.g. 192.168.1.42:54321)
+LAN_BTN_CONNECT,Connect
+LAN_BTN_DISCONNECT,Disconnect
+LAN_BTN_START_DOWNLOAD,Start Download
+LAN_BTN_START_SHARING,Start Sharing
+LAN_BTN_STOP_SHARING,Stop Sharing
+LAN_BTN_COPY_ADDR,Copy Address
+LAN_BTN_ACCEPT,Accept
+LAN_BTN_REJECT,Reject
+LAN_SEND_ADDR_LABEL,Local Address (for Manual Connect)
+LAN_SEND_NO_PACKS,No installed packs found on this device. Install from ISO or import .pck files first.
+LAN_SEND_PACKS_SUMMARY,Ready to share %d installed pack(s) (%s total).
+LAN_APPROVAL_TITLE,Incoming Connection Request
+LAN_APPROVAL_BODY,"%s (%s, %s) wants to view and download your installed game packs. Allow this connection?"
+LAN_CATALOG_TITLE,Available Packs on Sender
+LAN_CATALOG_SUMMARY,Selected: %d pack(s) (%s to download) · %d already matching (auto-skipped)
+LAN_PACKS_UNIT,packs
+LAN_TAG_NEW,New
+LAN_TAG_UPDATE,Update
+LAN_TAG_MATCHING,Already Installed
+LAN_TAG_RESUMED,Resumed from
+LAN_TAG_RESUME_PCT,Resume (%d%%)
+LAN_STATUS_LISTENING,Waiting for a Receiver device to connect on your Wi-Fi...
+LAN_STATUS_INCOMING_REQUEST,Incoming connection — tap Accept or Reject below.
+LAN_STATUS_PREPARING_CATALOG,Computing pack checksums for transfer catalog...
+LAN_STATUS_WAITING_RECEIVER_CHOICE,Connected · Waiting for Receiver to select packs...
+LAN_STATUS_SENDING,Sending packs to Receiver...
+LAN_STATUS_CONNECTING,Connecting to Sender...
+LAN_STATUS_WAIT_APPROVAL,Connected · Waiting for Sender to tap 'Accept'...
+LAN_STATUS_ANALYZING_CATALOG,Comparing Sender catalog with local packs...
+LAN_STATUS_TRANSFERRING,Transferring game packs over Wi-Fi...
+LAN_PHASE_HASHING,Preparing checksums (%d/%d)...
+LAN_PHASE_SENDING,Sending pack %d/%d
+LAN_PHASE_RECEIVING,Downloading pack %d/%d
+LAN_PHASE_VERIFYING,Verifying SHA-256 & PCK integrity: %s
+LAN_PROGRESS_METRICS,Overall: %.1f%% (%s / %s) · Speed: %s · Remaining: %s
+LAN_RESULT_SUCCESS,Transfer complete! %d pack(s) transferred (%s) · %d skipped.
+LAN_RESULT_ALL_UP_TO_DATE,All %d pack(s) are already up to date on this device!
+LAN_RESULT_CANCELLED,Transfer cancelled. Partial downloads are saved and will resume on reconnect.
+LAN_RESULT_FAILED,Transfer failed: %s
+LAN_ERR_INVALID_ADDR,Invalid address format. Use IP:Port (for example 192.168.1.42:54321).
+LAN_ERR_REJECTED,Connection was rejected by the Sender.
+LAN_ERR_TIMEOUT,Approval request timed out on the Sender.
+LAN_ERR_START_SERVER,Failed to start local transfer server.
+LAN_ERR_CONNECT_FAILED,Failed to connect to the specified device.
+LAN_TOAST_ADDR_COPIED,Copied address: %s
+LAN_NOTIF_SENDING_TITLE,Sending Packs Over Wi-Fi
+LAN_NOTIF_RECEIVING_TITLE,Receiving Packs Over Wi-Fi
+LAN_NOTIF_DONE_OK,LAN Pack Transfer Complete
+LAN_NOTIF_DONE_FAIL,LAN Pack Transfer Failed
+LAN_HELP_TITLE,Device Not Found? Troubleshooting
+LAN_HELP_BODY,"1) Ensure both devices are on the same Wi-Fi network (Guest Wi-Fi / AP isolation blocks local connections).  2) On Windows or Linux, allow OreImouto Re:Port through the firewall (UDP 47582 and local TCP).  3) If the device does not appear automatically, type the IP:Port shown on the Sender into Manual Connect.  4) If Wi-Fi drops mid-file, reconnect — partially downloaded packs automatically resume from the last saved offset."
+FLOWMAP_NEXT_SCENE_HEADER,Next Scene
+FLOWMAP_UNEXPLORED_SCENE,Unexplored Scene
+FLOWMAP_TWOSHOT_HEADER,Two-Shot Dialogue
+FLOWMAP_TWOSHOT_REPLY,Reply
+FLOWMAP_TWOSHOT_PASS,Pass
+FLOWMAP_ORE_TOOLTIP_ID,O.R.E. #%02d
+FLOWMAP_ORE_TOOLTIP_LOCKED,Not yet obtained
+FLOWMAP_COND_JOIN_AND, and 
+FLOWMAP_COND_JOIN_OR, or 
+FLOWMAP_ORE_OBTAINED,O.R.E. Obtained
+FLOWMAP_CHARACTERS_HEADER,Characters
+FLOWMAP_ORE_REQUIRES_UNOBTAINED,Requires Unobtained O.R.E.
+FLOWMAP_STORY_CONTINUES,Story Continues
+FLOWMAP_MULTI_ENDINGS_HEADER,Endings (%d/%d)
+FLOWMAP_STAGE_CLEARED,Cleared
+FLOWMAP_STAGE_LOCKED,Not Cleared
+FLOWMAP_LAKA_STAGE_1_TITLE,Ending 1: Comiket Chaos
+FLOWMAP_LAKA_STAGE_1_DESC,First visit to Akagi's bonus chapter. Survive the crowd together at Comiket.
+FLOWMAP_LAKA_STAGE_2_TITLE,Ending 2: Bathhouse Reunion
+FLOWMAP_LAKA_STAGE_2_DESC,Revisit after clearing Ending 1 to unlock O.R.E. #61.
+FLOWMAP_LAKA_STAGE_3_TITLE,Ending 3: Sena's Intervention
+FLOWMAP_LAKA_STAGE_3_DESC,Final visit after clearing Ending 2 or completing Disc 1 Master Clear.
