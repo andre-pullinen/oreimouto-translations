@@ -324,6 +324,8 @@ ORE_MODAL_HEADER,O.R.E.
 ORE_DEFAULT_TITLE,O.R.E. Title
 ORE_DEFAULT_DESC,O.R.E. description and usage context...
 ORE_SCENE_HEAD,Appears in story scenes:
+ORE_OBTAINED_HEAD,Obtained
+ORE_USED_HEAD,Used
 ORE_GENERIC_DESC,Special O.R.E. used during story dialogues. Obtained by making the right choices and actions during your playthrough.
 ORE_NO_SCENES_FOUND,Related story scenes not found on current disc.
 SCENE_FILTER_AKYO,Prologue (Kyousuke)
@@ -1150,3 +1152,85 @@ FLOWMAP_LAKA_STAGE_2_TITLE,Ending 2: Bathhouse Reunion
 FLOWMAP_LAKA_STAGE_2_DESC,Revisit after clearing Ending 1 to unlock O.R.E. #61.
 FLOWMAP_LAKA_STAGE_3_TITLE,Ending 3: Sena's Intervention
 FLOWMAP_LAKA_STAGE_3_DESC,Final visit after clearing Ending 2 or completing Disc 1 Master Clear.
+COLLECTION_TAB_OMAKE,Extra
+OMAKE_VIEW_TITLE,Daisuke's Life Counseling
+OMAKE_VIEW_SUBTITLE,Special Live2D Bonus Scenarios (Disc 2)
+OMAKE_BTN_PLAY,Play Episode
+OMAKE_BTN_LOCKED,Locked
+OMAKE_LOCKED_TITLE,Locked Episode
+OMAKE_LOCKED_HINT,Complete this heroine's route on Disc 2 to unlock this episode.
+OMAKE_SYNOPSIS_KIRINO,Kirino seeks out a rumored counseling master — only to find her own dad — and asks about a “purely hypothetical” brocon little sister.
+OMAKE_SYNOPSIS_KURONEKO,"Kuroneko mistakes Daisuke for a Minotaur and seeks his counsel on a “holy war” and the Destiny Record, leaving him utterly bewildered."
+OMAKE_SYNOPSIS_SAORI,"A timid Saori laments that events keep moving on without her, prompting Daisuke to deliver a blunt magazine-backed lesson in confidence."
+OMAKE_SYNOPSIS_MANAMI,"After fretting over her prankster grandpa, Manami opens up about being too gentle to speak her mind — even toward her own rivals in love."
+OMAKE_SYNOPSIS_AYASE,"Ayase asks what makes an ideal woman and how to build a lasting marriage, sparking a serious talk on love, trust, and her deadly kick."
+OMAKE_SYNOPSIS_KANAKO,"After teasing Daisuke over his stern face, a cheeky Kanako admits she's torn about high school exams, her idol career, and getting rich."
+OMAKE_SYNOPSIS_SENA,"Learning Daisuke is a police officer sends Sena into a runaway BL fantasy, forcing her to confront hiding her true self from her teammates."
+DISCORD_SUBMENU_OMAKE,Bonus Scenarios
+INSTALLER_BTN_REPAIR_PACKS,Repair / Update Packs
+INSTALLER_ERR_NO_ISO_FOR_REPAIR,Select at least one valid ISO image to repair or update optional packs.
+INSTALLER_PACKS_GROUP_OPTIONAL,Optional Content Packs
+INSTALLER_REPAIR_HINT_MISSING_BG,Optional pack block_game.pck is missing. Select your ISO image(s) and click 'Repair / Update Packs' to extract it quickly.
+INSTALLER_REPAIR_HINT_PARTIAL_BG,Only one disc campaign is inside block_game.pck. Add the other ISO and click 'Repair / Update Packs' to extract both.
+EXTRA_MODE_OMAKE,Daisuke's Life Counseling
+EXTRA_MODE_BLOCK_GAME,Block Game
+BLOCK_GAME_TITLE,Dress-Up Block Breaker
+BLOCK_GAME_SUBTITLE,Break blocks to reveal heroine illustrations (7 Heroines × 3 Stages)
+BLOCK_GAME_CHAR_INDEX,Index
+BLOCK_GAME_DISC_2_LABEL,Disc 2 (2012)
+BLOCK_GAME_DISC_1_LABEL,Disc 1 (2011)
+BLOCK_GAME_DISC_2_SHORT,D2
+BLOCK_GAME_DISC_1_SHORT,D1
+BLOCK_GAME_HEROINE_PROGRESS,Cleared: %d / %d Stages
+BLOCK_GAME_STAGE_N,Stage %d
+BLOCK_GAME_BTN_HELP,Help
+BLOCK_GAME_BTN_PAUSE,Pause
+BLOCK_GAME_BTN_VIEW_REWARD,View Reward CG
+BLOCK_GAME_REWARD_TITLE,Stage 3 Completion Reward
+BLOCK_GAME_MISSING_TITLE,Block Game Pack Not Installed
+BLOCK_GAME_MISSING_SUBTITLE,This mini-game uses original assets from user://packs/block_game.pck (not bundled in older base packs).
+BLOCK_GAME_MISSING_HINT_DESKTOP,"How to install in ~3 seconds:
+1. Return to the Main Menu and press F1 to open the Asset Installer.
+2. On the ISO tab, select your Disc 2 ISO (and optionally Disc 1 ISO).
+3. Click 'Repair / Update Packs' (or 'Reinstall')."
+BLOCK_GAME_MISSING_HINT_MOBILE,"How to install:
+1. Open the Asset Installer from the Main Menu.
+2. Select your Disc 2 (and optional Disc 1) ISO on the ISO tab and tap 'Repair / Update Packs', OR transfer block_game.pck over LAN from PC."
+BLOCK_GAME_PARTIAL_DISC_DESKTOP,Disc %d assets are not extracted yet. Press F1 on the Main Menu -> ISO tab -> add this Disc ISO -> 'Repair / Update Packs'.
+BLOCK_GAME_PARTIAL_DISC_MOBILE,Disc %d assets are not extracted yet. Open the Asset Installer -> ISO tab -> add this Disc ISO -> 'Repair / Update Packs'.
+BLOCK_GAME_LAUNCH_HINT,Press Space / Click / Tap to Launch Ball
+BLOCK_GAME_PAUSE_TITLE,Paused
+BLOCK_GAME_STAGE_CLEAR_TITLE,Stage Clear!
+BLOCK_GAME_STAGE_CLEAR_DESC,Stage %d cleared. Ready for the next outfit?
+BLOCK_GAME_ALL_COMPLETE_TITLE,All Stages Complete!
+BLOCK_GAME_ALL_COMPLETE_DESC,Full heroine illustration and portrait unlocked!
+BLOCK_GAME_GAME_OVER_TITLE,Game Over
+BLOCK_GAME_GAME_OVER_DESC,No lives remaining.
+BLOCK_GAME_BTN_CONTINUE,Continue
+BLOCK_GAME_BTN_RETRY,Retry
+BLOCK_GAME_BTN_NEXT_STAGE,Next Stage
+BLOCK_GAME_BTN_EXIT_SELECT,Heroine Select
+BLOCK_GAME_HELP_TITLE,Rules & Power-Ups
+BLOCK_GAME_HELP_CONTROLS,"Controls: A/D or Arrow Keys, Gamepad Stick/D-Pad, or Mouse/Touch Drag. Space/Click launches ball, Esc/H pauses or opens Help. Every 10 broken blocks drops a random power-up."
+BLOCK_GAME_ITEM_0_TITLE,1UP
+BLOCK_GAME_ITEM_0_DESC,Grants 1 extra life (up to 5 max).
+BLOCK_GAME_ITEM_1_TITLE,Pierce Ball
+BLOCK_GAME_ITEM_1_DESC,Ball smashes straight through blocks without bouncing.
+BLOCK_GAME_ITEM_2_TITLE,Wide Paddle
+BLOCK_GAME_ITEM_2_DESC,Expands paddle width.
+BLOCK_GAME_ITEM_3_TITLE,Fast Paddle
+BLOCK_GAME_ITEM_3_DESC,Increases paddle movement speed.
+BLOCK_GAME_ITEM_4_TITLE,Magnet
+BLOCK_GAME_ITEM_4_DESC,Catches the ball on contact until you press Launch.
+BLOCK_GAME_ITEM_5_TITLE,Multi-Ball
+BLOCK_GAME_ITEM_5_DESC,Splits the active ball into up to 4 balls.
+BLOCK_GAME_ITEM_6_TITLE,Fast Ball
+BLOCK_GAME_ITEM_6_DESC,Increases ball velocity for all active balls.
+BLOCK_GAME_ITEM_7_TITLE,Safety Barrier
+BLOCK_GAME_ITEM_7_DESC,Deploys a bottom shield that blocks 3 misses.
+BLOCK_GAME_BUFF_PIERCE,Pierce
+BLOCK_GAME_BUFF_WIDE,Wide
+BLOCK_GAME_BUFF_FAST_PADDLE,Fast Paddle
+BLOCK_GAME_BUFF_MAGNET,Magnet
+BLOCK_GAME_BUFF_FAST_BALL,Fast Ball
+BLOCK_GAME_BUFF_BARRIER,Barrier ×%d

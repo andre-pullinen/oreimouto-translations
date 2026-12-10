@@ -324,6 +324,8 @@ ORE_MODAL_HEADER,O.R.E. カード（オタツッコミ・エモーション）
 ORE_DEFAULT_TITLE,O.R.E. 名
 ORE_DEFAULT_DESC,話題の説明と使用コンテキスト...
 ORE_SCENE_HEAD,登場するシーン:
+ORE_OBTAINED_HEAD,獲得
+ORE_USED_HEAD,使用
 ORE_GENERIC_DESC,ストーリーの対話で使用できる特別な話題。正しい選択肢や行動を選ぶことで獲得できます。
 ORE_NO_SCENES_FOUND,現在のディスクには関連シーンが見つかりませんでした。
 SCENE_FILTER_AKYO,プロローグ (京介)
@@ -1150,3 +1152,85 @@ FLOWMAP_LAKA_STAGE_2_TITLE,Ending 2: Bathhouse Reunion
 FLOWMAP_LAKA_STAGE_2_DESC,Revisit after clearing Ending 1 to unlock O.R.E. #61.
 FLOWMAP_LAKA_STAGE_3_TITLE,Ending 3: Sena's Intervention
 FLOWMAP_LAKA_STAGE_3_DESC,Final visit after clearing Ending 2 or completing Disc 1 Master Clear.
+COLLECTION_TAB_OMAKE,おまけ
+OMAKE_VIEW_TITLE,Daisuke's Life Counseling
+OMAKE_VIEW_SUBTITLE,Special Live2D Bonus Scenarios (Disc 2)
+OMAKE_BTN_PLAY,Play Episode
+OMAKE_BTN_LOCKED,未開放
+OMAKE_LOCKED_TITLE,未開放のエピソード
+OMAKE_LOCKED_HINT,Disc 2でこのヒロインのルートをクリアすると開放されます。
+OMAKE_SYNOPSIS_KIRINO,噂の人生相談の達人を訪ねた桐乃は、現れた父を「先生」と呼びつつ、「あくまで仮定の」ブラコンな妹について尋ねる。
+OMAKE_SYNOPSIS_KURONEKO,大介をミノタウロス扱いした黒猫は、「聖戦」や運命記述書を巡る壮大な悩みを語り始め、大介をすっかり困惑させる。
+OMAKE_SYNOPSIS_SAORI,いつも蚊帳の外に置かれると悩む気弱な沙織に、大介は雑誌の記事を取り出して、自信と威厳についての厳しい助言を送る。
+OMAKE_SYNOPSIS_MANAMI,いたずら好きな祖父の話から一転、恋敵にすら優しくしてしまう自分の甘さを打ち明けた麻奈実に、大介が本音で向き合う。
+OMAKE_SYNOPSIS_AYASE,男性にとっての理想の女性や夫婦円満の秘訣を尋ねるあやせ。愛と信頼の真剣な相談は、やがて彼女の必殺キックの話へ。
+OMAKE_SYNOPSIS_KANAKO,大介の怖い顔をからかいながらも、加奈子は高校進学やアイドルとしての将来、そして大金持ちになる夢への迷いを打ち明ける。
+OMAKE_SYNOPSIS_SENA,大介が現役警官だと知った瀬菜はBL妄想を暴走させてしまい、ゲーム制作の夢と素顔を隠す悩みを打ち明ける羽目に。
+DISCORD_SUBMENU_OMAKE,Bonus Scenarios
+INSTALLER_BTN_REPAIR_PACKS,追加パック修復・更新
+INSTALLER_ERR_NO_ISO_FOR_REPAIR,修復または更新するISOイメージを少なくとも1つ選択してください。
+INSTALLER_PACKS_GROUP_OPTIONAL,追加コンテンツパック
+INSTALLER_REPAIR_HINT_MISSING_BG,追加パック block_game.pck がありません。ISOイメージを指定して「追加パック修復・更新」を押してください。
+INSTALLER_REPAIR_HINT_PARTIAL_BG,block_game.pck には片方のディスクのみ含まれています。もう一方のISOを指定して更新できます。
+EXTRA_MODE_OMAKE,大介の人生相談
+EXTRA_MODE_BLOCK_GAME,ブロック崩し
+BLOCK_GAME_TITLE,着せ替えブロック崩し
+BLOCK_GAME_SUBTITLE,ブロックを崩してヒロインのイラストを解放しよう（全7人 × 3ステージ）
+BLOCK_GAME_CHAR_INDEX,インデックス
+BLOCK_GAME_DISC_2_LABEL,Disc 2 (2012)
+BLOCK_GAME_DISC_1_LABEL,Disc 1 (2011)
+BLOCK_GAME_DISC_2_SHORT,D2
+BLOCK_GAME_DISC_1_SHORT,D1
+BLOCK_GAME_HEROINE_PROGRESS,クリア状況: %d / %d ステージ
+BLOCK_GAME_STAGE_N,ステージ %d
+BLOCK_GAME_BTN_HELP,ヘルプ
+BLOCK_GAME_BTN_PAUSE,ポーズ
+BLOCK_GAME_BTN_VIEW_REWARD,ご褒美イラスト
+BLOCK_GAME_REWARD_TITLE,ステージ3クリア特典イラスト
+BLOCK_GAME_MISSING_TITLE,ブロック崩しパックが未インストールです
+BLOCK_GAME_MISSING_SUBTITLE,このミニゲームには user://packs/block_game.pck が必要です（旧バージョンのベースパックには含まれていません）。
+BLOCK_GAME_MISSING_HINT_DESKTOP,"数秒で追加インストールする手順：
+1. メインメニューに戻り F1 キーでアセットインストーラーを開きます。
+2. ISO タブで Disc 2（任意で Disc 1）のISOを選択します。
+3. 「追加パック修復・更新」（または「再インストール」）をクリックします。"
+BLOCK_GAME_MISSING_HINT_MOBILE,"Androidでのインストール手順：
+1. メインメニューからアセットインストーラーを開きます。
+2. ISOタブで Disc 2（任意で Disc 1）を選択して「追加パック修復・更新」を押すか、PCからLAN転送してください。"
+BLOCK_GAME_PARTIAL_DISC_DESKTOP,Disc %d のデータは未抽出です。メインメニューで F1 → ISOタブから追加ISOを指定し「追加パック修復・更新」を実行してください。
+BLOCK_GAME_PARTIAL_DISC_MOBILE,Disc %d のデータは未抽出です。インストーラーのISOタブから追加ISOを指定して更新してください。
+BLOCK_GAME_LAUNCH_HINT,決定キー / クリック / タップでボール発射
+BLOCK_GAME_PAUSE_TITLE,ポーズ
+BLOCK_GAME_STAGE_CLEAR_TITLE,ステージクリア！
+BLOCK_GAME_STAGE_CLEAR_DESC,ステージ %d をクリアしました！次のステージへ進みますか？
+BLOCK_GAME_ALL_COMPLETE_TITLE,全ステージクリア！
+BLOCK_GAME_ALL_COMPLETE_DESC,ご褒美イラストと新しいセレクトポートレートが解放されました！
+BLOCK_GAME_GAME_OVER_TITLE,ゲームオーバー
+BLOCK_GAME_GAME_OVER_DESC,残機がなくなりました。
+BLOCK_GAME_BTN_CONTINUE,ゲームに戻る
+BLOCK_GAME_BTN_RETRY,リトライ
+BLOCK_GAME_BTN_NEXT_STAGE,次のステージ
+BLOCK_GAME_BTN_EXIT_SELECT,キャラ選択に戻る
+BLOCK_GAME_HELP_TITLE,ルール＆アイテム説明
+BLOCK_GAME_HELP_CONTROLS,操作：矢印キー・ゲームパッド・マウス/タッチでバー移動、決定キー/クリックで発射、Escでポーズ。ブロックを10個壊すごとにランダムでアイテムが出現します。
+BLOCK_GAME_ITEM_0_TITLE,1UP
+BLOCK_GAME_ITEM_0_DESC,残機が1増えます（最大5まで）。
+BLOCK_GAME_ITEM_1_TITLE,貫通弾
+BLOCK_GAME_ITEM_1_DESC,ブロックに当たっても跳ね返らず貫通します。
+BLOCK_GAME_ITEM_2_TITLE,ロングバー
+BLOCK_GAME_ITEM_2_DESC,バーの幅が広くなります。
+BLOCK_GAME_ITEM_3_TITLE,バー加速
+BLOCK_GAME_ITEM_3_DESC,バーの移動速度が上がります。
+BLOCK_GAME_ITEM_4_TITLE,マグネット
+BLOCK_GAME_ITEM_4_DESC,バーに触れたボールをキャッチし、好きなタイミングで発射できます。
+BLOCK_GAME_ITEM_5_TITLE,マルチボール
+BLOCK_GAME_ITEM_5_DESC,ボールが最大4個まで分裂します。
+BLOCK_GAME_ITEM_6_TITLE,スピードアップ
+BLOCK_GAME_ITEM_6_DESC,ボールの移動速度が速くなります。
+BLOCK_GAME_ITEM_7_TITLE,バリア
+BLOCK_GAME_ITEM_7_DESC,画面下部に3回までボールを跳ね返すバリアを張ります。
+BLOCK_GAME_BUFF_PIERCE,貫通
+BLOCK_GAME_BUFF_WIDE,ロング
+BLOCK_GAME_BUFF_FAST_PADDLE,高速パドル
+BLOCK_GAME_BUFF_MAGNET,マグネット
+BLOCK_GAME_BUFF_FAST_BALL,高速ボール
+BLOCK_GAME_BUFF_BARRIER,バリア ×%d

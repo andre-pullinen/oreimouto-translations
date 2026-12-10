@@ -324,6 +324,8 @@ ORE_MODAL_HEADER,O.R.E. 卡片（御宅吐槽与情感反应）
 ORE_DEFAULT_TITLE,O.R.E. 标题
 ORE_DEFAULT_DESC,话题说明与使用场景……
 ORE_SCENE_HEAD,登场剧情场景:
+ORE_OBTAINED_HEAD,获得
+ORE_USED_HEAD,使用
 ORE_GENERIC_DESC,在主线剧情对话中可使用的特殊话题。通过在剧情分支中做出正确抉择与操作即可解锁。
 ORE_NO_SCENES_FOUND,当前光盘中未找到该 O.R.E. 的相关剧情场景。
 SCENE_FILTER_AKYO,序章 (京介)
@@ -1150,3 +1152,85 @@ FLOWMAP_LAKA_STAGE_2_TITLE,Ending 2: Bathhouse Reunion
 FLOWMAP_LAKA_STAGE_2_DESC,Revisit after clearing Ending 1 to unlock O.R.E. #61.
 FLOWMAP_LAKA_STAGE_3_TITLE,Ending 3: Sena's Intervention
 FLOWMAP_LAKA_STAGE_3_DESC,Final visit after clearing Ending 2 or completing Disc 1 Master Clear.
+COLLECTION_TAB_OMAKE,特典
+OMAKE_VIEW_TITLE,Daisuke's Life Counseling
+OMAKE_VIEW_SUBTITLE,Special Live2D Bonus Scenarios (Disc 2)
+OMAKE_BTN_PLAY,Play Episode
+OMAKE_BTN_LOCKED,未解锁
+OMAKE_LOCKED_TITLE,未解锁剧情
+OMAKE_LOCKED_HINT,通关 Disc 2 中对应角色的路线即可解锁本剧情。
+OMAKE_SYNOPSIS_KIRINO,桐乃寻访传说中的人生咨询大师，却撞见了自己的父亲，只好硬着头皮请教关于「纯属假设」的兄控妹妹的问题。
+OMAKE_SYNOPSIS_KURONEKO,黑猫把大介当成米诺陶洛斯，一本正经地向他请教「圣战」与命运记述书的烦恼，听得大介一头雾水。
+OMAKE_SYNOPSIS_SAORI,怯生生的沙织烦恼自己总被剧情边缘化，大介于是搬出杂志专题，给她上了一堂犀利的自信与气场课。
+OMAKE_SYNOPSIS_MANAMI,麻奈实先吐槽了爱装死的爷爷，随后倾诉自己连面对情敌都太过心软、不敢表达真实想法的烦恼。
+OMAKE_SYNOPSIS_AYASE,绫濑向大介请教理想女性的标准与婚姻长久的秘诀，一场关于爱与信任的认真谈话却渐渐走向了她的必杀飞踢。
+OMAKE_SYNOPSIS_KANAKO,加奈子一边调侃大介一脸严肃，一边吐露了自己面对升学考试、偶像前途以及发财梦想时的迷茫。
+OMAKE_SYNOPSIS_SENA,得知大介是现役警察后，濑菜瞬间陷入失控的BL妄想，窘迫之余吐露了自己梦想做游戏却不敢展露本性的烦恼。
+DISCORD_SUBMENU_OMAKE,Bonus Scenarios
+INSTALLER_BTN_REPAIR_PACKS,补装 / 更新资源包
+INSTALLER_ERR_NO_ISO_FOR_REPAIR,请至少选择一个有效的 ISO 镜像以补装或更新扩展资源包。
+INSTALLER_PACKS_GROUP_OPTIONAL,扩展内容资源包
+INSTALLER_REPAIR_HINT_MISSING_BG,缺少扩展包 block_game.pck。请选择 ISO 镜像并点击「补装 / 更新资源包」即可快速提取。
+INSTALLER_REPAIR_HINT_PARTIAL_BG,block_game.pck 当前仅包含一张光盘的战役，可指定另一张 ISO 并点击更新以补全全部内容。
+EXTRA_MODE_OMAKE,大介的人生咨询
+EXTRA_MODE_BLOCK_GAME,打砖块小游戏
+BLOCK_GAME_TITLE,换装打砖块
+BLOCK_GAME_SUBTITLE,击碎砖块揭开女主角插画（7位角色 × 3个关卡）
+BLOCK_GAME_CHAR_INDEX,茵蒂克丝
+BLOCK_GAME_DISC_2_LABEL,Disc 2 (2012)
+BLOCK_GAME_DISC_1_LABEL,Disc 1 (2011)
+BLOCK_GAME_DISC_2_SHORT,D2
+BLOCK_GAME_DISC_1_SHORT,D1
+BLOCK_GAME_HEROINE_PROGRESS,通关进度: %d / %d 关
+BLOCK_GAME_STAGE_N,第 %d 关
+BLOCK_GAME_BTN_HELP,帮助
+BLOCK_GAME_BTN_PAUSE,暂停
+BLOCK_GAME_BTN_VIEW_REWARD,查看奖励插画
+BLOCK_GAME_REWARD_TITLE,第3关通关奖励插画
+BLOCK_GAME_MISSING_TITLE,尚未安装 Block Game 资源包
+BLOCK_GAME_MISSING_SUBTITLE,本小游戏需要原版资源包 user://packs/block_game.pck（旧版基础包中未包含此资源）。
+BLOCK_GAME_MISSING_HINT_DESKTOP,"几秒钟快速补装步骤：
+1. 返回主菜单并按 F1 打开资源安装器。
+2. 在 ISO 标签页中选择 Disc 2 镜像（可选同时选择 Disc 1）。
+3. 点击「补装 / 更新资源包」（或「重新安装」）。"
+BLOCK_GAME_MISSING_HINT_MOBILE,"Android 安装步骤：
+1. 从主菜单打开资源安装器。
+2. 在 ISO 标签页选择 Disc 2（及可选 Disc 1）并点击「补装 / 更新资源包」，或通过局域网从电脑传输 block_game.pck。"
+BLOCK_GAME_PARTIAL_DISC_DESKTOP,尚未提取 Disc %d 的资源。请在主菜单按 F1 → ISO 标签页添加该光盘镜像并点击「补装 / 更新资源包」。
+BLOCK_GAME_PARTIAL_DISC_MOBILE,尚未提取 Disc %d 的资源。请打开资源安装器 → ISO 标签页添加该镜像并更新资源包。
+BLOCK_GAME_LAUNCH_HINT,按 空格 / 点击 / 轻触 发射弹球
+BLOCK_GAME_PAUSE_TITLE,暂停
+BLOCK_GAME_STAGE_CLEAR_TITLE,关卡通过！
+BLOCK_GAME_STAGE_CLEAR_DESC,第 %d 关已通关！准备好挑战下一阶段了吗？
+BLOCK_GAME_ALL_COMPLETE_TITLE,全关卡通关！
+BLOCK_GAME_ALL_COMPLETE_DESC,已解锁角色特典插画与新选择头像！
+BLOCK_GAME_GAME_OVER_TITLE,游戏结束
+BLOCK_GAME_GAME_OVER_DESC,剩余生命已耗尽。
+BLOCK_GAME_BTN_CONTINUE,继续游戏
+BLOCK_GAME_BTN_RETRY,重试本关
+BLOCK_GAME_BTN_NEXT_STAGE,下一关
+BLOCK_GAME_BTN_EXIT_SELECT,返回角色选择
+BLOCK_GAME_HELP_TITLE,规则与道具说明
+BLOCK_GAME_HELP_CONTROLS,操作：方向键 / A・D / 手柄 / 鼠标或触屏拖动移动挡板；空格或点击发射；Esc 暂停。每击碎10块砖必掉1个随机道具。
+BLOCK_GAME_ITEM_0_TITLE,1UP (+1生命)
+BLOCK_GAME_ITEM_0_DESC,增加1条生命（上限5条）。
+BLOCK_GAME_ITEM_1_TITLE,穿透球
+BLOCK_GAME_ITEM_1_DESC,弹球直接穿透击碎砖块而不反弹。
+BLOCK_GAME_ITEM_2_TITLE,加长挡板
+BLOCK_GAME_ITEM_2_DESC,增加挡板宽度。
+BLOCK_GAME_ITEM_3_TITLE,挡板加速
+BLOCK_GAME_ITEM_3_DESC,提升挡板移动速度。
+BLOCK_GAME_ITEM_4_TITLE,磁力吸附
+BLOCK_GAME_ITEM_4_DESC,弹球碰触挡板时会被吸附，可手动瞄准再发射。
+BLOCK_GAME_ITEM_5_TITLE,分裂多球
+BLOCK_GAME_ITEM_5_DESC,分裂出最多4颗弹球同时弹射。
+BLOCK_GAME_ITEM_6_TITLE,弹球加速
+BLOCK_GAME_ITEM_6_DESC,提高所有弹球的飞行速度。
+BLOCK_GAME_ITEM_7_TITLE,底部护盾
+BLOCK_GAME_ITEM_7_DESC,在底部展开可抵挡3次漏球的防护屏障。
+BLOCK_GAME_BUFF_PIERCE,穿透
+BLOCK_GAME_BUFF_WIDE,加宽
+BLOCK_GAME_BUFF_FAST_PADDLE,高速挡板
+BLOCK_GAME_BUFF_MAGNET,磁铁
+BLOCK_GAME_BUFF_FAST_BALL,高速球
+BLOCK_GAME_BUFF_BARRIER,护盾 ×%d

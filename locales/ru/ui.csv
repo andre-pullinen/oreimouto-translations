@@ -324,6 +324,8 @@ ORE_MODAL_HEADER,O.R.E.
 ORE_DEFAULT_TITLE,Название O.R.E.
 ORE_DEFAULT_DESC,Описание O.R.E. и контекста использования...
 ORE_SCENE_HEAD,Встречается в сценах сюжета:
+ORE_OBTAINED_HEAD,Получено
+ORE_USED_HEAD,Используется
 ORE_GENERIC_DESC,Особая O.R.E. для сюжетных диалогов. Получается при правильном выборе реплик и действий во время прохождения.
 ORE_NO_SCENES_FOUND,Связанные сюжетные сцены не найдены в текущем диске.
 SCENE_FILTER_AKYO,Пролог (Кёсукэ)
@@ -1150,3 +1152,85 @@ FLOWMAP_LAKA_STAGE_2_TITLE,Концовка 2: Встреча в бане
 FLOWMAP_LAKA_STAGE_2_DESC,Повторное прохождение после 1-й концовки. Открывает O.R.E. #61.
 FLOWMAP_LAKA_STAGE_3_TITLE,Концовка 3: Вмешательство Сэны
 FLOWMAP_LAKA_STAGE_3_DESC,Финальное прохождение после 2-й концовки или полного закрытия 1-го диска.
+COLLECTION_TAB_OMAKE,Экстра
+OMAKE_VIEW_TITLE,Консультации Дайсукэ
+OMAKE_VIEW_SUBTITLE,Особые бонусные Live2D-сценарии (Диск 2)
+OMAKE_BTN_PLAY,Запустить эпизод
+OMAKE_BTN_LOCKED,Закрыто
+OMAKE_LOCKED_TITLE,Закрытый эпизод
+OMAKE_LOCKED_HINT,"Пройдите рут этой героини на 2-м диске, чтобы открыть этот эпизод."
+OMAKE_SYNOPSIS_KIRINO,Кирино приходит к загадочному «мастеру консультаций» — им оказывается её отец — и расспрашивает о «гипотетической» сестре с комплексом брата.
+OMAKE_SYNOPSIS_KURONEKO,"Куронэко принимает Дайсукэ за Минотавра и просит совета о «священной войне» и Хронике Судьбы, окончательно ставя «сэнсэя» в тупик."
+OMAKE_SYNOPSIS_SAORI,"Скромная Саори жалуется, что события вечно проходят мимо неё, и Дайсукэ устраивает ей суровый разбор уверенности по женским журналам."
+OMAKE_SYNOPSIS_MANAMI,"Пожаловавшись на розыгрыши дедушки, Манами признаётся, что слишком мягка, чтобы отстаивать себя — даже перед соперницами в любви."
+OMAKE_SYNOPSIS_AYASE,"Аясэ спрашивает, какой должна быть идеальная женщина для крепкого брака — беседа о любви и верности быстро доходит до её фирменного удара."
+OMAKE_SYNOPSIS_KANAKO,"Подколов Дайсукэ за угрюмый вид, дерзкая Канако признаётся, что в растерянности перед экзаменами, карьерой идола и мечтой разбогатеть."
+OMAKE_SYNOPSIS_SENA,"Узнав, что Дайсукэ — полицейский, Сэна срывается в безудержные BL-фантазии и вынуждена признаться, как боится показать команде настоящую себя."
+DISCORD_SUBMENU_OMAKE,Бонусные сценарии
+INSTALLER_BTN_REPAIR_PACKS,Доустановить / Обновить паки
+INSTALLER_ERR_NO_ISO_FOR_REPAIR,Укажите хотя бы один ISO-образ для доустановки или обновления паков.
+INSTALLER_PACKS_GROUP_OPTIONAL,Дополнительные паки
+INSTALLER_REPAIR_HINT_MISSING_BG,Отсутствует дополнительный пакет block_game.pck. Укажите ISO-образ(ы) и нажмите «Доустановить / Обновить паки».
+INSTALLER_REPAIR_HINT_PARTIAL_BG,В block_game.pck извлечена только одна кампания. Укажите второй ISO и нажмите «Доустановить / Обновить паки».
+EXTRA_MODE_OMAKE,Консультации Дайсукэ
+EXTRA_MODE_BLOCK_GAME,Block Game
+BLOCK_GAME_TITLE,Арканоид с переодеванием
+BLOCK_GAME_SUBTITLE,"Разбивайте блоки, чтобы открывать иллюстрации героинь (7 героинь × 3 этапа)"
+BLOCK_GAME_CHAR_INDEX,Индекс
+BLOCK_GAME_DISC_2_LABEL,Disc 2 (2012)
+BLOCK_GAME_DISC_1_LABEL,Disc 1 (2011)
+BLOCK_GAME_DISC_2_SHORT,D2
+BLOCK_GAME_DISC_1_SHORT,D1
+BLOCK_GAME_HEROINE_PROGRESS,Пройдено: %d / %d этапов
+BLOCK_GAME_STAGE_N,Этап %d
+BLOCK_GAME_BTN_HELP,Справка
+BLOCK_GAME_BTN_PAUSE,Пауза
+BLOCK_GAME_BTN_VIEW_REWARD,Наградной арт
+BLOCK_GAME_REWARD_TITLE,Награда за прохождение 3-го этапа
+BLOCK_GAME_MISSING_TITLE,Пакет Block Game не установлен
+BLOCK_GAME_MISSING_SUBTITLE,Для мини-игры нужен пакет user://packs/block_game.pck с оригинальными ресурсами (отсутствует в старых версиях паков).
+BLOCK_GAME_MISSING_HINT_DESKTOP,"Как установить за 3 секунды (без пересборки всей игры):
+1. Вернитесь в Главное меню и нажмите F1 для открытия Установщика ресурсов.
+2. На вкладке ISO укажите образ Disc 2 (и при желании Disc 1).
+3. Нажмите «Доустановить / Обновить паки» (или «Переустановить»)."
+BLOCK_GAME_MISSING_HINT_MOBILE,"Как установить на Android:
+1. Откройте Установщик ресурсов из Главного меню.
+2. На вкладке ISO укажите образ Disc 2 (и опционально Disc 1) и нажмите «Доустановить / Обновить паки», либо передайте block_game.pck по LAN с ПК."
+BLOCK_GAME_PARTIAL_DISC_DESKTOP,Ресурсы Disc %d ещё не извлечены. Нажмите F1 в Главном меню → вкладка ISO → добавьте образ диска → «Доустановить / Обновить паки».
+BLOCK_GAME_PARTIAL_DISC_MOBILE,Ресурсы Disc %d ещё не извлечены. Откройте Установщик ресурсов → вкладка ISO → добавьте образ диска → «Доустановить / Обновить паки».
+BLOCK_GAME_LAUNCH_HINT,Нажмите Пробел / Клик / Тап для запуска мяча
+BLOCK_GAME_PAUSE_TITLE,Пауза
+BLOCK_GAME_STAGE_CLEAR_TITLE,Этап пройден!
+BLOCK_GAME_STAGE_CLEAR_DESC,Этап %d пройден! Готовы к следующему наряду?
+BLOCK_GAME_ALL_COMPLETE_TITLE,Все этапы пройдены!
+BLOCK_GAME_ALL_COMPLETE_DESC,Открыта финальная иллюстрация героини и новый портрет!
+BLOCK_GAME_GAME_OVER_TITLE,Поражение
+BLOCK_GAME_GAME_OVER_DESC,Закончились жизни.
+BLOCK_GAME_BTN_CONTINUE,Продолжить
+BLOCK_GAME_BTN_RETRY,Заново
+BLOCK_GAME_BTN_NEXT_STAGE,Следующий этап
+BLOCK_GAME_BTN_EXIT_SELECT,Выбор героини
+BLOCK_GAME_HELP_TITLE,Правила и бонусы
+BLOCK_GAME_HELP_CONTROLS,"Управление: A/D или стрелки, геймпад, мышь или тач-драг. Пробел/клик — запуск мяча, Esc — пауза, H — справка. Каждые 10 разбитых блоков выпадает случайный бонус."
+BLOCK_GAME_ITEM_0_TITLE,1UP (+1 жизнь)
+BLOCK_GAME_ITEM_0_DESC,Даёт +1 запасную жизнь (максимум 5).
+BLOCK_GAME_ITEM_1_TITLE,Пробивной мяч
+BLOCK_GAME_ITEM_1_DESC,Мяч пробивает блоки насквозь без отскока.
+BLOCK_GAME_ITEM_2_TITLE,Широкая платформа
+BLOCK_GAME_ITEM_2_DESC,Увеличивает ширину платформы.
+BLOCK_GAME_ITEM_3_TITLE,Быстрая платформа
+BLOCK_GAME_ITEM_3_DESC,Повышает скорость перемещения платформы.
+BLOCK_GAME_ITEM_4_TITLE,Магнит
+BLOCK_GAME_ITEM_4_DESC,Мяч прилипает к платформе до ручного запуска.
+BLOCK_GAME_ITEM_5_TITLE,Мульти-мяч
+BLOCK_GAME_ITEM_5_DESC,Клонирует верхний мяч — до 4 мячей одновременно.
+BLOCK_GAME_ITEM_6_TITLE,Ускорение мяча
+BLOCK_GAME_ITEM_6_DESC,Увеличивает скорость полёта всех активных мячей.
+BLOCK_GAME_ITEM_7_TITLE,Нижний барьер
+BLOCK_GAME_ITEM_7_DESC,Ставит защитный барьер внизу на 3 отскока.
+BLOCK_GAME_BUFF_PIERCE,Пробитие
+BLOCK_GAME_BUFF_WIDE,Широкая
+BLOCK_GAME_BUFF_FAST_PADDLE,Быстр. платф.
+BLOCK_GAME_BUFF_MAGNET,Магнит
+BLOCK_GAME_BUFF_FAST_BALL,Быстр. мяч
+BLOCK_GAME_BUFF_BARRIER,Барьер ×%d
