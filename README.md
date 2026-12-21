@@ -2,7 +2,7 @@
 
 [![Validate Translations](https://github.com/andre-pullinen/oreimouto-translations/actions/workflows/validate.yml/badge.svg)](https://github.com/andre-pullinen/oreimouto-translations/actions/workflows/validate.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Engine: Godot 4.7+](https://img.shields.io/badge/Godot-4.7%2B-478cbf?logo=godotengine&logoColor=white)](https://godotengine.org)
+[![Engine: Godot 4.8+](https://img.shields.io/badge/Godot-4.8%2B-478cbf?logo=godotengine&logoColor=white)](https://godotengine.org)
 
 Community translation repository and package hub for **OreImouto Re:Port** (*Ore no Imouto ga Konna ni Kawaii Wake ga Nai Portable* PC port).
 

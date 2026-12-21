@@ -30,12 +30,12 @@ ID,SPEAKER,TEXT
 28,SPK_MANAMI,.....
 29,,"What is this...? There's this weird feeling, like having something stuck in the back of my throat..."
 30,,"How to put it... Different... Yeah, different is the closest word."
-31,SPK_MANAMI,Kyou-chan?
-32,,"And yet, this is something I've never felt before... What's this sensation..."
-33,,Ah...
-34,,The answer hits me.
-35,,"In all honesty, my heart's racing. No point hiding it. I became Manami's boyfriend, and as a couple we've experienced closer and closer contact. This whole"
-36,,situation is getting to my head... can't think straight.
+31,,"Take this road, for example. I walked down this road with Manami so many times. I can't even begin to count how many times we left together after school... and yet..."
+32,SPK_MANAMI,Kyou-chan?
+33,,"And yet, this is something I've never felt before... What's this sensation..."
+34,,Ah...
+35,,The answer hits me.
+36,,"In all honesty, my heart's racing. No point hiding it. I became Manami's boyfriend, and as a couple we've experienced closer and closer contact. This whole situation is getting to my head... can't think straight."
 37,,This isn't so bad... but it's really unsettling once you realize it.
 38,,...Which means... It's gone.
 39,,"How do I put it...? The tranquil, laid-back feeling we had when we were together. That carefree mood..."
@@ -77,5 +77,3 @@ ID,SPEAKER,TEXT
 75,SPK_MANAMI,R-Right...!
 76,SPK_MANAMI,I... uh... I don't want to... go home... yet...
 77,SPK_KYOUSUKE,...Uhh?
-78,,"Take this road, for example. I walked down this road with Manami so many times. I can't even begin to count how many times we left together after"
-79,,school... and yet...

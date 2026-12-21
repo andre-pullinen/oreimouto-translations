@@ -30,8 +30,8 @@ ID,SPEAKER,TEXT
 28,SPK_MANAMI,............
 29,,"Как лучше выразиться... Необычно...Да, необычно - самое подходящее слово."
 30,,"Взять эту дорогу, например. Я шел по этой дороге с Манами так много раз. Я не могудаже сосчитать сколько раз мы шли вместе после школы... и ещё..."
-31,SPK_MANAMI,Кё-тян?
-32,,"And yet, this is something I've never felt before... What's this sensation..."
+31,,"Взять хотя бы эту дорогу. Мы с Манами ходили по ней столько раз, что и не сосчитать, сколько вечеров возвращались вместе из школы……"
+32,SPK_MANAMI,Кё-тян?
 33,,"И всё же это то, что я никогда не чувствовал прежде. Что это за ощущение?"
 34,,......А
 35,,Ответ поразил меня.
@@ -77,5 +77,3 @@ ID,SPEAKER,TEXT
 75,SPK_MANAMI,В-Верно......
 76,SPK_MANAMI,Я... мм... Я не хочу... идти домой... ещё...
 77,SPK_KYOUSUKE,......Ммм?
-78,,"Take this road, for example. I walked down this road with Manami so many times. I can't even begin to count how many times we left together after"
-79,,school... and yet...

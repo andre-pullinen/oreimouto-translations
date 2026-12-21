@@ -19,65 +19,64 @@ ID,SPEAKER,TEXT
 17,,"And like that, my total beginner lecture on being a doujin assistant began."
 18,SPK_KURONEKO,There are three phases during the creation of manga if we were to divide it accordingly.
 19,SPK_KURONEKO,"First, the plot. This refers to creating a type of story, whatever the genre or category. It's the same for a novel and movie as well."
-20,SPK_KURONEKO,"Even the same goes for manga. We just need to write down the outline of the story. Even among professionals, there are people who only work on"
-21,SPK_KURONEKO,this to bring out original works.
-22,SPK_KURONEKO,"Up next is the storyboard. From this phase onwards, it's something only manga has. In simpler terms, it means to draw a rough copy."
-23,SPK_KURONEKO,Deciding the panel layout and character positions for example. There are also people who only work specifically on this phase of the creation.
-24,SPK_KURONEKO,"Well, even though I said quite a bit, it doesn't matter if you don't get it. These things have no relation to an assistant's job."
-25,SPK_KYOUSUKE,Is that so...
-26,SPK_KURONEKO,"However, this is essential for the process of creating a manga. That's why it's required of you to know this."
-27,SPK_KURONEKO,"Finally, the last phase is the manuscript. Your work, is to do the final touching up on it."
-28,SPK_KURONEKO,"Even if it's you, I believe you should at least know what 'fill in the colors' means, right?"
-29,SPK_KYOUSUKE,"Yeah. That means inking, right? For the hair and clothing..."
-30,SPK_KURONEKO,That's it. This is basically the work that you'll be doing.
-31,SPK_KYOUSUKE,"However, I never used a pen to draw before... is that all right?"
-32,SPK_KURONEKO,"Hehe... If this were the past, that would certainly be a big problem."
-33,SPK_KURONEKO,"But nowadays, it's possible to use the computer to draw manga. Even with your lack of skill, completing this won't be a problem."
-34,SPK_KYOUSUKE,I-Is that so... Incredible...
-35,SPK_KURONEKO,"Speaking of which, I'll be counting on you for the things you can do."
-36,SPK_KURONEKO,First you must understand the basics of using it. We should be able to complete that by today if it goes according to plan.
-37,SPK_KYOUSUKE,Huh? Is it okay doing just that?
-38,SPK_KURONEKO,"Compared to failing immediately by working on impossible tasks, it's better to grasp the basics and avoid errors. Understand?"
-39,SPK_KYOUSUKE,T-That's true...
-40,SPK_KURONEKO,"That said, there are two types of errors that one can make while working on the computer."
-41,SPK_KURONEKO,"Deleting the wrong files, as well as overwriting the original backup copy. These are the two."
-42,SPK_KYOUSUKE,"I get it. Although they are simple errors, it would be very troublesome if they occur."
-43,SPK_KURONEKO,"That's right. Furthermore, all kinds of mistakes will appear if one isn't used to it."
-44,SPK_KURONEKO,"For the sake of avoiding that, one must have the habit of frequently making backups. That's why before you do anything else, please get used to it."
-45,SPK_KYOUSUKE,...Understood.
-46,SPK_KYOUSUKE,But... even though I said I was going to help you... Wouldn't I just drag you down?
-47,SPK_KURONEKO,"It's within my calculations that there are bound to be some accidents, so rest assured."
-48,SPK_KURONEKO,Working alone and working with someone are two completely different things...
-49,SPK_KYOUSUKE,...Kuroneko?
-50,SPK_KURONEKO,"Solitude eats at one's spirit... But if someone manage to draw someone close to them, then together, their power grows exponentially!"
-51,SPK_KURONEKO,"This power exceeds the boundaries of this world and becomes a legend! You should be aware of it too, the many legends born by connected hearts..."
-52,SPK_KYOUSUKE,"H-Hey～, Kuroneko～. Snap out of it～."
-53,SPK_KURONEKO,"What a pity, it seems like you couldn't comprehend that."
-54,SPK_KYOUSUKE,"Y-Yeah, sorry about that."
-55,SPK_KURONEKO,"Heh, that's fine. I've been learning a lot lately too. All kinds of things after joining the club..."
-56,SPK_KYOUSUKE,"Oh really... all kinds of things, huh."
-57,SPK_KURONEKO,"Yes, all kinds."
-58,,"I've been seeing Kuroneko at school, but now I can see her obstinacy when it comes to creation..."
-59,,Maybe it's something she plans on showing Kirino... I learned a lot today.
-60,SPK_KYOUSUKE,"By the way, what are you going to do if I were to borrow your computer?"
-61,SPK_KURONEKO,Of course I'll be doing work that doesn't require a computer. Things like plot and storyboarding can be done on paper.
-62,SPK_KYOUSUKE,"But, when those are done..."
-63,SPK_KURONEKO,Let's see... I guess I'll fire you when we get to that point?
-64,SPK_KYOUSUKE,"Hey hey, it's meaningless if I'm not helping out when you're busy."
-65,,I've seen this crunch time while you were working before once. Could it be that it's like this when you're really busy?
-66,SPK_KYOUSUKE,"Ah, guess there's no helping it. In that case..."
-67,SPK_KURONEKO,You're thinking of borrowing from your sister?
-68,SPK_KYOUSUKE,...How did you know that?
-69,SPK_KURONEKO,I can easily see through your train of thought.
-70,SPK_KYOUSUKE,Is that so.
-71,SPK_KURONEKO,"I'll warn you first, you better not divulge too much information to that woman."
-72,SPK_KYOUSUKE,Divulge what information?
-73,SPK_KURONEKO,About you coming to my house.
-74,SPK_KYOUSUKE,Is there a problem telling that to Kirino?
-75,SPK_KURONEKO,"...You're really an idiot, senpai."
-76,SPK_KYOUSUKE,"Hey, what do you mean by that?"
-77,SPK_KURONEKO,"Anyway, no means no. If you were to tell your sister about this ongoing ""ceremony"" that we're performing, I'll send you along the road to hell."
-78,,Ah I see. That Kirino would surely be jealous when she sees that I took her beloved Kuroneko away.
-79,SPK_KYOUSUKE,...I get it. I'll think of a good reason to borrow a laptop from Kirino.
-80,SPK_KURONEKO,What's the chances of success?
-81,SPK_KYOUSUKE,Leave it to me. I have a secret plan.
+20,SPK_KURONEKO,"Even the same goes for manga. We just need to write down the outline of the story. Even among professionals, there are people who only work on this to bring out original works."
+21,SPK_KURONEKO,"Up next is the storyboard. From this phase onwards, it's something only manga has. In simpler terms, it means to draw a rough copy."
+22,SPK_KURONEKO,Deciding the panel layout and character positions for example. There are also people who only work specifically on this phase of the creation.
+23,SPK_KURONEKO,"Well, even though I said quite a bit, it doesn't matter if you don't get it. These things have no relation to an assistant's job."
+24,SPK_KYOUSUKE,Is that so...
+25,SPK_KURONEKO,"However, this is essential for the process of creating a manga. That's why it's required of you to know this."
+26,SPK_KURONEKO,"Finally, the last phase is the manuscript. Your work, is to do the final touching up on it."
+27,SPK_KURONEKO,"Even if it's you, I believe you should at least know what 'fill in the colors' means, right?"
+28,SPK_KYOUSUKE,"Yeah. That means inking, right? For the hair and clothing..."
+29,SPK_KURONEKO,That's it. This is basically the work that you'll be doing.
+30,SPK_KYOUSUKE,"However, I never used a pen to draw before... is that all right?"
+31,SPK_KURONEKO,"Hehe... If this were the past, that would certainly be a big problem."
+32,SPK_KURONEKO,"But nowadays, it's possible to use the computer to draw manga. Even with your lack of skill, completing this won't be a problem."
+33,SPK_KYOUSUKE,I-Is that so... Incredible...
+34,SPK_KURONEKO,"Speaking of which, I'll be counting on you for the things you can do."
+35,SPK_KURONEKO,First you must understand the basics of using it. We should be able to complete that by today if it goes according to plan.
+36,SPK_KYOUSUKE,Huh? Is it okay doing just that?
+37,SPK_KURONEKO,"Compared to failing immediately by working on impossible tasks, it's better to grasp the basics and avoid errors. Understand?"
+38,SPK_KYOUSUKE,T-That's true...
+39,SPK_KURONEKO,"That said, there are two types of errors that one can make while working on the computer."
+40,SPK_KURONEKO,"Deleting the wrong files, as well as overwriting the original backup copy. These are the two."
+41,SPK_KYOUSUKE,"I get it. Although they are simple errors, it would be very troublesome if they occur."
+42,SPK_KURONEKO,"That's right. Furthermore, all kinds of mistakes will appear if one isn't used to it."
+43,SPK_KURONEKO,"For the sake of avoiding that, one must have the habit of frequently making backups. That's why before you do anything else, please get used to it."
+44,SPK_KYOUSUKE,...Understood.
+45,SPK_KYOUSUKE,But... even though I said I was going to help you... Wouldn't I just drag you down?
+46,SPK_KURONEKO,"It's within my calculations that there are bound to be some accidents, so rest assured."
+47,SPK_KURONEKO,Working alone and working with someone are two completely different things...
+48,SPK_KYOUSUKE,...Kuroneko?
+49,SPK_KURONEKO,"Solitude eats at one's spirit... But if someone manage to draw someone close to them, then together, their power grows exponentially!"
+50,SPK_KURONEKO,"This power exceeds the boundaries of this world and becomes a legend! You should be aware of it too, the many legends born by connected hearts..."
+51,SPK_KYOUSUKE,"H-Hey～, Kuroneko～. Snap out of it～."
+52,SPK_KURONEKO,"What a pity, it seems like you couldn't comprehend that."
+53,SPK_KYOUSUKE,"Y-Yeah, sorry about that."
+54,SPK_KURONEKO,"Heh, that's fine. I've been learning a lot lately too. All kinds of things after joining the club..."
+55,SPK_KYOUSUKE,"Oh really... all kinds of things, huh."
+56,SPK_KURONEKO,"Yes, all kinds."
+57,,"I've been seeing Kuroneko at school, but now I can see her obstinacy when it comes to creation..."
+58,,Maybe it's something she plans on showing Kirino... I learned a lot today.
+59,SPK_KYOUSUKE,"By the way, what are you going to do if I were to borrow your computer?"
+60,SPK_KURONEKO,Of course I'll be doing work that doesn't require a computer. Things like plot and storyboarding can be done on paper.
+61,SPK_KYOUSUKE,"But, when those are done..."
+62,SPK_KURONEKO,Let's see... I guess I'll fire you when we get to that point?
+63,SPK_KYOUSUKE,"Hey hey, it's meaningless if I'm not helping out when you're busy."
+64,,I've seen this crunch time while you were working before once. Could it be that it's like this when you're really busy?
+65,SPK_KYOUSUKE,"Ah, guess there's no helping it. In that case..."
+66,SPK_KURONEKO,You're thinking of borrowing from your sister?
+67,SPK_KYOUSUKE,...How did you know that?
+68,SPK_KURONEKO,I can easily see through your train of thought.
+69,SPK_KYOUSUKE,Is that so.
+70,SPK_KURONEKO,"I'll warn you first, you better not divulge too much information to that woman."
+71,SPK_KYOUSUKE,Divulge what information?
+72,SPK_KURONEKO,About you coming to my house.
+73,SPK_KYOUSUKE,Is there a problem telling that to Kirino?
+74,SPK_KURONEKO,"...You're really an idiot, senpai."
+75,SPK_KYOUSUKE,"Hey, what do you mean by that?"
+76,SPK_KURONEKO,"Anyway, no means no. If you were to tell your sister about this ongoing ""ceremony"" that we're performing, I'll send you along the road to hell."
+77,,Ah I see. That Kirino would surely be jealous when she sees that I took her beloved Kuroneko away.
+78,SPK_KYOUSUKE,...I get it. I'll think of a good reason to borrow a laptop from Kirino.
+79,SPK_KURONEKO,What's the chances of success?
+80,SPK_KYOUSUKE,Leave it to me. I have a secret plan.

@@ -18,7 +18,7 @@ ID,SPEAKER,TEXT
 16,SPK_KANAKO,И ещё...
 17,SPK_KANAKO,...я живу без родителей.
 18,SPK_KANAKO,Я дома!
-19,SPK_UNKNOWN,С возвращением!
+19,SPK_UNKNOWN_2,С возвращением!
 20,SPK_KANAKO,Постой тут немного.
 21,SPK_KYOUSUKE,Хорошо...
 22,,Мы пришли домой к Канако.
@@ -28,7 +28,7 @@ ID,SPEAKER,TEXT
 26,,"Выходит, этот голос принадлежал..."
 27,SPK_KANAKO,Спасибо. Заходи.
 28,SPK_KYOUSUKE,"Ага, здравствуйте!"
-29,SPK_UNKNOWN,Да!
+29,SPK_UNKNOWN_2,Да!
 30,SPK_KYOUSUKE,"Канако, а кто это?.."
 31,SPK_KANAKO,Старшая сестра.
 32,SPK_KYOUSUKE,Твоя старшая?..

@@ -46,93 +46,91 @@ ID,SPEAKER,TEXT
 44,SPK_KIRINO,...I get it.
 45,SPK_KIRIRIN,"Come to think of it, about the prizes we won from the game tournament the other day. What did everyone do with theirs?"
 46,SPK_SAORI,I waterproofed my Tentacle Little Sister poster and made it into a bath curtain. I can spend my bath time happily thanks to that.
-47,SPK_KIRINO,"Hey... what are these people saying? Rather, what does she mean by tentacles?"
-48,SPK_KYOUSUKE,...It's best that you don't think about it too deeply.
-49,,"By the way, Tentacle Little Sister is the nickname of the character, Madouin Reika, that appears in Siscaly, but..."
-50,,Putting the Tentacle Little Sister in the bathroom... why did she make such a choice?
-51,SPK_SAORI,"If I remember correctly, Kiririn-san's portion was the autograph board signed by a seiyuu."
-52,SPK_SAORI,"You even said you would send us a photo of it being displayed in your room, but what happened afterwards?"
-53,SPK_KIRIRIN,Eh...
-54,,C-Crap!
-55,SPK_KIRINO,"Hold on, what's going on?"
-56,SPK_KYOUSUKE,I-It's this autograph board. Quickly take a photo of it with your cell phone and send it to them.
-57,SPK_KIRINO,"W-What's this... Not only do I have no idea whose autograph that is, the illustration on it reeks of otaku."
-58,SPK_KIRINO,"Rather, this is my limit. Why do I have to join in on this 100% otaku filled conversation?"
-59,SPK_KYOUSUKE,"C-Calm down, these people have no ill intentions."
-60,SPK_KIRINO,"Shut up. Even if there aren't any ill intentions, what makes me angry just makes me angry."
-61,SPK_KYOUSUKE,"Aaah, geez! We can talk about that later! For now, say that you'll send it to them later and properly deceive them."
-62,,"This is bad. Kirino can't keep up with the otaku conversation with these two, and her anger is reaching its limit."
-63,,"Although I was hoping that some shock therapy would work, based on how things are looking right now, it's no good..."
-64,SPK_KIRIRIN,"Sorry, I forgot about it. I'll send the photo over another time."
-65,SPK_SAORI,"No, please don't worry about it."
-66,SPK_SAORI,"Ufufu, speaking of photos, we took a photo of the three of us during one of the many times we got together at an offline meeting."
-67,SPK_KIRIRIN,P-Photo? Was there such a thing?
-68,SPK_SAORI,"Oh my? I didn't send it to Kiririn-san? Sorry, it must have carelessly slipped my mind."
-69,SPK_SAORI,"Then, I'll send it to you now."
-70,SPK_KIRINO,... Eh...
-71,SPK_KIRINO,What's... this.... it's me?
-72,SPK_KYOUSUKE,"Yes, the one in the Gothic Lolita outfit is Kuroneko, and the big one with swirly glasses is Saori."
-73,SPK_KIRINO,But... I don't remember taking this photo before.
-74,SPK_KYOUSUKE,...You look really happy in this photo.
-75,SPK_KYOUSUKE,"...You understand, right? These people really are your friends."
-76,SPK_KIRINO,... How... is that...
-77,SPK_KYOUSUKE,"Hey, Kirino, where are you going?"
-78,SPK_KIRINO,.........
-79,SPK_KYOUSUKE,"I know, try talking about the Siscaly Game tournament next."
-80,SPK_KIRINO,Huh?! I don't know anything about that!
-81,SPK_KYOUSUKE,"Even if you don't know about it, you certainly participated. So your body must remember it. You'll remember as you speak about it."
-82,SPK_KIRINO,"Tsk, you read way too much manga."
-83,SPK_KIRIRIN,"Err... By the way, about the Siscaly tournament..."
-84,SPK_SAORI,That really was a pity.
-85,SPK_KURONEKO,Your brother's incompetence surpassed my expectations by far.
-86,SPK_KIRIRIN,What does arcade version mean?
-87,SPK_KURONEKO,"Heh, did your clan forget even that? As expected of an active writer in middle school, the Magic Circuits in your brain are lacking."
-88,SPK_KIRIRIN,...
-89,SPK_KURONEKO,"...Also, since earlier, you've been repeatedly asking about nothing except things you should already know about."
-90,SPK_KIRINO,This girl... I really want to kill her...
-91,SPK_KYOUSUKE,"W-Well, endure it. She suffers from an incurable illness, so she sometimes says strange things."
-92,,The incurable illness known as being a Chuunibyou.
-93,,"....But seriously, Kuroneko is as sharp as always."
-94,SPK_KIRINO,Tch...
-95,SPK_KYOUSUKE,"H-Hey, where do you think you're going?"
-96,SPK_KIRINO,.........
-97,SPK_KURONEKO,"...Even if you can fool commoners, you can't fool me, the mistress favored by darkness."
-98,SPK_KURONEKO,[Something's strange] about you today.
-99,SPK_SAORI,"Yeah, to be honest I'm wondering about that too."
-100,SPK_KURONEKO,Just what are you hiding exactly?
-101,,This is bad... her loss of memory is going to be exposed at this rate.
-102,,"Guh... that Kirino, where did she go at a time like this?"
-103,,"What should I do, what should I do..."
-104,,"S-Since it's come to this, I can only try to fool them."
-105,SPK_KIRIRIN,T-There's nothing wrong at all!
-106,SPK_SAORI,"...Is that the case? Well, we will stop asking if it's difficult to speak about it."
-107,,A-As expected from Saori...
-108,,She's a woman that can splendidly read the atmosphere despite her outward appearance.
-109,SPK_KIRIRIN,You're saying I'm weird... Do I seem that way?
-110,SPK_KURONEKO,"Yes, it's obvious you're acting strange."
-111,SPK_SAORI,"As I thought, something happened during our last chat?"
-112,SPK_KIRIRIN,"...Well, I can't really remember it well... what happened exactly?"
-113,SPK_SAORI,"Hmm, if you can't remember, I can tell you about it, but..."
-114,,"With words that conveyed a sense of puzzlement, Saori started explaining about what happened during their last chat, on the 14th of July."
-115,SPK_KIRIRIN,"Rather, how could he have gone on a school trip without playing [Sis×Sis]!"
-116,SPK_SAORI,"Well well, just as you have your own school life, Kiririn-san, I think big brother Kyousuke has his own life too."
-117,SPK_KURONEKO,"Hmph. To begin with, the reason you're angry isn't actually because he didn't play the game, right?"
-118,SPK_KIRIRIN,W-What are you saying?!
-119,SPK_KURONEKO,You're that upset because your beloved brother has been taken away by Belphegor? Your kung fu was not enough.
-120,SPK_KIRIRIN,Huh? I'm fine even without him here.
-121,SPK_KIRIRIN,Well... It is better to have him here than not. Just a little.
-122,SPK_KIRIRIN,"Well, I have Rinko-rin from [Sis×Sis] with me."
-123,SPK_KURONEKO,"...A siscon to the extreme, huh. That perverted little sister fetish of yours is beyond help."
-124,SPK_KIRIRIN,You too will completely understand the wonderfulness of a little sister if you listen to that godly dialogue in Rinko-rin's route!
-125,SPK_KURONEKO,"...[I've always, always loved you], right?"
-126,SPK_KIRIRIN,"Yes, yes, yes. It leaves such strong impression!"
-127,SPK_KURONEKO,"...I just saw your end. Losing sight of the boundaries between 2D and 3D, you'll meet a miserable end while writhing in despair."
-128,SPK_KIRIRIN,Aaaahyouqawsedrftgyhujikol.
-129,SPK_SAORI,"And after that, Kiririn-san didn't reply back anymore for a while."
-130,SPK_SAORI,There weren't any other entries after that... I was really worried.
-131,SPK_KIRIRIN,...
-132,SPK_SAORI,"...Could it be that something happened after that, Kiririn-san?"
-133,SPK_KURONEKO,I've finished absorbing the knowledge from that encyclopedia into my inner world. I no longer have any interest in that item whose form can only be
-134,SPK_KURONEKO,called a book.
-135,SPK_SAORI,"Well well, big brother Kyousuke had almost no experience with the arcade version, so it's unreasonable to wish for him to be better than that"
-136,SPK_SAORI,in the short time he had.
+47,SPK_KURONEKO,I've finished absorbing the knowledge from that encyclopedia into my inner world. I no longer have any interest in that item whose form can only be called a book.
+48,SPK_KIRINO,"Hey... what are these people saying? Rather, what does she mean by tentacles?"
+49,SPK_KYOUSUKE,...It's best that you don't think about it too deeply.
+50,,"By the way, Tentacle Little Sister is the nickname of the character, Madouin Reika, that appears in Siscaly, but..."
+51,,Putting the Tentacle Little Sister in the bathroom... why did she make such a choice?
+52,SPK_SAORI,"If I remember correctly, Kiririn-san's portion was the autograph board signed by a seiyuu."
+53,SPK_SAORI,"You even said you would send us a photo of it being displayed in your room, but what happened afterwards?"
+54,SPK_KIRIRIN,Eh...
+55,,C-Crap!
+56,SPK_KIRINO,"Hold on, what's going on?"
+57,SPK_KYOUSUKE,I-It's this autograph board. Quickly take a photo of it with your cell phone and send it to them.
+58,SPK_KIRINO,"W-What's this... Not only do I have no idea whose autograph that is, the illustration on it reeks of otaku."
+59,SPK_KIRINO,"Rather, this is my limit. Why do I have to join in on this 100% otaku filled conversation?"
+60,SPK_KYOUSUKE,"C-Calm down, these people have no ill intentions."
+61,SPK_KIRINO,"Shut up. Even if there aren't any ill intentions, what makes me angry just makes me angry."
+62,SPK_KYOUSUKE,"Aaah, geez! We can talk about that later! For now, say that you'll send it to them later and properly deceive them."
+63,,"This is bad. Kirino can't keep up with the otaku conversation with these two, and her anger is reaching its limit."
+64,,"Although I was hoping that some shock therapy would work, based on how things are looking right now, it's no good..."
+65,SPK_KIRIRIN,"Sorry, I forgot about it. I'll send the photo over another time."
+66,SPK_SAORI,"No, please don't worry about it."
+67,SPK_SAORI,"Ufufu, speaking of photos, we took a photo of the three of us during one of the many times we got together at an offline meeting."
+68,SPK_KIRIRIN,P-Photo? Was there such a thing?
+69,SPK_SAORI,"Oh my? I didn't send it to Kiririn-san? Sorry, it must have carelessly slipped my mind."
+70,SPK_SAORI,"Then, I'll send it to you now."
+71,SPK_KIRINO,... Eh...
+72,SPK_KIRINO,What's... this.... it's me?
+73,SPK_KYOUSUKE,"Yes, the one in the Gothic Lolita outfit is Kuroneko, and the big one with swirly glasses is Saori."
+74,SPK_KIRINO,But... I don't remember taking this photo before.
+75,SPK_KYOUSUKE,...You look really happy in this photo.
+76,SPK_KYOUSUKE,"...You understand, right? These people really are your friends."
+77,SPK_KIRINO,... How... is that...
+78,SPK_KYOUSUKE,"Hey, Kirino, where are you going?"
+79,SPK_KIRINO,.........
+80,SPK_KYOUSUKE,"I know, try talking about the Siscaly Game tournament next."
+81,SPK_KIRINO,Huh?! I don't know anything about that!
+82,SPK_KYOUSUKE,"Even if you don't know about it, you certainly participated. So your body must remember it. You'll remember as you speak about it."
+83,SPK_KIRINO,"Tsk, you read way too much manga."
+84,SPK_KIRIRIN,"Err... By the way, about the Siscaly tournament..."
+85,SPK_SAORI,That really was a pity.
+86,SPK_KURONEKO,Your brother's incompetence surpassed my expectations by far.
+87,SPK_SAORI,"Well well, big brother Kyousuke had almost no experience with the arcade version, so it's unreasonable to wish for him to be better than that in the short time he had."
+88,SPK_KIRIRIN,What does arcade version mean?
+89,SPK_KURONEKO,"Heh, did your clan forget even that? As expected of an active writer in middle school, the Magic Circuits in your brain are lacking."
+90,SPK_KIRIRIN,...
+91,SPK_KURONEKO,"...Also, since earlier, you've been repeatedly asking about nothing except things you should already know about."
+92,SPK_KIRINO,This girl... I really want to kill her...
+93,SPK_KYOUSUKE,"W-Well, endure it. She suffers from an incurable illness, so she sometimes says strange things."
+94,,The incurable illness known as being a Chuunibyou.
+95,,"....But seriously, Kuroneko is as sharp as always."
+96,SPK_KIRINO,Tch...
+97,SPK_KYOUSUKE,"H-Hey, where do you think you're going?"
+98,SPK_KIRINO,.........
+99,SPK_KURONEKO,"...Even if you can fool commoners, you can't fool me, the mistress favored by darkness."
+100,SPK_KURONEKO,[Something's strange] about you today.
+101,SPK_SAORI,"Yeah, to be honest I'm wondering about that too."
+102,SPK_KURONEKO,Just what are you hiding exactly?
+103,,This is bad... her loss of memory is going to be exposed at this rate.
+104,,"Guh... that Kirino, where did she go at a time like this?"
+105,,"What should I do, what should I do..."
+106,,"S-Since it's come to this, I can only try to fool them."
+107,SPK_KIRIRIN,T-There's nothing wrong at all!
+108,SPK_SAORI,"...Is that the case? Well, we will stop asking if it's difficult to speak about it."
+109,,A-As expected from Saori...
+110,,She's a woman that can splendidly read the atmosphere despite her outward appearance.
+111,SPK_KIRIRIN,You're saying I'm weird... Do I seem that way?
+112,SPK_KURONEKO,"Yes, it's obvious you're acting strange."
+113,SPK_SAORI,"As I thought, something happened during our last chat?"
+114,SPK_KIRIRIN,"...Well, I can't really remember it well... what happened exactly?"
+115,SPK_SAORI,"Hmm, if you can't remember, I can tell you about it, but..."
+116,,"With words that conveyed a sense of puzzlement, Saori started explaining about what happened during their last chat, on the 14th of July."
+117,SPK_KIRIRIN,"Rather, how could he have gone on a school trip without playing [Sis×Sis]!"
+118,SPK_SAORI,"Well well, just as you have your own school life, Kiririn-san, I think big brother Kyousuke has his own life too."
+119,SPK_KURONEKO,"Hmph. To begin with, the reason you're angry isn't actually because he didn't play the game, right?"
+120,SPK_KIRIRIN,W-What are you saying?!
+121,SPK_KURONEKO,You're that upset because your beloved brother has been taken away by Belphegor? Your kung fu was not enough.
+122,SPK_KIRIRIN,Huh? I'm fine even without him here.
+123,SPK_KIRIRIN,Well... It is better to have him here than not. Just a little.
+124,SPK_KIRIRIN,"Well, I have Rinko-rin from [Sis×Sis] with me."
+125,SPK_KURONEKO,"...A siscon to the extreme, huh. That perverted little sister fetish of yours is beyond help."
+126,SPK_KIRIRIN,You too will completely understand the wonderfulness of a little sister if you listen to that godly dialogue in Rinko-rin's route!
+127,SPK_KURONEKO,"...[I've always, always loved you], right?"
+128,SPK_KIRIRIN,"Yes, yes, yes. It leaves such strong impression!"
+129,SPK_KURONEKO,"...I just saw your end. Losing sight of the boundaries between 2D and 3D, you'll meet a miserable end while writhing in despair."
+130,SPK_KIRIRIN,Aaaahyouqawsedrftgyhujikol.
+131,SPK_SAORI,"And after that, Kiririn-san didn't reply back anymore for a while."
+132,SPK_SAORI,There weren't any other entries after that... I was really worried.
+133,SPK_KIRIRIN,...
+134,SPK_SAORI,"...Could it be that something happened after that, Kiririn-san?"

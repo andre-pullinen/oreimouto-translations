@@ -59,43 +59,42 @@ ID,SPEAKER,TEXT
 57,SPK_KYOUSUKE,"Even if I do get better at the game, I feel that it'd be rude to those who really like Siscaly."
 58,SPK_KIRINO,...What do you mean?
 59,SPK_KYOUSUKE,Hmm... For example.
-60,SPK_KYOUSUKE,"If someone, who doesn't like little sisters at all, were to quickly complete a really heart-wrecking little sister game and said it's a shitty game, how would"
-61,SPK_KYOUSUKE,you feel?
-62,SPK_KIRINO,...Ah.
-63,SPK_KYOUSUKE,See? That's how it is.
-64,SPK_KYOUSUKE,"I'm not a Siscaly fan, and if I were to take part at the Siscaly tournament and win, it'd be rude to real Siscaly fans."
-65,SPK_KIRINO,B-But...
-66,SPK_SAORI,"Kiririn-shi, what Kyousuke-shi said is justified."
-67,SPK_KIRINO,"But, the tournament requires two people sets to take part... now we're one too many..."
-68,SPK_SAORI,"If that's the case, how about we get a member from the SNS?"
-69,SPK_SAORI,"Of course, I wouldst be happier if thou were to take part as well, Kyousuke-shi..."
-70,SPK_KURONEKO,You are not coming?
-71,SPK_KYOUSUKE,"...Yeah, I'm not."
-72,SPK_KIRINO,Gnnnnnn...
-73,SPK_KIRINO,...I get it. This guy isn't going to participate.
-74,SPK_KYOUSUKE,"Sorry, Kirino. Even though you took the effort to invite me."
-75,SPK_KIRINO,...Hmph.
-76,SPK_KIRINO,"No big deal. Besides, wouldn't it be easier with one less person in the special training?"
-77,SPK_SAORI,I see. Kiririn-shi wanted to take part in the tournament together with Kyousuke-shi.
-78,SPK_KIRINO,Huh? Don't be mistaken. No one said such a thing.
-79,SPK_KYOUSUKE,"I see, I see? Being unable to play together with me makes you that sad!"
-80,SPK_KIRINO,Gross! Like hell it would!
-81,SPK_KYOUSUKE,Don't be shy!
-82,SPK_KIRINO,"Shut up! Everyone who's not taking part in the tournament, get out of the room immediately!"
-83,SPK_KYOUSUKE,"Yes, yes..."
-84,,However...
-85,,"With those three confined in the same room, I can't think it'll end without something bad happening."
-86,,"Especially Kirino and Kuroneko. If it's about victory or defeat, any mistakes and they'll be out for each other's blood."
-87,SPK_SAORI,"Well then, if we waste our time on quarreling, our chances of winning will decrease!"
-88,SPK_SAORI,'Tis practice time! Our Siscaly training starts immediately!
-89,SPK_KIRINO,Understood...
-90,,That's our Saori. She skillfully brought them together.
-91,SPK_KURONEKO,Leave your little sister to us; Senpai only needs to wait for news of victory.
-92,SPK_KURONEKO,"You will forever regret not participating, but do look forward to hearing our exploits."
-93,SPK_KYOUSUKE,"Yeah, I'm looking forward to them."
-94,,"...If it's them, it'll be fine."
-95,SPK_KYOUSUKE,"Saori, Kuroneko. Please take care of Kirino."
-96,SPK_KIRINO,H-Hurry up and get out!
-97,SPK_KYOUSUKE,"With my current skills, won't I just embarrass myself in front of others?"
-98,,"I don't mind losing, but they would become VERY devastated."
-99,,"I don't want to bring them down by participating in the tournament, but there's no good reason to refuse..."
+60,SPK_KYOUSUKE,"If someone, who doesn't like little sisters at all, were to quickly complete a really heart-wrecking little sister game and said it's a shitty game, how would you feel?"
+61,SPK_KIRINO,...Ah.
+62,SPK_KYOUSUKE,See? That's how it is.
+63,SPK_KYOUSUKE,"I'm not a Siscaly fan, and if I were to take part at the Siscaly tournament and win, it'd be rude to real Siscaly fans."
+64,SPK_KIRINO,B-But...
+65,SPK_SAORI,"Kiririn-shi, what Kyousuke-shi said is justified."
+66,SPK_KIRINO,"But, the tournament requires two people sets to take part... now we're one too many..."
+67,SPK_SAORI,"If that's the case, how about we get a member from the SNS?"
+68,SPK_SAORI,"Of course, I wouldst be happier if thou were to take part as well, Kyousuke-shi..."
+69,SPK_KURONEKO,You are not coming?
+70,SPK_KYOUSUKE,"...Yeah, I'm not."
+71,SPK_KIRINO,Gnnnnnn...
+72,SPK_KIRINO,...I get it. This guy isn't going to participate.
+73,SPK_KYOUSUKE,"Sorry, Kirino. Even though you took the effort to invite me."
+74,SPK_KIRINO,...Hmph.
+75,SPK_KIRINO,"No big deal. Besides, wouldn't it be easier with one less person in the special training?"
+76,SPK_SAORI,I see. Kiririn-shi wanted to take part in the tournament together with Kyousuke-shi.
+77,SPK_KIRINO,Huh? Don't be mistaken. No one said such a thing.
+78,SPK_KYOUSUKE,"I see, I see? Being unable to play together with me makes you that sad!"
+79,SPK_KIRINO,Gross! Like hell it would!
+80,SPK_KYOUSUKE,Don't be shy!
+81,SPK_KIRINO,"Shut up! Everyone who's not taking part in the tournament, get out of the room immediately!"
+82,SPK_KYOUSUKE,"Yes, yes..."
+83,,However...
+84,,"With those three confined in the same room, I can't think it'll end without something bad happening."
+85,,"Especially Kirino and Kuroneko. If it's about victory or defeat, any mistakes and they'll be out for each other's blood."
+86,SPK_SAORI,"Well then, if we waste our time on quarreling, our chances of winning will decrease!"
+87,SPK_SAORI,'Tis practice time! Our Siscaly training starts immediately!
+88,SPK_KIRINO,Understood...
+89,,That's our Saori. She skillfully brought them together.
+90,SPK_KURONEKO,Leave your little sister to us; Senpai only needs to wait for news of victory.
+91,SPK_KURONEKO,"You will forever regret not participating, but do look forward to hearing our exploits."
+92,SPK_KYOUSUKE,"Yeah, I'm looking forward to them."
+93,,"...If it's them, it'll be fine."
+94,SPK_KYOUSUKE,"Saori, Kuroneko. Please take care of Kirino."
+95,SPK_KIRINO,H-Hurry up and get out!
+96,SPK_KYOUSUKE,"With my current skills, won't I just embarrass myself in front of others?"
+97,,"I don't mind losing, but they would become VERY devastated."
+98,,"I don't want to bring them down by participating in the tournament, but there's no good reason to refuse..."
