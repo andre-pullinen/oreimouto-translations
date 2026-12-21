@@ -45,7 +45,7 @@ MENU_QUIT_MSG,Вы действительно хотите выйти из иг�
 ABOUT_TITLE,О проекте
 ABOUT_SUBTITLE,Неофициальный ПК-порт
 ABOUT_SEC_INFO,Общая информация
-ABOUT_INFO_DESC,Неофициальный открытый порт игры OreImouto Re:Port с платформы Sony PSP на ПК на базе движка Godot 4.7.
+ABOUT_INFO_DESC,Неофициальный открытый порт игры OreImouto Re:Port с платформы Sony PSP на ПК на базе движка Godot 4.8.
 ABOUT_SEC_BYOG,Оригинальные ресурсы (BYOG)
 ABOUT_BYOG_DESC,"Игра использует модель Bring-Your-Own-Game. Все медиа-ресурсы (графика, звук, Live2D модели) извлекаются непосредственно из оригинальных легальных образов UMD-дисков."
 ABOUT_SEC_ENGINE,Мультимедиа движок
@@ -87,6 +87,11 @@ SETTINGS_HL_TEXT_TITLE,Подсветка прочитанного
 SETTINGS_HL_TEXT_DESC,Особый оттенок шрифта для уже просмотренных строк
 SETTINGS_TSUKKOMI_HD_TITLE,Выноски Two-Shot диалога
 SETTINGS_TSUKKOMI_HD_DESC,Чёткие векторные выноски вместо оригинальных текстур PSP
+SETTINGS_DANMAKU_TITLE,Комментарии Danmaku
+SETTINGS_DANMAKU_DESC,Показывать бегущие комментарии во время Two-Shot диалогов
+SETTINGS_TSUKKOMI_HINTS_TITLE,Подсказки Two-Shot
+SETTINGS_TSUKKOMI_HINTS_DESC,Показывать штампы Good/Bad после ответа в Two-Shot диалоге
+SETTINGS_TSUKKOMI_EXTRAS_LOCKED_HINT,"Пройдите любую концовку, чтобы разблокировать"
 SETTINGS_PREVIEW_TEXT,"Ах-х... Я выдохся... Братик, так диалоги выглядят в игре!"
 SETTINGS_THEME_DISC1,Диск 1
 SETTINGS_THEME_DISC2,Диск 2
@@ -1049,87 +1054,90 @@ INSTALLER_CONFIRM_RESET_MSG,"This will delete the installed base packs (media, i
 INSTALLER_TOAST_PACK_DELETED,Deleted pack: %s
 INSTALLER_TOAST_BASE_RESET,Base game packs have been removed.
 INSTALLER_ERR_DELETE_FAILED,Failed to delete pack: %s
-LAN_ROLE_RECEIVE,Receive Packs
-LAN_ROLE_SEND,Send Packs
-LAN_GUIDE_TITLE,Step-by-Step Wi-Fi Transfer Guide
-LAN_GUIDE_THIS_DEVICE,On This Device
-LAN_GUIDE_OTHER_DEVICE,On Second Device
-LAN_STEP_1_SHORT,Prepare Wi-Fi
-LAN_STEP_2_SHORT,Connect
-LAN_STEP_3_SHORT,Approve & Select
-LAN_STEP_4_SHORT,Transfer
-LAN_GUIDE_RECV_S1_THIS,"Keep both devices on the same Wi-Fi network, stay in 'Receive Packs', and wait for the Sender to appear below."
-LAN_GUIDE_RECV_S1_OTHER,"Open the Asset Installer on the device that already has the game installed, switch to 'LAN Transfer' -> 'Send Packs', and press 'Start Sharing'."
-LAN_GUIDE_RECV_S2_THIS,"Tap 'Connect' next to the discovered device, or type its IP:Port into Manual Connect."
-LAN_GUIDE_RECV_S2_OTHER,Watch for the incoming connection prompt and press 'Accept' to allow this device to read the pack list.
-LAN_GUIDE_RECV_S3_THIS,"Choose which packs to download (Base, HD, 4K, Languages). Already matching files are auto-skipped. Press 'Start Download'."
-LAN_GUIDE_RECV_S3_OTHER,Keep the app open while the Receiver chooses packs and starts the transfer.
-LAN_GUIDE_RECV_S4_THIS,"Downloading and verifying SHA-256 checksums. If Wi-Fi drops, reconnecting resumes automatically from the saved offset."
-LAN_GUIDE_RECV_S4_OTHER,Sending selected packs over local Wi-Fi. Keep the app open until the transfer completes.
-LAN_GUIDE_SEND_S1_THIS,Press 'Start Sharing' below to broadcast this device on your local Wi-Fi network.
-LAN_GUIDE_SEND_S1_OTHER,"Open the Asset Installer on the second device, switch to 'LAN Transfer', and stay in 'Receive Packs'."
-LAN_GUIDE_SEND_S2_THIS,"Wait for the Receiver to connect. If auto-discovery is blocked by your router, share the IP:Port shown below."
-LAN_GUIDE_SEND_S2_OTHER,Select this device in 'Devices on Local Wi-Fi' (or type the IP:Port manually) and press 'Connect'.
-LAN_GUIDE_SEND_S3_THIS,"Tap 'Accept' on the incoming request card below, then wait for the Receiver to pick which packs to download."
-LAN_GUIDE_SEND_S3_OTHER,"Once accepted, pick the desired packs (Base, HD, 4K, Languages) and press 'Start Download'."
-LAN_GUIDE_SEND_S4_THIS,Streaming packs over local Wi-Fi. Keep this screen open until all files are verified by the Receiver.
-LAN_GUIDE_SEND_S4_OTHER,"Receiving and verifying packs. Once finished, press 'Launch Game' to start playing."
-LAN_RADAR_TITLE,Devices on Local Wi-Fi
-LAN_RADAR_EMPTY,Searching local Wi-Fi for devices in 'Send Packs' mode... Make sure both devices are on the same network.
-LAN_BTN_REFRESH,Refresh
-LAN_MANUAL_TITLE,Manual Connect (Fallback if Auto-Discovery is Blocked)
-LAN_MANUAL_PLACEHOLDER,Enter Sender IP:Port (e.g. 192.168.1.42:54321)
-LAN_BTN_CONNECT,Connect
-LAN_BTN_DISCONNECT,Disconnect
-LAN_BTN_START_DOWNLOAD,Start Download
-LAN_BTN_START_SHARING,Start Sharing
-LAN_BTN_STOP_SHARING,Stop Sharing
-LAN_BTN_COPY_ADDR,Copy Address
-LAN_BTN_ACCEPT,Accept
-LAN_BTN_REJECT,Reject
-LAN_SEND_ADDR_LABEL,Local Address (for Manual Connect)
-LAN_SEND_NO_PACKS,No installed packs found on this device. Install from ISO or import .pck files first.
-LAN_SEND_PACKS_SUMMARY,Ready to share %d installed pack(s) (%s total).
-LAN_APPROVAL_TITLE,Incoming Connection Request
-LAN_APPROVAL_BODY,"%s (%s, %s) wants to view and download your installed game packs. Allow this connection?"
-LAN_CATALOG_TITLE,Available Packs on Sender
-LAN_CATALOG_SUMMARY,Selected: %d pack(s) (%s to download) · %d already matching (auto-skipped)
-LAN_PACKS_UNIT,packs
-LAN_TAG_NEW,New
-LAN_TAG_UPDATE,Update
-LAN_TAG_MATCHING,Already Installed
-LAN_TAG_RESUMED,Resumed from
-LAN_TAG_RESUME_PCT,Resume (%d%%)
-LAN_STATUS_LISTENING,Waiting for a Receiver device to connect on your Wi-Fi...
-LAN_STATUS_INCOMING_REQUEST,Incoming connection — tap Accept or Reject below.
-LAN_STATUS_PREPARING_CATALOG,Computing pack checksums for transfer catalog...
-LAN_STATUS_WAITING_RECEIVER_CHOICE,Connected · Waiting for Receiver to select packs...
-LAN_STATUS_SENDING,Sending packs to Receiver...
-LAN_STATUS_CONNECTING,Connecting to Sender...
-LAN_STATUS_WAIT_APPROVAL,Connected · Waiting for Sender to tap 'Accept'...
-LAN_STATUS_ANALYZING_CATALOG,Comparing Sender catalog with local packs...
-LAN_STATUS_TRANSFERRING,Transferring game packs over Wi-Fi...
-LAN_PHASE_HASHING,Preparing checksums (%d/%d)...
-LAN_PHASE_SENDING,Sending pack %d/%d
-LAN_PHASE_RECEIVING,Downloading pack %d/%d
-LAN_PHASE_VERIFYING,Verifying SHA-256 & PCK integrity: %s
-LAN_PROGRESS_METRICS,Overall: %.1f%% (%s / %s) · Speed: %s · Remaining: %s
-LAN_RESULT_SUCCESS,Transfer complete! %d pack(s) transferred (%s) · %d skipped.
-LAN_RESULT_ALL_UP_TO_DATE,All %d pack(s) are already up to date on this device!
-LAN_RESULT_CANCELLED,Transfer cancelled. Partial downloads are saved and will resume on reconnect.
-LAN_RESULT_FAILED,Transfer failed: %s
-LAN_ERR_INVALID_ADDR,Invalid address format. Use IP:Port (for example 192.168.1.42:54321).
-LAN_ERR_REJECTED,Connection was rejected by the Sender.
-LAN_ERR_TIMEOUT,Approval request timed out on the Sender.
-LAN_ERR_START_SERVER,Failed to start local transfer server.
-LAN_ERR_CONNECT_FAILED,Failed to connect to the specified device.
-LAN_TOAST_ADDR_COPIED,Copied address: %s
-LAN_NOTIF_SENDING_TITLE,Sending Packs Over Wi-Fi
-LAN_NOTIF_RECEIVING_TITLE,Receiving Packs Over Wi-Fi
-LAN_NOTIF_DONE_OK,LAN Pack Transfer Complete
-LAN_NOTIF_DONE_FAIL,LAN Pack Transfer Failed
-LAN_HELP_TITLE,Device Not Found? Troubleshooting
-LAN_HELP_BODY,"1) Ensure both devices are on the same Wi-Fi network (Guest Wi-Fi / AP isolation blocks local connections).  2) On Windows or Linux, allow OreImouto Re:Port through the firewall (UDP 47582 and local TCP).  3) If the device does not appear automatically, type the IP:Port shown on the Sender into Manual Connect.  4) If Wi-Fi drops mid-file, reconnect — partially downloaded packs automatically resume from the last saved offset."
+LAN_ROLE_RECEIVE,Получить пакеты
+LAN_ROLE_SEND,Отправить пакеты
+LAN_GUIDE_TITLE,Пошаговая инструкция передачи по Wi-Fi
+LAN_GUIDE_THIS_DEVICE,На этом устройстве
+LAN_GUIDE_OTHER_DEVICE,На втором устройстве
+LAN_STEP_1_SHORT,Подготовка сети
+LAN_STEP_2_SHORT,Подключение
+LAN_STEP_3_SHORT,Подтверждение и выбор
+LAN_STEP_4_SHORT,Передача
+LAN_GUIDE_RECV_S1_THIS,"Подключите оба устройства к одной сети Wi-Fi, оставайтесь во вкладке «Получить пакеты» и дождитесь появления Отправителя ниже."
+LAN_GUIDE_RECV_S1_OTHER,"Откройте установщик ресурсов на устройстве с установленной игрой, перейдите в «Передача по LAN» -> «Отправить пакеты» и нажмите «Начать раздачу»."
+LAN_GUIDE_RECV_S2_THIS,"Нажмите «Подключиться» рядом с найденным устройством или введите его адрес (IP:порт) вручную."
+LAN_GUIDE_RECV_S2_OTHER,"Дождитесь всплывающего запроса подключения и нажмите «Принять», чтобы разрешить чтение списка пакетов."
+LAN_GUIDE_RECV_S3_THIS,"Выберите пакеты для загрузки (база, HD, 4K, языки). Совпадающие файлы пропускаются автоматически. Нажмите «Начать загрузку»."
+LAN_GUIDE_RECV_S3_OTHER,"Не закрывайте приложение, пока Получатель выбирает пакеты и запускает передачу."
+LAN_GUIDE_RECV_S4_THIS,"Идёт загрузка и проверка SHA-256. При обрыве связи повторное подключение продолжит загрузку с сохранённого смещения."
+LAN_GUIDE_RECV_S4_OTHER,Идёт отправка выбранных пакетов по локальной сети. Не закрывайте приложение до завершения передачи.
+LAN_GUIDE_SEND_S1_THIS,"Нажмите «Начать раздачу» ниже, чтобы объявить это устройство в локальной сети."
+LAN_GUIDE_SEND_S1_OTHER,"Откройте установщик ресурсов на втором устройстве, перейдите в «Передача по LAN» и оставайтесь в режиме «Получить пакеты»."
+LAN_GUIDE_SEND_S2_THIS,"Дождитесь подключения Получателя. Если автопоиск заблокирован роутером, передайте показанный ниже адрес или QR-код."
+LAN_GUIDE_SEND_S2_OTHER,Выберите это устройство в списке «Устройства в локальной сети» (или введите адрес вручную) и нажмите «Подключиться».
+LAN_GUIDE_SEND_S3_THIS,"Нажмите «Принять» во всплывающем окне запроса подключения, затем дождитесь выбора пакетов на втором устройстве."
+LAN_GUIDE_SEND_S3_OTHER,"После подтверждения выберите нужные пакеты (база, HD, 4K, языки) и нажмите «Начать загрузку»."
+LAN_GUIDE_SEND_S4_THIS,"Идёт отправка пакетов по локальной сети. Не закрывайте этот экран, пока Получатель не проверит все файлы."
+LAN_GUIDE_SEND_S4_OTHER,"Идёт приём и проверка пакетов. После завершения нажмите «Запустить игру»."
+LAN_RADAR_TITLE,Устройства в локальной сети
+LAN_RADAR_EMPTY,"Поиск устройств в режиме «Отправить пакеты»... Убедитесь, что оба устройства в одной сети."
+LAN_BTN_REFRESH,Обновить
+LAN_MANUAL_TITLE,Ручное подключение (если автопоиск заблокирован)
+LAN_MANUAL_PLACEHOLDER,"IPv4, [IPv6] или имя хоста (напр. 192.168.1.42 или [2001:db8::1]:47583)"
+LAN_BTN_PASTE,Вставить
+LAN_QR_HINT,"Отсканируйте QR-код камерой телефона — приложение откроется и подключится автоматически."
+LAN_BTN_CONNECT,Подключиться
+LAN_BTN_DISCONNECT,Отключиться
+LAN_BTN_START_DOWNLOAD,Начать загрузку
+LAN_BTN_START_SHARING,Начать раздачу
+LAN_BTN_STOP_SHARING,Остановить раздачу
+LAN_BTN_COPY_ADDR,Копировать адрес
+LAN_BTN_ACCEPT,Принять
+LAN_BTN_REJECT,Отклонить
+LAN_SEND_ADDR_LABEL,Локальный адрес (для ручного подключения)
+LAN_SEND_NO_PACKS,Установленные пакеты не найдены. Сначала установите игру с ISO или импортируйте .pck файлы.
+LAN_SEND_PACKS_SUMMARY,Готово к отправке: %d пакет(ов) (всего %s).
+LAN_APPROVAL_TITLE,Входящий запрос подключения
+LAN_APPROVAL_BODY,"%s (%s, %s) запрашивает доступ к списку и загрузке установленных пакетов игры. Разрешить подключение?"
+LAN_CATALOG_TITLE,Доступные пакеты на Отправителе
+LAN_CATALOG_SUMMARY,Выбрано: %d пакет(ов) (%s к загрузке) · %d уже совпадает (пропущено)
+LAN_PACKS_UNIT,пак.
+LAN_TAG_NEW,Новый
+LAN_TAG_UPDATE,Обновление
+LAN_TAG_MATCHING,Уже установлен
+LAN_TAG_RESUMED,Продолжено с
+LAN_TAG_RESUME_PCT,Докачка (%d%%)
+LAN_STATUS_LISTENING,Ожидание подключения Получателя в вашей сети...
+LAN_STATUS_INCOMING_REQUEST,"Входящее подключение — ответьте в окне подтверждения."
+LAN_STATUS_PREPARING_CATALOG,Вычисление контрольных сумм пакетов для каталога...
+LAN_STATUS_WAITING_RECEIVER_CHOICE,Подключено · Ожидание выбора пакетов на Получателе...
+LAN_STATUS_SENDING,Отправка пакетов Получателю...
+LAN_STATUS_CONNECTING,Подключение к Отправителю...
+LAN_STATUS_WAIT_APPROVAL,Подключено · Ожидание подтверждения на Отправителе...
+LAN_STATUS_ANALYZING_CATALOG,Сравнение каталога Отправителя с локальными пакетами...
+LAN_STATUS_TRANSFERRING,Передача игровых пакетов по сети...
+LAN_PHASE_HASHING,Подготовка контрольных сумм (%d/%d)...
+LAN_PHASE_SENDING,Отправка пакета %d/%d
+LAN_PHASE_RECEIVING,Загрузка пакета %d/%d
+LAN_PHASE_VERIFYING,Проверка SHA-256 и целостности PCK: %s
+LAN_PROGRESS_METRICS,Всего: %.1f%% (%s / %s) · Скорость: %s · Осталось: %s
+LAN_RESULT_SUCCESS,Передача завершена! Передано пакетов: %d (%s) · Пропущено: %d.
+LAN_RESULT_ALL_UP_TO_DATE,Все пакеты (%d) уже актуальны на этом устройстве!
+LAN_RESULT_CANCELLED,Передача отменена. Частично загруженные файлы сохранены и докачаются при повторном подключении.
+LAN_RESULT_FAILED,Ошибка передачи: %s
+LAN_ERR_INVALID_ADDR,"Неверный адрес. Введите IPv4, [IPv6]:Port или имя хоста (порт по умолчанию — 47583)."
+LAN_ERR_LINK_LOCAL_IPV6,"Link-local адреса IPv6 (fe80::) не поддерживаются. Используйте IPv4 или глобальный/локальный IPv6 адрес, показанный на Отправителе."
+LAN_ERR_REJECTED,Подключение отклонено Отправителем.
+LAN_ERR_TIMEOUT,Истекло время ожидания подтверждения на Отправителе.
+LAN_ERR_START_SERVER,Не удалось запустить локальный сервер передачи.
+LAN_ERR_CONNECT_FAILED,Не удалось подключиться к указанному устройству.
+LAN_TOAST_ADDR_COPIED,Адрес скопирован: %s
+LAN_NOTIF_SENDING_TITLE,Отправка пакетов по Wi-Fi
+LAN_NOTIF_RECEIVING_TITLE,Загрузка пакетов по Wi-Fi
+LAN_NOTIF_DONE_OK,Передача пакетов по LAN завершена
+LAN_NOTIF_DONE_FAIL,Ошибка передачи пакетов по LAN
+LAN_HELP_TITLE,Устройство не найдено? Решение проблем
+LAN_HELP_BODY,"1) Убедитесь, что оба устройства в одной сети (гостевой Wi-Fi / изоляция клиентов блокирует передачу — в этом случае раздайте мобильную точку доступа).  2) На Windows или Linux разрешите OreImouto Re:Port в файрволе (UDP 47582 и TCP 47583).  3) Если автопоиск заблокирован, отсканируйте QR-код или введите IPv4, [IPv6] или имя хоста с Отправителя (порт 47583 можно не указывать).  4) Частично скачанные пакеты автоматически докачиваются при обрыве связи."
 FLOWMAP_NEXT_SCENE_HEADER,Следующая сцена
 FLOWMAP_UNEXPLORED_SCENE,Неизведанная сцена
 FLOWMAP_TWOSHOT_HEADER,Two-Shot диалог
@@ -1234,3 +1242,35 @@ BLOCK_GAME_BUFF_FAST_PADDLE,Быстр. платф.
 BLOCK_GAME_BUFF_MAGNET,Магнит
 BLOCK_GAME_BUFF_FAST_BALL,Быстр. мяч
 BLOCK_GAME_BUFF_BARRIER,Барьер ×%d
+SETTINGS_FPS_LIMIT_TITLE,Ограничение частоты кадров
+SETTINGS_FPS_LIMIT_DESC,Ограничить максимальный FPS под частоту экрана или для экономии заряда
+SETTINGS_FPS_AUTO,Авто (Гц экрана)
+SETTINGS_FPS_60,60 FPS
+SETTINGS_FPS_45,45 FPS
+SETTINGS_FPS_30,30 FPS
+SETTINGS_FPS_UNLIMITED,Без ограничений
+SETTINGS_MSAA_2D_TITLE,2D сглаживание (MSAA)
+SETTINGS_MSAA_2D_DESC,Сглаживание краёв векторных фигур (высокие значения повышают нагрузку на GPU)
+SETTINGS_MSAA_OFF,Выкл.
+SETTINGS_MSAA_2X,2×
+SETTINGS_MSAA_4X,4×
+SETTINGS_LOW_PROCESSOR_TITLE,Энергосберегающий режим простоя
+SETTINGS_LOW_PROCESSOR_DESC,Пропускать лишние перерисовки на статичных экранах для снижения нагрева и расхода батареи
+SETTINGS_BG_FPS_CAP_TITLE,Снижать FPS в фоне
+SETTINGS_BG_FPS_CAP_DESC,"Ограничивать частоту до 10 FPS, когда окно игры не в фокусе"
+SETTINGS_MENU_BLUR_TITLE,Размытие фона меню
+SETTINGS_MENU_BLUR_DESC,Применять эффект матового стекла за экранами паузы и настроек
+SETTINGS_AMBIENT_PARTICLES_TITLE,Частицы в главном меню
+SETTINGS_AMBIENT_PARTICLES_DESC,Отображать парящие декоративные частицы на титульном экране
+SETTINGS_UI_ANIMATIONS_TITLE,Анимации лент меню
+SETTINGS_UI_ANIMATIONS_DESC,Анимировать волновые ленты заголовков в настройках и галерее
+SETTINGS_LANG_TAG_NORMALIZED,Нормализован
+SETTINGS_LANG_TAG_NORMALIZED_TOOLTIP,Обнаружен фанатский патч в Base ISO. Скрипты Диска 1 автоматически нормализованы для полной совместимости с внешними языковыми пакетами.
+SETTINGS_LANG_TAG_PATCHED,Патч ISO
+SETTINGS_LANG_TAG_PATCHED_TOOLTIP,Обнаружен модифицированный неяпонский Base ISO. Внешние языковые пакеты рассчитаны на оригинальный японский UMD; несовпадающие сцены безопасно откатятся на текст из Base ISO.
+INSTALLER_STATUS_SUCCESS_NORMALIZED,Ресурсы игры установлены! Нормализовано %d фанатски пропатченных скриптов Диска 1 для совместимости с языковыми пакетами.
+INSTALLER_STATUS_SUCCESS_PATCHED,Ресурсы игры установлены! Обнаружен модифицированный Base ISO — несовпадающие сцены безопасно откатятся на текст из Base ISO при использовании внешних переводов.
+SETTINGS_ASSET_MANAGER_TITLE,Менеджер ресурсов
+SETTINGS_ASSET_MANAGER_DESC,"Установка, проверка, передача и управление пакетами ресурсов игры"
+SETTINGS_ASSET_MANAGER_BTN,Открыть менеджер
+SETTINGS_ASSET_MANAGER_INGAME_CONFIRM,"Открыть менеджер ресурсов? Несохранённый прогресс игры будет потерян."

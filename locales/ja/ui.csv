@@ -45,7 +45,7 @@ MENU_QUIT_MSG,ゲームを終了しますか？
 ABOUT_TITLE,作品情報
 ABOUT_SUBTITLE,非公式PC移植版
 ABOUT_SEC_INFO,概要
-ABOUT_INFO_DESC,Sony PSP用ソフト『俺の妹がこんなに可愛いわけがない ポータブル』をGodot 4.7エンジンでPC向けに移植した非公式ファンプロジェクト「OreImouto Re:Port」です。
+ABOUT_INFO_DESC,Sony PSP用ソフト『俺の妹がこんなに可愛いわけがない ポータブル』をGodot 4.8エンジンでPC向けに移植した非公式ファンプロジェクト「OreImouto Re:Port」です。
 ABOUT_SEC_BYOG,オリジナルリソース（BYOG）
 ABOUT_BYOG_DESC,本ゲームはBYOG（Bring-Your-Own-Game）方式を採用しています。画像・音声・Live2Dなどのリソースはすべて正規のUMDディスクイメージから展開されます。
 ABOUT_SEC_ENGINE,マルチメディアエンジン
@@ -87,6 +87,11 @@ SETTINGS_HL_TEXT_TITLE,既読テキスト強調
 SETTINGS_HL_TEXT_DESC,一度読んだ会話文の色を変えて表示する
 SETTINGS_TSUKKOMI_HD_TITLE,ツッコミフキダシ
 SETTINGS_TSUKKOMI_HD_DESC,低解像度のPSP素材の代わりに高解像度ベクターフキダシを使用
+SETTINGS_DANMAKU_TITLE,弾幕コメント
+SETTINGS_DANMAKU_DESC,ツッコミ会話中に流れるコメントを表示する
+SETTINGS_TSUKKOMI_HINTS_TITLE,ツッコミヒント
+SETTINGS_TSUKKOMI_HINTS_DESC,ツッコミ会話の判定後にGood/Badマークを表示する
+SETTINGS_TSUKKOMI_EXTRAS_LOCKED_HINT,いずれかのエンディングをクリアすると解放
 SETTINGS_PREVIEW_TEXT,はぁ……もうヘトヘトだよ……お兄ちゃん、ゲーム内の会話はこんな風に表示されるよ！
 SETTINGS_THEME_DISC1,ディスク1
 SETTINGS_THEME_DISC2,ディスク2
@@ -1070,7 +1075,7 @@ LAN_GUIDE_SEND_S1_THIS,Press 'Start Sharing' below to broadcast this device on y
 LAN_GUIDE_SEND_S1_OTHER,"Open the Asset Installer on the second device, switch to 'LAN Transfer', and stay in 'Receive Packs'."
 LAN_GUIDE_SEND_S2_THIS,"Wait for the Receiver to connect. If auto-discovery is blocked by your router, share the IP:Port shown below."
 LAN_GUIDE_SEND_S2_OTHER,Select this device in 'Devices on Local Wi-Fi' (or type the IP:Port manually) and press 'Connect'.
-LAN_GUIDE_SEND_S3_THIS,"Tap 'Accept' on the incoming request card below, then wait for the Receiver to pick which packs to download."
+LAN_GUIDE_SEND_S3_THIS,"Tap 'Accept' in the incoming connection popup, then wait for the Receiver to pick which packs to download."
 LAN_GUIDE_SEND_S3_OTHER,"Once accepted, pick the desired packs (Base, HD, 4K, Languages) and press 'Start Download'."
 LAN_GUIDE_SEND_S4_THIS,Streaming packs over local Wi-Fi. Keep this screen open until all files are verified by the Receiver.
 LAN_GUIDE_SEND_S4_OTHER,"Receiving and verifying packs. Once finished, press 'Launch Game' to start playing."
@@ -1078,7 +1083,9 @@ LAN_RADAR_TITLE,Devices on Local Wi-Fi
 LAN_RADAR_EMPTY,Searching local Wi-Fi for devices in 'Send Packs' mode... Make sure both devices are on the same network.
 LAN_BTN_REFRESH,Refresh
 LAN_MANUAL_TITLE,Manual Connect (Fallback if Auto-Discovery is Blocked)
-LAN_MANUAL_PLACEHOLDER,Enter Sender IP:Port (e.g. 192.168.1.42:54321)
+LAN_MANUAL_PLACEHOLDER,"IPv4, [IPv6], or hostname (e.g. 192.168.1.42 or [2001:db8::1]:47583)"
+LAN_BTN_PASTE,Paste
+LAN_QR_HINT,"Scan QR with phone camera to open the app and connect automatically."
 LAN_BTN_CONNECT,Connect
 LAN_BTN_DISCONNECT,Disconnect
 LAN_BTN_START_DOWNLOAD,Start Download
@@ -1101,7 +1108,7 @@ LAN_TAG_MATCHING,Already Installed
 LAN_TAG_RESUMED,Resumed from
 LAN_TAG_RESUME_PCT,Resume (%d%%)
 LAN_STATUS_LISTENING,Waiting for a Receiver device to connect on your Wi-Fi...
-LAN_STATUS_INCOMING_REQUEST,Incoming connection — tap Accept or Reject below.
+LAN_STATUS_INCOMING_REQUEST,"Incoming connection request — respond in the confirmation popup."
 LAN_STATUS_PREPARING_CATALOG,Computing pack checksums for transfer catalog...
 LAN_STATUS_WAITING_RECEIVER_CHOICE,Connected · Waiting for Receiver to select packs...
 LAN_STATUS_SENDING,Sending packs to Receiver...
@@ -1118,7 +1125,8 @@ LAN_RESULT_SUCCESS,Transfer complete! %d pack(s) transferred (%s) · %d skipped.
 LAN_RESULT_ALL_UP_TO_DATE,All %d pack(s) are already up to date on this device!
 LAN_RESULT_CANCELLED,Transfer cancelled. Partial downloads are saved and will resume on reconnect.
 LAN_RESULT_FAILED,Transfer failed: %s
-LAN_ERR_INVALID_ADDR,Invalid address format. Use IP:Port (for example 192.168.1.42:54321).
+LAN_ERR_INVALID_ADDR,"Invalid address. Enter IPv4, [IPv6]:Port, or hostname (port defaults to 47583)."
+LAN_ERR_LINK_LOCAL_IPV6,"Link-local IPv6 addresses (fe80::) are not supported. Use the IPv4 or global/local IPv6 address shown on the Sender."
 LAN_ERR_REJECTED,Connection was rejected by the Sender.
 LAN_ERR_TIMEOUT,Approval request timed out on the Sender.
 LAN_ERR_START_SERVER,Failed to start local transfer server.
@@ -1129,7 +1137,7 @@ LAN_NOTIF_RECEIVING_TITLE,Receiving Packs Over Wi-Fi
 LAN_NOTIF_DONE_OK,LAN Pack Transfer Complete
 LAN_NOTIF_DONE_FAIL,LAN Pack Transfer Failed
 LAN_HELP_TITLE,Device Not Found? Troubleshooting
-LAN_HELP_BODY,"1) Ensure both devices are on the same Wi-Fi network (Guest Wi-Fi / AP isolation blocks local connections).  2) On Windows or Linux, allow OreImouto Re:Port through the firewall (UDP 47582 and local TCP).  3) If the device does not appear automatically, type the IP:Port shown on the Sender into Manual Connect.  4) If Wi-Fi drops mid-file, reconnect — partially downloaded packs automatically resume from the last saved offset."
+LAN_HELP_BODY,"1) Ensure both devices are on the same network (Guest Wi-Fi / AP isolation blocks local transfers — use a mobile hotspot as a workaround).  2) On Windows or Linux, allow OreImouto Re:Port through the firewall (UDP 47582 and TCP 47583).  3) If auto-discovery is blocked, scan the QR code or enter the IPv4, [IPv6], or hostname shown on the Sender (port 47583 is optional).  4) Partially downloaded packs resume automatically if the connection drops."
 FLOWMAP_NEXT_SCENE_HEADER,Next Scene
 FLOWMAP_UNEXPLORED_SCENE,Unexplored Scene
 FLOWMAP_TWOSHOT_HEADER,Two-Shot Dialogue
@@ -1234,3 +1242,35 @@ BLOCK_GAME_BUFF_FAST_PADDLE,高速パドル
 BLOCK_GAME_BUFF_MAGNET,マグネット
 BLOCK_GAME_BUFF_FAST_BALL,高速ボール
 BLOCK_GAME_BUFF_BARRIER,バリア ×%d
+SETTINGS_FPS_LIMIT_TITLE,フレームレート上限
+SETTINGS_FPS_LIMIT_DESC,画面のリフレッシュレートに合わせて最大FPSを制限し、消費電力を抑えます
+SETTINGS_FPS_AUTO,自動 (画面Hz)
+SETTINGS_FPS_60,60 FPS
+SETTINGS_FPS_45,45 FPS
+SETTINGS_FPS_30,30 FPS
+SETTINGS_FPS_UNLIMITED,無制限
+SETTINGS_MSAA_2D_TITLE,2Dアンチエイリアス (MSAA)
+SETTINGS_MSAA_2D_DESC,ベクター図形の輪郭を滑らかにします（高い設定ほどGPU負荷が増加します）
+SETTINGS_MSAA_OFF,オフ
+SETTINGS_MSAA_2X,2×
+SETTINGS_MSAA_4X,4×
+SETTINGS_LOW_PROCESSOR_TITLE,省電力アイドルモード
+SETTINGS_LOW_PROCESSOR_DESC,静止画面での不要な再描画を省き、発熱とバッテリー消費を抑えます
+SETTINGS_BG_FPS_CAP_TITLE,非アクティブ時のFPS制限
+SETTINGS_BG_FPS_CAP_DESC,ゲームウィンドウがバックグラウンドにある間、フレームレートを10 FPSに制限します
+SETTINGS_MENU_BLUR_TITLE,メニュー背景のぼかし
+SETTINGS_MENU_BLUR_DESC,ポーズ画面や設定画面の背後にすりガラス風のぼかしを適用します
+SETTINGS_AMBIENT_PARTICLES_TITLE,メインメニューのパーティクル
+SETTINGS_AMBIENT_PARTICLES_DESC,タイトル画面に漂う環境パーティクルを表示します
+SETTINGS_UI_ANIMATIONS_TITLE,メニューリボンのアニメーション
+SETTINGS_UI_ANIMATIONS_DESC,設定画面やギャラリー画面のヘッダー波形リボンをアニメーション表示します
+SETTINGS_LANG_TAG_NORMALIZED,正規化済み
+SETTINGS_LANG_TAG_NORMALIZED_TOOLTIP,ファンパッチ済みのBase ISOを検出しました。外部言語パックと完全互換になるようDisc 1スクリプトを自動正規化しました。
+SETTINGS_LANG_TAG_PATCHED,パッチ済みISO
+SETTINGS_LANG_TAG_PATCHED_TOOLTIP,改変された非日本語Base ISOを検出しました。外部言語パックはオリジナル日本語UMD向けのため、一致しないシーンは安全にBase ISOのテキストへフォールバックします。
+INSTALLER_STATUS_SUCCESS_NORMALIZED,ゲームデータをインストールしました！外部言語パックとの互換性のため、パッチ済みDisc 1スクリプトを%d件正規化しました。
+INSTALLER_STATUS_SUCCESS_PATCHED,ゲームデータをインストールしました！改変Base ISOを検出しました — 外部言語パック使用時、一致しないシーンは安全にBase ISOのテキストへフォールバックします。
+SETTINGS_ASSET_MANAGER_TITLE,アセットマネージャー
+SETTINGS_ASSET_MANAGER_DESC,"オリジナルゲームパックのインストール、検証、転送、管理（BYOG）"
+SETTINGS_ASSET_MANAGER_BTN,マネージャーを開く
+SETTINGS_ASSET_MANAGER_INGAME_CONFIRM,"アセットマネージャーを開きますか？未保存の進行状況は失われます。"

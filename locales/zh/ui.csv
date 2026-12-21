@@ -45,7 +45,7 @@ MENU_QUIT_MSG,确定要退出游戏吗？
 ABOUT_TITLE,关于
 ABOUT_SUBTITLE,非官方PC移植版
 ABOUT_SEC_INFO,基本信息
-ABOUT_INFO_DESC,基于Godot 4.7引擎开发的索尼PSP《我的妹妹不可能这么可爱 便携版》非官方开源PC移植项目“OreImouto Re:Port”。
+ABOUT_INFO_DESC,基于Godot 4.8引擎开发的索尼PSP《我的妹妹不可能这么可爱 便携版》非官方开源PC移植项目“OreImouto Re:Port”。
 ABOUT_SEC_BYOG,原始游戏资源 (BYOG)
 ABOUT_BYOG_DESC,本游戏采用BYOG（自带游戏）模式运行。所有资源（图像、音频、Live2D模型）均直接从正版合法UMD光盘镜像中提取，不附带任何专有资产。
 ABOUT_SEC_ENGINE,多媒体引擎
@@ -87,6 +87,11 @@ SETTINGS_HL_TEXT_TITLE,高亮已读文本
 SETTINGS_HL_TEXT_DESC,为此前已阅读过的对话文本应用已读颜色标记
 SETTINGS_TSUKKOMI_HD_TITLE,吐槽气泡画质
 SETTINGS_TSUKKOMI_HD_DESC,使用清晰的高清矢量气泡替代原始 PSP 低分辨率资源
+SETTINGS_DANMAKU_TITLE,弹幕评论
+SETTINGS_DANMAKU_DESC,在吐槽对话场景中显示滚动弹幕评论
+SETTINGS_TSUKKOMI_HINTS_TITLE,吐槽提示
+SETTINGS_TSUKKOMI_HINTS_DESC,在吐槽对话判定后显示 Good/Bad 标记
+SETTINGS_TSUKKOMI_EXTRAS_LOCKED_HINT,完成任意结局后解锁
 SETTINGS_PREVIEW_TEXT,哈啊……已经精疲力竭了啦……哥哥，游戏里的对话就是这样显示的哦！
 SETTINGS_THEME_DISC1,光盘 1 主题风格
 SETTINGS_THEME_DISC2,光盘 2 主题风格
@@ -1070,7 +1075,7 @@ LAN_GUIDE_SEND_S1_THIS,Press 'Start Sharing' below to broadcast this device on y
 LAN_GUIDE_SEND_S1_OTHER,"Open the Asset Installer on the second device, switch to 'LAN Transfer', and stay in 'Receive Packs'."
 LAN_GUIDE_SEND_S2_THIS,"Wait for the Receiver to connect. If auto-discovery is blocked by your router, share the IP:Port shown below."
 LAN_GUIDE_SEND_S2_OTHER,Select this device in 'Devices on Local Wi-Fi' (or type the IP:Port manually) and press 'Connect'.
-LAN_GUIDE_SEND_S3_THIS,"Tap 'Accept' on the incoming request card below, then wait for the Receiver to pick which packs to download."
+LAN_GUIDE_SEND_S3_THIS,"Tap 'Accept' in the incoming connection popup, then wait for the Receiver to pick which packs to download."
 LAN_GUIDE_SEND_S3_OTHER,"Once accepted, pick the desired packs (Base, HD, 4K, Languages) and press 'Start Download'."
 LAN_GUIDE_SEND_S4_THIS,Streaming packs over local Wi-Fi. Keep this screen open until all files are verified by the Receiver.
 LAN_GUIDE_SEND_S4_OTHER,"Receiving and verifying packs. Once finished, press 'Launch Game' to start playing."
@@ -1078,7 +1083,9 @@ LAN_RADAR_TITLE,Devices on Local Wi-Fi
 LAN_RADAR_EMPTY,Searching local Wi-Fi for devices in 'Send Packs' mode... Make sure both devices are on the same network.
 LAN_BTN_REFRESH,Refresh
 LAN_MANUAL_TITLE,Manual Connect (Fallback if Auto-Discovery is Blocked)
-LAN_MANUAL_PLACEHOLDER,Enter Sender IP:Port (e.g. 192.168.1.42:54321)
+LAN_MANUAL_PLACEHOLDER,"IPv4, [IPv6], or hostname (e.g. 192.168.1.42 or [2001:db8::1]:47583)"
+LAN_BTN_PASTE,Paste
+LAN_QR_HINT,"Scan QR with phone camera to open the app and connect automatically."
 LAN_BTN_CONNECT,Connect
 LAN_BTN_DISCONNECT,Disconnect
 LAN_BTN_START_DOWNLOAD,Start Download
@@ -1101,7 +1108,7 @@ LAN_TAG_MATCHING,Already Installed
 LAN_TAG_RESUMED,Resumed from
 LAN_TAG_RESUME_PCT,Resume (%d%%)
 LAN_STATUS_LISTENING,Waiting for a Receiver device to connect on your Wi-Fi...
-LAN_STATUS_INCOMING_REQUEST,Incoming connection — tap Accept or Reject below.
+LAN_STATUS_INCOMING_REQUEST,"Incoming connection request — respond in the confirmation popup."
 LAN_STATUS_PREPARING_CATALOG,Computing pack checksums for transfer catalog...
 LAN_STATUS_WAITING_RECEIVER_CHOICE,Connected · Waiting for Receiver to select packs...
 LAN_STATUS_SENDING,Sending packs to Receiver...
@@ -1118,7 +1125,8 @@ LAN_RESULT_SUCCESS,Transfer complete! %d pack(s) transferred (%s) · %d skipped.
 LAN_RESULT_ALL_UP_TO_DATE,All %d pack(s) are already up to date on this device!
 LAN_RESULT_CANCELLED,Transfer cancelled. Partial downloads are saved and will resume on reconnect.
 LAN_RESULT_FAILED,Transfer failed: %s
-LAN_ERR_INVALID_ADDR,Invalid address format. Use IP:Port (for example 192.168.1.42:54321).
+LAN_ERR_INVALID_ADDR,"Invalid address. Enter IPv4, [IPv6]:Port, or hostname (port defaults to 47583)."
+LAN_ERR_LINK_LOCAL_IPV6,"Link-local IPv6 addresses (fe80::) are not supported. Use the IPv4 or global/local IPv6 address shown on the Sender."
 LAN_ERR_REJECTED,Connection was rejected by the Sender.
 LAN_ERR_TIMEOUT,Approval request timed out on the Sender.
 LAN_ERR_START_SERVER,Failed to start local transfer server.
@@ -1129,7 +1137,7 @@ LAN_NOTIF_RECEIVING_TITLE,Receiving Packs Over Wi-Fi
 LAN_NOTIF_DONE_OK,LAN Pack Transfer Complete
 LAN_NOTIF_DONE_FAIL,LAN Pack Transfer Failed
 LAN_HELP_TITLE,Device Not Found? Troubleshooting
-LAN_HELP_BODY,"1) Ensure both devices are on the same Wi-Fi network (Guest Wi-Fi / AP isolation blocks local connections).  2) On Windows or Linux, allow OreImouto Re:Port through the firewall (UDP 47582 and local TCP).  3) If the device does not appear automatically, type the IP:Port shown on the Sender into Manual Connect.  4) If Wi-Fi drops mid-file, reconnect — partially downloaded packs automatically resume from the last saved offset."
+LAN_HELP_BODY,"1) Ensure both devices are on the same network (Guest Wi-Fi / AP isolation blocks local transfers — use a mobile hotspot as a workaround).  2) On Windows or Linux, allow OreImouto Re:Port through the firewall (UDP 47582 and TCP 47583).  3) If auto-discovery is blocked, scan the QR code or enter the IPv4, [IPv6], or hostname shown on the Sender (port 47583 is optional).  4) Partially downloaded packs resume automatically if the connection drops."
 FLOWMAP_NEXT_SCENE_HEADER,Next Scene
 FLOWMAP_UNEXPLORED_SCENE,Unexplored Scene
 FLOWMAP_TWOSHOT_HEADER,Two-Shot Dialogue
@@ -1234,3 +1242,35 @@ BLOCK_GAME_BUFF_FAST_PADDLE,高速挡板
 BLOCK_GAME_BUFF_MAGNET,磁铁
 BLOCK_GAME_BUFF_FAST_BALL,高速球
 BLOCK_GAME_BUFF_BARRIER,护盾 ×%d
+SETTINGS_FPS_LIMIT_TITLE,帧率上限
+SETTINGS_FPS_LIMIT_DESC,限制最高帧率以匹配屏幕刷新率或节省电量
+SETTINGS_FPS_AUTO,自动（屏幕刷新率）
+SETTINGS_FPS_60,60 FPS
+SETTINGS_FPS_45,45 FPS
+SETTINGS_FPS_30,30 FPS
+SETTINGS_FPS_UNLIMITED,无限制
+SETTINGS_MSAA_2D_TITLE,2D 抗锯齿（MSAA）
+SETTINGS_MSAA_2D_DESC,平滑矢量图形边缘（数值越高 GPU 负载越大）
+SETTINGS_MSAA_OFF,关闭
+SETTINGS_MSAA_2X,2×
+SETTINGS_MSAA_4X,4×
+SETTINGS_LOW_PROCESSOR_TITLE,节能待机模式
+SETTINGS_LOW_PROCESSOR_DESC,在静态画面跳过多余重绘以降低发热和耗电
+SETTINGS_BG_FPS_CAP_TITLE,后台窗口限帧
+SETTINGS_BG_FPS_CAP_DESC,游戏窗口处于后台时将帧率限制为 10 FPS
+SETTINGS_MENU_BLUR_TITLE,菜单背景模糊
+SETTINGS_MENU_BLUR_DESC,在暂停与设置界面背后应用毛玻璃模糊效果
+SETTINGS_AMBIENT_PARTICLES_TITLE,主菜单环境粒子
+SETTINGS_AMBIENT_PARTICLES_DESC,在标题画面显示漂浮的环境微粒效果
+SETTINGS_UI_ANIMATIONS_TITLE,菜单丝带动画
+SETTINGS_UI_ANIMATIONS_DESC,在设置与画廊界面启用顶部波浪丝带动画
+SETTINGS_LANG_TAG_NORMALIZED,已规范化
+SETTINGS_LANG_TAG_NORMALIZED_TOOLTIP,检测到民间补丁版 Base ISO。已自动规范化 Disc 1 脚本，以完全兼容外部语言包。
+SETTINGS_LANG_TAG_PATCHED,补丁 ISO
+SETTINGS_LANG_TAG_PATCHED_TOOLTIP,检测到修改过的非日文 Base ISO。外部语言包面向原版日文 UMD；不匹配的场景将安全回退至 Base ISO 文本。
+INSTALLER_STATUS_SUCCESS_NORMALIZED,游戏资源安装完成！已规范化 %d 个补丁版 Disc 1 脚本以兼容外部语言包。
+INSTALLER_STATUS_SUCCESS_PATCHED,游戏资源安装完成！检测到修改版 Base ISO — 使用外部语言包时，不匹配的场景将安全回退至 Base ISO 文本。
+SETTINGS_ASSET_MANAGER_TITLE,资源管理器
+SETTINGS_ASSET_MANAGER_DESC,"安装、校验、传输或管理原版游戏资源包（BYOG）"
+SETTINGS_ASSET_MANAGER_BTN,打开资源管理器
+SETTINGS_ASSET_MANAGER_INGAME_CONFIRM,"打开资源管理器？未保存的游戏进度将会丢失。"
