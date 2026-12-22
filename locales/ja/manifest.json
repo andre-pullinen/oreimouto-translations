@@ -4,7 +4,7 @@
   "locale": "ja",
   "name": "日本語",
   "short": "JPN",
-  "version": "1.0.0",
+  "version": "1.0.4",
   "description": "Japanese UI localization package for OreImouto Re:Port. Original Japanese scenario, O.R.E., O.S.I.S., and gallery strings are available only when a legal Japanese UMD ISO is installed as the Base ISO.",
   "team": "AI",
   "translators": [
