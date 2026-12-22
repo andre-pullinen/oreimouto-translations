@@ -714,11 +714,11 @@ UPSCALER_PACK_STATUS_INSTALLED,Установлен (%s)
 UPSCALER_PACK_STATUS_NOT_INSTALLED,Не установлен
 UPSCALER_PRESET_TITLE,Пресет:
 UPSCALER_PRESET_STUDIO_HD,1080p Качество (AnimeSharpV4)
-UPSCALER_PRESET_STUDIO_HD_DESC,Студийное качество: бритвенно-четкий лайн-арт (AnimeSharpV4) для персонажей/CG и сохранение текстур окружения (UltraSharp).
+UPSCALER_PRESET_STUDIO_HD_DESC,"Студийное качество: бритвенно-чёткий лайн-арт и высокая детализация фонов, персонажей и CG за счёт двухпроходного AnimeSharpV4."
 UPSCALER_PRESET_FAST_HD,1080p Быстрый (AnimeSharp Fast)
 UPSCALER_PRESET_FAST_HD_DESC,Ускоренная архитектура PixelUnshuffle (~2.4x быстрее). Чистые контуры и высокая детализация при минимальных затратах времени.
 UPSCALER_PRESET_EXTREME_4K,4K Ultra HD (AnimeSharpV4)
-UPSCALER_PRESET_EXTREME_4K_DESC,Максимальное качество 4K. Двухпроходный каскад AnimeSharpV4 и UltraSharp до 3840×2160.
+UPSCALER_PRESET_EXTREME_4K_DESC,Максимальное качество 4K. Двухпроходный AnimeSharpV4 с быстрым дожатием AnimeVideoV3 x2 до 3840×2160.
 UPSCALER_BADGE_EXPERIMENTAL,[Экспериментально / 6GB+ ОЗУ]
 UPSCALER_RAM_REQUIREMENT_ERROR,Недоступно на данном устройстве: требуется минимум 6 ГБ ОЗУ
 UPSCALER_EXPERIMENTAL_WARNING,Внимание: Обработка с использованием архитектуры Transformer на мобильном процессоре требует значительного времени и энергии аккумулятора. Рекомендуется подключить устройство к зарядному устройству. Продолжить?

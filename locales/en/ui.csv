@@ -714,11 +714,11 @@ UPSCALER_PACK_STATUS_INSTALLED,Installed (%s)
 UPSCALER_PACK_STATUS_NOT_INSTALLED,Not Installed
 UPSCALER_PRESET_TITLE,Preset:
 UPSCALER_PRESET_STUDIO_HD,1080p Studio (AnimeSharpV4)
-UPSCALER_PRESET_STUDIO_HD_DESC,Studio quality: razor-sharp lineart (AnimeSharpV4) for characters/CG and natural texture preservation for backgrounds (UltraSharp).
+UPSCALER_PRESET_STUDIO_HD_DESC,"Studio quality: razor-sharp lineart and crisp details across backgrounds, characters, and CG using two-pass AnimeSharpV4."
 UPSCALER_PRESET_FAST_HD,1080p Fast (AnimeSharp Fast)
 UPSCALER_PRESET_FAST_HD_DESC,Accelerated PixelUnshuffle architecture (~2.4x faster). Clean edges and high detail with reduced processing time.
 UPSCALER_PRESET_EXTREME_4K,4K Ultra HD (AnimeSharpV4)
-UPSCALER_PRESET_EXTREME_4K_DESC,Maximum 4K quality. Two-pass AnimeSharpV4 and UltraSharp cascade up to 3840×2160.
+UPSCALER_PRESET_EXTREME_4K_DESC,Maximum 4K quality. Two-pass AnimeSharpV4 with fast AnimeVideoV3 x2 finishing up to 3840×2160.
 UPSCALER_BADGE_EXPERIMENTAL,[Highly Experimental / 6GB+ RAM]
 UPSCALER_RAM_REQUIREMENT_ERROR,Not Available on This Device: Requires at Least 6 GB of RAM
 UPSCALER_EXPERIMENTAL_WARNING,Warning: Running Vision Transformer inference on mobile CPU requires substantial time and battery power. Connecting to a charger is recommended. Continue?

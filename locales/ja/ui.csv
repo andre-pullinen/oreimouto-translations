@@ -714,11 +714,11 @@ UPSCALER_PACK_STATUS_INSTALLED,インストール済み (%s)
 UPSCALER_PACK_STATUS_NOT_INSTALLED,未インストール
 UPSCALER_PRESET_TITLE,プリセット:
 UPSCALER_PRESET_STUDIO_HD,1080p 高画質 (AnimeSharpV4)
-UPSCALER_PRESET_STUDIO_HD_DESC,スタジオ品質：キャラクター/CG向けの極限にシャープな輪郭線（AnimeSharpV4）と背景テクスチャの保持（UltraSharp）。
+UPSCALER_PRESET_STUDIO_HD_DESC,スタジオ品質：2パスAnimeSharpV4により、背景・キャラクター・CGのすべてで極限にシャープな輪郭線と高精細なディテールを実現。
 UPSCALER_PRESET_FAST_HD,1080p 高速 (AnimeSharp Fast)
 UPSCALER_PRESET_FAST_HD_DESC,PixelUnshuffle高速化アーキテクチャ（約2.4倍高速）。シャープな輪郭と高速処理を両立。
 UPSCALER_PRESET_EXTREME_4K,4K Ultra HD (AnimeSharpV4)
-UPSCALER_PRESET_EXTREME_4K_DESC,4K最高画質。AnimeSharpV4とUltraSharpの2パスカスケード処理（最大3840×2160）。
+UPSCALER_PRESET_EXTREME_4K_DESC,4K最高画質。2パスAnimeSharpV4と高速AnimeVideoV3 x2仕上げによる最大3840×2160アップスケール。
 UPSCALER_BADGE_EXPERIMENTAL,[実験的機能 / 6GB+ RAM]
 UPSCALER_RAM_REQUIREMENT_ERROR,この端末では利用不可：最低6GBのRAMが必要です
 UPSCALER_EXPERIMENTAL_WARNING,警告：モバイル端末でのTransformer処理は多大な時間とバッテリーを消費します。充電器に接続した状態での実行を推奨します。続行しますか？

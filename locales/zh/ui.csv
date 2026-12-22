@@ -714,11 +714,11 @@ UPSCALER_PACK_STATUS_INSTALLED,已安装 (%s)
 UPSCALER_PACK_STATUS_NOT_INSTALLED,未安装
 UPSCALER_PRESET_TITLE,画质预设:
 UPSCALER_PRESET_STUDIO_HD,1080p 录音棚级画质 (AnimeSharpV4)
-UPSCALER_PRESET_STUDIO_HD_DESC,工作站级画质：为角色立绘/CG带来极度锐利的线稿（AnimeSharpV4），同时保留背景细节质感（UltraSharp）。
+UPSCALER_PRESET_STUDIO_HD_DESC,工作站级画质：采用两遍 AnimeSharpV4，为背景、角色立绘与 CG 带来极度锐利的线稿与清晰细节。
 UPSCALER_PRESET_FAST_HD,1080p 高速模式 (AnimeSharp Fast)
 UPSCALER_PRESET_FAST_HD_DESC,PixelUnshuffle 加速架构（约提速2.4倍）。兼顾清晰轮廓与高速处理，显著缩短生成时间。
 UPSCALER_PRESET_EXTREME_4K,4K 超高清极致画质 (AnimeSharpV4)
-UPSCALER_PRESET_EXTREME_4K_DESC,4K 顶级画质。采用 AnimeSharpV4 与 UltraSharp 双重级联处理，最高分辨率达 3840×2160。
+UPSCALER_PRESET_EXTREME_4K_DESC,4K 顶级画质。采用两遍 AnimeSharpV4 搭配高速 AnimeVideoV3 x2 精修，最高分辨率达 3840×2160。
 UPSCALER_BADGE_EXPERIMENTAL,[实验性功能 / 需 6GB+ 内存]
 UPSCALER_RAM_REQUIREMENT_ERROR,当前设备暂不支持：最低需要 6 GB 内存
 UPSCALER_EXPERIMENTAL_WARNING,警告：在移动端 CPU 上运行 Vision Transformer 推理需要相当长的时间与电量消耗。建议连接充电器后继续执行。是否继续？
