@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-11-24T09:23:45Z",
+  "last_updated": "2026-12-22T20:21:31Z",
   "packages": [
     {
       "id": "lang_en",
@@ -21,14 +21,14 @@
         "EternalDreamer",
         "Rinjinbu Translations"
       ],
-      "version": "1.0.3",
+      "version": "1.0.4",
       "description": "Complete English translation for Ore no Imouto Portable (Disc 1 & Disc 2, ORE, OSIS and UI).",
       "progress": 100.0,
-      "total_lines": 37383,
-      "translated_lines": 37383,
-      "url": "https://github.com/andre-pullinen/oreimouto-translations/releases/download/v1.0.3/lang_en.pck",
-      "sha256": "dbac38ad39818ac49055c560df73867eb911cee8072952139884a8f4592d4fe7",
-      "size_bytes": 2473808,
+      "total_lines": 37352,
+      "translated_lines": 37352,
+      "url": "https://github.com/andre-pullinen/oreimouto-translations/releases/download/v1.0.4/lang_en.pck",
+      "sha256": "9062cf6f1a620ee8d3564c02f99de0b586ee3e9596ab184d18cb9ba3734e109f",
+      "size_bytes": 2535008,
       "tags": {},
       "tag_notes": {},
       "links": {
@@ -49,14 +49,14 @@
       "authors": [
         "AI Assisted"
       ],
-      "version": "1.0.0",
+      "version": "1.0.4",
       "description": "Japanese UI localization package for OreImouto Re:Port. Original Japanese scenario, O.R.E., O.S.I.S., and gallery strings are available only when a legal Japanese UMD ISO is installed as the Base ISO.",
       "progress": 0.0,
       "total_lines": 0,
       "translated_lines": 0,
-      "url": "https://github.com/andre-pullinen/oreimouto-translations/releases/download/v1.0.3/lang_ja.pck",
-      "sha256": "83e9c54ea51fa4e98d7ab8108c10ee65265186e03765334948e50c48e1cc1932",
-      "size_bytes": 53756,
+      "url": "https://github.com/andre-pullinen/oreimouto-translations/releases/download/v1.0.4/lang_ja.pck",
+      "sha256": "e1f89282f34efda02d926ad70efacfe601d599d1c3deb80cfc1c361a1da42ad9",
+      "size_bytes": 76860,
       "tags": {
         "ai": "UI文字列は**AI翻訳**によって作成されています。\n\nUI strings in this package were generated using **AI translation**.",
         "partial": "UIのみの翻訳パッケージです。\n\n- **シナリオ・O.R.E.・O.S.I.S.・BGM**などのゲーム内日本語テキストは、**日本語版のオリジナルディスク（ISO）**をインストールした場合のみ利用できます（BYOG）。\n\nUI-only pack: Japanese scenario/in-game text is available only when installed from a legal **Japanese UMD ISO**."
@@ -83,14 +83,14 @@
         "The_Almighty_D",
         "Elevation"
       ],
-      "version": "1.0.3",
+      "version": "1.0.4",
       "description": "Русский перевод для Ore no Imouto Portable (Диск 1 и Диск 2, OSIS и интерфейс).",
-      "progress": 84.53,
-      "total_lines": 37383,
-      "translated_lines": 31601,
-      "url": "https://github.com/andre-pullinen/oreimouto-translations/releases/download/v1.0.3/lang_ru.pck",
-      "sha256": "6a97b0f247f0c2962c80057689d11e361251eff1849f831841077f5b87baec27",
-      "size_bytes": 3516032,
+      "progress": 84.73,
+      "total_lines": 37352,
+      "translated_lines": 31650,
+      "url": "https://github.com/andre-pullinen/oreimouto-translations/releases/download/v1.0.4/lang_ru.pck",
+      "sha256": "603eb050c4b640575b0ecca292fcf53b38c5ccb195dcaee2ba5620f22606a928",
+      "size_bytes": 3551568,
       "tags": {
         "partial": "Общий прогресс: **84%**\n\n- **Диск 1**: переведён полностью\n- **Диск 2**: не переведены руты **Манами** и **Сэны**"
       },
@@ -141,14 +141,14 @@
         "気持い",
         "PSP吧汉化组"
       ],
-      "version": "1.0.3",
+      "version": "1.0.4",
       "description": "PSP平台《我的妹妹不可能这么可爱 便携版》Disc 1与Disc 2完整简体中文汉化包。由PSP吧汉化组、俺妹吧与游戏嗯蛋汉化联盟联合译制。",
       "progress": 100.0,
-      "total_lines": 37383,
-      "translated_lines": 37383,
-      "url": "https://github.com/andre-pullinen/oreimouto-translations/releases/download/v1.0.3/lang_zh_cn.pck",
-      "sha256": "582832e3446c53228bc3701d753e9000ae7ba984921f0b2a417034eb7d08bbd9",
-      "size_bytes": 18946584,
+      "total_lines": 37352,
+      "translated_lines": 37352,
+      "url": "https://github.com/andre-pullinen/oreimouto-translations/releases/download/v1.0.4/lang_zh_cn.pck",
+      "sha256": "53a7d605a5422ca4609ef098593621f486826bd2a520ce9e8bdacb3223317106",
+      "size_bytes": 19024552,
       "tags": {
         "beta": "当前版本为**测试版（Beta）**。\n\n- PC移植版**未经完整实机测试**\n- 游戏UI界面由**AI辅助翻译**"
       },
