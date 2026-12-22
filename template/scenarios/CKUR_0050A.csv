@@ -21,55 +21,54 @@ ID,SPEAKER,TEXT
 19,SPK_SAORI,It's all right. Please help Kuroneko-shi instead.
 20,SPK_KYOUSUKE,"Got it, leave it to me."
 21,SPK_SAORI,"You have my gratitude, Kyousuke-shi."
-22,,"Given Saori's personality, it must be rough on her if she's unable to do anything when something happens to her friends... Compared to others, she"
-23,,really treasures her friends.
-24,,"Myself, I hate when all I can do is show concern... And yet..."
-25,,"Nonetheless, I can't ask her to do more..."
-26,SPK_KYOUSUKE,Don't worry about it. You have to put yourself first.
-27,SPK_SAORI,It lightens my mood a bit to hear you say that.
-28,SPK_SAORI,"Now that I think about it, isn't Kiririn-shi related to this matter?"
-29,SPK_KYOUSUKE,She was feeling down about being ignored by Kuroneko.
-30,SPK_KYOUSUKE,"To be honest, I asked Kirino for advice before coming to you."
-31,SPK_SAORI,"Preposterous, you asking Kiririn-shi?"
-32,SPK_KYOUSUKE,"Yes, I asked her if I was being overly considerate and now Kuroneko thinks I'm creepy or something like that."
-33,SPK_KYOUSUKE,"But, from what she said, Kuroneko doesn't mind that at all. That's why she ordered me to resolve it myself."
-34,SPK_SAORI,"I see, I see. I understand."
-35,SPK_SAORI,"Then, there is only one conclusion."
-36,,"Right, that thing Kirino mentioned, I might as well ask Saori about it too."
-37,SPK_KYOUSUKE,"Say, do you know anything about Kuroneko and any important goal she might have?"
-38,SPK_SAORI,Well! I don't really...
-39,SPK_KYOUSUKE,"I see, I thought so..."
-40,SPK_SAORI,"Kyousuke-shi... Who told you about this ""important goal""?"
-41,SPK_KYOUSUKE,It was Kirino...
-42,SPK_SAORI,"I see, I see. So that's how it is."
-43,SPK_KYOUSUKE,What's the matter? Do you happen to know something?
-44,SPK_SAORI,"Not at all. Just that, did those words stick to your mind?"
-45,SPK_KYOUSUKE,"Y-Yeah... well, kind of."
-46,SPK_SAORI,Huhuhu...
-47,,What's with her weird laughter?
-48,SPK_SAORI,These matured brain cells of mine are telling me that it would be best to let you handle this situation by yourself.
-49,SPK_KYOUSUKE,Eh?
-50,SPK_SAORI,"Seeing as I cannot partake in this, all I can do is make wild guesses."
-51,SPK_KYOUSUKE,"Oh, well, I guess so..."
-52,SPK_SAORI,Then remain as you are and go all out with a bang!
-53,SPK_SAORI,...I'm sure Kuroneko-shi will be delighted if you put your step forward.
-54,SPK_KYOUSUKE,I don't get it.
-55,SPK_SAORI,We'll leave it at here for now. Let's talk about something else.
-56,SPK_KYOUSUKE,But regarding Kuroneko...
-57,SPK_SAORI,"Now now, maybe you'll agree after listening."
-58,SPK_SAORI,"While it is true that I have stuff to do, I promised Kuroneko-shi to meet her tomorrow."
-59,SPK_KYOUSUKE,Oh? What for?
-60,SPK_SAORI,We're going to buy art supplies for preparing doujinshi to be sold at Comiket.
-61,SPK_SAORI,"""It would be problematic if you ran out later, so how about going together?"" is what I told her."
-62,SPK_KYOUSUKE,Ahah...
-63,,As expected from Saori.
-64,SPK_KYOUSUKE,"In that case, allow me to go along with you."
-65,,This could be a chance for me to speak with Kuroneko.
-66,SPK_SAORI,"Hehehe, I thought you'd say that."
-67,SPK_KYOUSUKE,Then...
-68,SPK_SAORI,"Yeah, we would love to have you. We'll meet at Akihabara tomorrow then?"
-69,SPK_KYOUSUKE,Yeah! Thanks a lot!
-70,SPK_SAORI,"Don't mention it, I'll create the opportunity for you two to talk, so when that happens..."
-71,SPK_KYOUSUKE,No need to say more! I'll try and make the most use out of it!
-72,SPK_SAORI,"You must do your best, Kyousuke-shi, good fortune to you!"
-73,SPK_KYOUSUKE,...All right. Tomorrow is the showdown!
+22,,"Given Saori's personality, it must be rough on her if she's unable to do anything when something happens to her friends... Compared to others, she really treasures her friends."
+23,,"Myself, I hate when all I can do is show concern... And yet..."
+24,,"Nonetheless, I can't ask her to do more..."
+25,SPK_KYOUSUKE,Don't worry about it. You have to put yourself first.
+26,SPK_SAORI,It lightens my mood a bit to hear you say that.
+27,SPK_SAORI,"Now that I think about it, isn't Kiririn-shi related to this matter?"
+28,SPK_KYOUSUKE,She was feeling down about being ignored by Kuroneko.
+29,SPK_KYOUSUKE,"To be honest, I asked Kirino for advice before coming to you."
+30,SPK_SAORI,"Preposterous, you asking Kiririn-shi?"
+31,SPK_KYOUSUKE,"Yes, I asked her if I was being overly considerate and now Kuroneko thinks I'm creepy or something like that."
+32,SPK_KYOUSUKE,"But, from what she said, Kuroneko doesn't mind that at all. That's why she ordered me to resolve it myself."
+33,SPK_SAORI,"I see, I see. I understand."
+34,SPK_SAORI,"Then, there is only one conclusion."
+35,,"Right, that thing Kirino mentioned, I might as well ask Saori about it too."
+36,SPK_KYOUSUKE,"Say, do you know anything about Kuroneko and any important goal she might have?"
+37,SPK_SAORI,Well! I don't really...
+38,SPK_KYOUSUKE,"I see, I thought so..."
+39,SPK_SAORI,"Kyousuke-shi... Who told you about this ""important goal""?"
+40,SPK_KYOUSUKE,It was Kirino...
+41,SPK_SAORI,"I see, I see. So that's how it is."
+42,SPK_KYOUSUKE,What's the matter? Do you happen to know something?
+43,SPK_SAORI,"Not at all. Just that, did those words stick to your mind?"
+44,SPK_KYOUSUKE,"Y-Yeah... well, kind of."
+45,SPK_SAORI,Huhuhu...
+46,,What's with her weird laughter?
+47,SPK_SAORI,These matured brain cells of mine are telling me that it would be best to let you handle this situation by yourself.
+48,SPK_KYOUSUKE,Eh?
+49,SPK_SAORI,"Seeing as I cannot partake in this, all I can do is make wild guesses."
+50,SPK_KYOUSUKE,"Oh, well, I guess so..."
+51,SPK_SAORI,Then remain as you are and go all out with a bang!
+52,SPK_SAORI,...I'm sure Kuroneko-shi will be delighted if you put your step forward.
+53,SPK_KYOUSUKE,I don't get it.
+54,SPK_SAORI,We'll leave it at here for now. Let's talk about something else.
+55,SPK_KYOUSUKE,But regarding Kuroneko...
+56,SPK_SAORI,"Now now, maybe you'll agree after listening."
+57,SPK_SAORI,"While it is true that I have stuff to do, I promised Kuroneko-shi to meet her tomorrow."
+58,SPK_KYOUSUKE,Oh? What for?
+59,SPK_SAORI,We're going to buy art supplies for preparing doujinshi to be sold at Comiket.
+60,SPK_SAORI,"""It would be problematic if you ran out later, so how about going together?"" is what I told her."
+61,SPK_KYOUSUKE,Ahah...
+62,,As expected from Saori.
+63,SPK_KYOUSUKE,"In that case, allow me to go along with you."
+64,,This could be a chance for me to speak with Kuroneko.
+65,SPK_SAORI,"Hehehe, I thought you'd say that."
+66,SPK_KYOUSUKE,Then...
+67,SPK_SAORI,"Yeah, we would love to have you. We'll meet at Akihabara tomorrow then?"
+68,SPK_KYOUSUKE,Yeah! Thanks a lot!
+69,SPK_SAORI,"Don't mention it, I'll create the opportunity for you two to talk, so when that happens..."
+70,SPK_KYOUSUKE,No need to say more! I'll try and make the most use out of it!
+71,SPK_SAORI,"You must do your best, Kyousuke-shi, good fortune to you!"
+72,SPK_KYOUSUKE,...All right. Tomorrow is the showdown!

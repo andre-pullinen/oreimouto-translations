@@ -11,7 +11,7 @@ ID,SPEAKER,TEXT
 9,SPK_KIRINO,Do you even know the meaning of teamwork?
 10,SPK_KYOUSUKE,Don't take me for a fool! I know that much!
 11,SPK_KIRINO,Is that the attitude of someone who understands teamwork? You're just disrupting it.
-12,SPK_KYOUSUKE,I don't want to hear that from you!
+12,,I don't want to hear that from you!
 13,SPK_KIRINO,"I'm personally teaching you what teamwork is, so I'd like some gratitude."
 14,SPK_KYOUSUKE,Y-You...
 15,SPK_KYOUSUKE,......

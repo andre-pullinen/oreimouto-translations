@@ -77,20 +77,19 @@ ID,SPEAKER,TEXT
 75,SPK_AYASE,"However, I will not give up! One day, I will save Kirino from your evil clutches! I definitely won't lose to someone like you!"
 76,SPK_AYASE,"P.S. If you do anything indecent to Kirino, I'll kill you."
 77,SPK_KYOUSUKE,...So that's what it was.
-78,,"Having learned of Ayase's real intentions, if I think back to the contents of that mail... her complex feelings at the time could be seen in the contents"
-79,,of the mail.
-80,SPK_KYOUSUKE,Are you fine with that?
-81,,I dared to ask a rather vague question.
-82,SPK_AYASE,Yes. Since I've already realized it... it's the same. I can't lie to myself anymore.
-83,SPK_KYOUSUKE,...I see.
-84,SPK_AYASE,"I'm so very sorry! I have been so mean to you, Onii-san..."
-85,SPK_KYOUSUKE,It's okay. I did it because I wanted to. Don't let it bother you.
-86,SPK_KYOUSUKE,I'm sorry for lying to you.
-87,SPK_AYASE,...
-88,SPK_AYASE,...I still hate lies though.
-89,SPK_AYASE,"I guess... there are lies like this, too."
-90,,"And with that, the misunderstanding between Ayase and I was solved."
-91,,...That was easier than I would've expected.
-92,,"Given the right opportunity, the relationship between people can change greatly."
-93,,That's how my relationship to my little sister used to be.
-94,,"Because of this, my relationship with Ayase might have started to move forward."
+78,,"Having learned of Ayase's real intentions, if I think back to the contents of that mail... her complex feelings at the time could be seen in the contents of the mail."
+79,SPK_KYOUSUKE,Are you fine with that?
+80,,I dared to ask a rather vague question.
+81,SPK_AYASE,Yes. Since I've already realized it... it's the same. I can't lie to myself anymore.
+82,SPK_KYOUSUKE,...I see.
+83,SPK_AYASE,"I'm so very sorry! I have been so mean to you, Onii-san..."
+84,SPK_KYOUSUKE,It's okay. I did it because I wanted to. Don't let it bother you.
+85,SPK_KYOUSUKE,I'm sorry for lying to you.
+86,SPK_AYASE,...
+87,SPK_AYASE,...I still hate lies though.
+88,SPK_AYASE,"I guess... there are lies like this, too."
+89,,"And with that, the misunderstanding between Ayase and I was solved."
+90,,...That was easier than I would've expected.
+91,,"Given the right opportunity, the relationship between people can change greatly."
+92,,That's how my relationship to my little sister used to be.
+93,,"Because of this, my relationship with Ayase might have started to move forward."

@@ -52,47 +52,46 @@ ID,SPEAKER,TEXT
 50,,Can I honestly say she's my childhood friend...
 51,,But there's no other way to put it.
 52,,"No, wait, yesterday Manami and I started dating..."
-53,,"Though, for some reason Kirino gets angry as soon as Manami is mentioned. And thirty percent more unreasonable than normal.  If I don't carefully watch"
-54,,"my behavior here, it'll obviously end up being a bothersome situation."
-55,,"Hmmmnnn, what should I do..."
-56,SPK_KYOUSUKE,My girlfriend... I guess.
-57,SPK_KIRINO,......Huh?
-58,SPK_KYOUSUKE,"Like I said, my girlfriend."
-59,SPK_KIRINO,G-Girlfriend? That girl? Since when?
-60,SPK_KYOUSUKE,Hmm...
-61,SPK_KIRINO,Why aren't you answering...
-62,SPK_KYOUSUKE,"No, well..."
-63,SPK_KIRINO,"Ah! I get it, it's the punchline! That's riiight, that has to be it. Same with that hand holding yesterday too, right?!"
-64,SPK_KIRINO,"But honestly, your joke isn't making me laugh, so stop it, okay?"
-65,SPK_KYOUSUKE,That's not what I'm trying to do though...
-66,SPK_KIRINO,...You're saying it's not a lie?
-67,SPK_KYOUSUKE,"If I lied about it, how would you react?!"
-68,SPK_KIRINO,...What about my life counseling?
-69,SPK_KYOUSUKE,I'll manage that separately.
-70,SPK_KIRINO,"Ah, I see! Understood! Do whatever you want!!"
-71,SPK_KYOUSUKE,Eh?  Did I say something wrong?
-72,SPK_KIRINO,"Not really... With someone like you, I was just thinking that this plain girl is a perfect match!"
-73,SPK_KYOUSUKE,...Oh. So you're saying that you accept our relationship? Thanks!
-74,SPK_KIRINO,...Urgh!! What's up with you! No one said that! Disgusting! You're the worst!!
-75,SPK_KYOUSUKE,"Ah! Hey, Kirino!"
-76,,What's wrong with that girl...
-77,SPK_KYOUSUKE,Err.. Childhood friends?
-78,SPK_KIRINO,Oh...
-79,SPK_KYOUSUKE,What is it?
-80,SPK_KIRINO,"I was thinking, that's all you've got in the end."
-81,SPK_KYOUSUKE,What's that supposed to mean?
-82,SPK_KIRINO,"Nothing. When it's like this, I feel kinda sorry for that plain girl."
-83,SPK_KYOUSUKE,Huh?  That doesn't make any sense!
-84,SPK_KIRINO,"If you can't understand, then why not just stay that way?"
-85,SPK_KYOUSUKE,...What the hell?  You're the one who asked.
-86,SPK_KIRINO,"There's no problem with me asking you anything, is there?"
-87,SPK_KYOUSUKE,You...
-88,SPK_KIRINO,Out of my way. I'm heading off to school.
-89,SPK_MANAMI,"It sounds so lively, Kyou-chan... Have you finished getting ready?"
-90,SPK_KYOUSUKE,"Ah, yes, just now."
-91,SPK_KIRINO,"Still flirting with that plain girl, huh? Disgusting."
-92,SPK_KYOUSUKE,"Hey, don't be like that. Hurry up and go to school."
-93,SPK_KIRINO,Shut up! I'd go even if you didn't tell me to!
-94,SPK_KYOUSUKE,"...Really, can't you shut it with the screaming first thing in the morning?"
-95,SPK_KIRINO,"You're the one making all the noise! You get woken up by your childhood friend, and then it's like whatever!"
-96,SPK_MANAMI,"Y-You two? Let's get going to school, okay?"
+53,,"Though, for some reason Kirino gets angry as soon as Manami is mentioned. And thirty percent more unreasonable than normal.  If I don't carefully watch my behavior here, it'll obviously end up being a bothersome situation."
+54,,"Hmmmnnn, what should I do..."
+55,SPK_KYOUSUKE,My girlfriend... I guess.
+56,SPK_KIRINO,......Huh?
+57,SPK_KYOUSUKE,"Like I said, my girlfriend."
+58,SPK_KIRINO,G-Girlfriend? That girl? Since when?
+59,SPK_KYOUSUKE,Hmm...
+60,SPK_KIRINO,Why aren't you answering...
+61,SPK_KYOUSUKE,"No, well..."
+62,SPK_KIRINO,"Ah! I get it, it's the punchline! That's riiight, that has to be it. Same with that hand holding yesterday too, right?!"
+63,SPK_KIRINO,"But honestly, your joke isn't making me laugh, so stop it, okay?"
+64,SPK_KYOUSUKE,That's not what I'm trying to do though...
+65,SPK_KIRINO,...You're saying it's not a lie?
+66,SPK_KYOUSUKE,"If I lied about it, how would you react?!"
+67,SPK_KIRINO,...What about my life counseling?
+68,SPK_KYOUSUKE,I'll manage that separately.
+69,SPK_KIRINO,"Ah, I see! Understood! Do whatever you want!!"
+70,SPK_KYOUSUKE,Eh?  Did I say something wrong?
+71,SPK_KIRINO,"Not really... With someone like you, I was just thinking that this plain girl is a perfect match!"
+72,SPK_KYOUSUKE,...Oh. So you're saying that you accept our relationship? Thanks!
+73,SPK_KIRINO,...Urgh!! What's up with you! No one said that! Disgusting! You're the worst!!
+74,SPK_KYOUSUKE,"Ah! Hey, Kirino!"
+75,,What's wrong with that girl...
+76,SPK_KYOUSUKE,Err.. Childhood friends?
+77,SPK_KIRINO,Oh...
+78,SPK_KYOUSUKE,What is it?
+79,SPK_KIRINO,"I was thinking, that's all you've got in the end."
+80,SPK_KYOUSUKE,What's that supposed to mean?
+81,SPK_KIRINO,"Nothing. When it's like this, I feel kinda sorry for that plain girl."
+82,SPK_KYOUSUKE,Huh?  That doesn't make any sense!
+83,SPK_KIRINO,"If you can't understand, then why not just stay that way?"
+84,SPK_KYOUSUKE,...What the hell?  You're the one who asked.
+85,SPK_KIRINO,"There's no problem with me asking you anything, is there?"
+86,SPK_KYOUSUKE,You...
+87,SPK_KIRINO,Out of my way. I'm heading off to school.
+88,SPK_MANAMI,"It sounds so lively, Kyou-chan... Have you finished getting ready?"
+89,SPK_KYOUSUKE,"Ah, yes, just now."
+90,SPK_KIRINO,"Still flirting with that plain girl, huh? Disgusting."
+91,SPK_KYOUSUKE,"Hey, don't be like that. Hurry up and go to school."
+92,SPK_KIRINO,Shut up! I'd go even if you didn't tell me to!
+93,SPK_KYOUSUKE,"...Really, can't you shut it with the screaming first thing in the morning?"
+94,SPK_KIRINO,"You're the one making all the noise! You get woken up by your childhood friend, and then it's like whatever!"
+95,SPK_MANAMI,"Y-You two? Let's get going to school, okay?"
