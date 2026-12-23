@@ -279,15 +279,15 @@ INSTALLER_OPT_AUDIO_TITLE,オーディオ形式
 INSTALLER_OPT_AUDIO_STD,Opus 標準
 INSTALLER_OPT_AUDIO_STD_SUB,~0.9 GB
 INSTALLER_OPT_AUDIO_STD_BADGE,推奨
-INSTALLER_OPT_AUDIO_STD_DESC,"リップシンク事前計算済みの省容量パック (32–96 kbps Opus)。ほとんどの環境に推奨されます。"
+INSTALLER_OPT_AUDIO_STD_DESC,リップシンク事前計算済みの省容量パック (32–96 kbps Opus)。ほとんどの環境に推奨されます。
 INSTALLER_OPT_AUDIO_HIGH,Opus 高音質
 INSTALLER_OPT_AUDIO_HIGH_SUB,~1.3 GB
 INSTALLER_OPT_AUDIO_HIGH_BADGE,高音質
-INSTALLER_OPT_AUDIO_HIGH_DESC,"リップシンク事前計算済みの高音質設定 (64–160 kbps Opus)。パックサイズはやや大きくなります。"
+INSTALLER_OPT_AUDIO_HIGH_DESC,リップシンク事前計算済みの高音質設定 (64–160 kbps Opus)。パックサイズはやや大きくなります。
 INSTALLER_OPT_AUDIO_HCA,オリジナル HCA
 INSTALLER_OPT_AUDIO_HCA_SUB,~1.8 GB
 INSTALLER_OPT_AUDIO_HCA_BADGE,最速 · 無変換
-INSTALLER_OPT_AUDIO_HCA_DESC,"変換なしで最速インストールできるPSP原音。容量は大きくなり、リップシンクはリアルタイム処理になります。"
+INSTALLER_OPT_AUDIO_HCA_DESC,変換なしで最速インストールできるPSP原音。容量は大きくなり、リップシンクはリアルタイム処理になります。
 INSTALLER_SECTION_ACTIONS,3. 構築＆起動
 INSTALLER_SECTION_INFO,システム＆アセット情報
 INSTALLER_CONTENT_SUMMARY,"内容: 12のシナリオルート、6人のLive2Dモデル、約18,200ボイス、背景CG、イベントCG、BGM"
@@ -831,7 +831,7 @@ UPSCALER_BTN_BUILD_ALL,選択分を生成
 UPSCALER_BTN_BUILD_SHORT,生成
 UPSCALER_BTN_BUILD_MISSING,未生成のみ (%d)
 UPSCALER_ADVANCED_TITLE,高度なパイプライン
-UPSCALER_ADVANCED_DESC,"カスタムモデル・DeRing・マルチステージ"
+UPSCALER_ADVANCED_DESC,カスタムモデル・DeRing・マルチステージ
 UPSCALER_PRESET_TAG_TURBO,最速 · 約1-2分
 UPSCALER_PRESET_TAG_FAST,高速バランス
 UPSCALER_PRESET_TAG_STUDIO,おすすめ
@@ -1111,7 +1111,7 @@ LAN_BTN_REFRESH,Refresh
 LAN_MANUAL_TITLE,Manual Connect (Fallback if Auto-Discovery is Blocked)
 LAN_MANUAL_PLACEHOLDER,"IPv4, [IPv6], or hostname (e.g. 192.168.1.42 or [2001:db8::1]:47583)"
 LAN_BTN_PASTE,Paste
-LAN_QR_HINT,"Scan QR with phone camera to open the app and connect automatically."
+LAN_QR_HINT,Scan QR with phone camera to open the app and connect automatically.
 LAN_BTN_CONNECT,Connect
 LAN_BTN_DISCONNECT,Disconnect
 LAN_BTN_START_DOWNLOAD,Start Download
@@ -1134,7 +1134,7 @@ LAN_TAG_MATCHING,Already Installed
 LAN_TAG_RESUMED,Resumed from
 LAN_TAG_RESUME_PCT,Resume (%d%%)
 LAN_STATUS_LISTENING,Waiting for a Receiver device to connect on your Wi-Fi...
-LAN_STATUS_INCOMING_REQUEST,"Incoming connection request — respond in the confirmation popup."
+LAN_STATUS_INCOMING_REQUEST,Incoming connection request — respond in the confirmation popup.
 LAN_STATUS_PREPARING_CATALOG,Computing pack checksums for transfer catalog...
 LAN_STATUS_WAITING_RECEIVER_CHOICE,Connected · Waiting for Receiver to select packs...
 LAN_STATUS_SENDING,Sending packs to Receiver...
@@ -1152,7 +1152,7 @@ LAN_RESULT_ALL_UP_TO_DATE,All %d pack(s) are already up to date on this device!
 LAN_RESULT_CANCELLED,Transfer cancelled. Partial downloads are saved and will resume on reconnect.
 LAN_RESULT_FAILED,Transfer failed: %s
 LAN_ERR_INVALID_ADDR,"Invalid address. Enter IPv4, [IPv6]:Port, or hostname (port defaults to 47583)."
-LAN_ERR_LINK_LOCAL_IPV6,"Link-local IPv6 addresses (fe80::) are not supported. Use the IPv4 or global/local IPv6 address shown on the Sender."
+LAN_ERR_LINK_LOCAL_IPV6,Link-local IPv6 addresses (fe80::) are not supported. Use the IPv4 or global/local IPv6 address shown on the Sender.
 LAN_ERR_REJECTED,Connection was rejected by the Sender.
 LAN_ERR_TIMEOUT,Approval request timed out on the Sender.
 LAN_ERR_START_SERVER,Failed to start local transfer server.
@@ -1297,6 +1297,21 @@ SETTINGS_LANG_TAG_PATCHED_TOOLTIP,改変された非日本語Base ISOを検出�
 INSTALLER_STATUS_SUCCESS_NORMALIZED,ゲームデータをインストールしました！外部言語パックとの互換性のため、パッチ済みDisc 1スクリプトを%d件正規化しました。
 INSTALLER_STATUS_SUCCESS_PATCHED,ゲームデータをインストールしました！改変Base ISOを検出しました — 外部言語パック使用時、一致しないシーンは安全にBase ISOのテキストへフォールバックします。
 SETTINGS_ASSET_MANAGER_TITLE,アセットマネージャー
-SETTINGS_ASSET_MANAGER_DESC,"オリジナルゲームパックのインストール、検証、転送、管理（BYOG）"
+SETTINGS_ASSET_MANAGER_DESC,オリジナルゲームパックのインストール、検証、転送、管理（BYOG）
 SETTINGS_ASSET_MANAGER_BTN,マネージャーを開く
-SETTINGS_ASSET_MANAGER_INGAME_CONFIRM,"アセットマネージャーを開きますか？未保存の進行状況は失われます。"
+SETTINGS_ASSET_MANAGER_INGAME_CONFIRM,アセットマネージャーを開きますか？未保存の進行状況は失われます。
+SPLASH_PACK_MIGRATION_TITLE,ゲームパックを更新中 (v%d → v%d)...
+SPLASH_PACK_MIGRATION_SUBTITLE,初回のみの更新です。アプリを閉じないでください。
+SPLASH_PACK_MIGRATION_STEP_LIVE2D,Live2Dアセット構造を最適化中...
+SPLASH_PACK_MIGRATION_STEP_CROP,PSP背景フレームの余白をトリミング中...
+SPLASH_PACK_MIGRATION_STEP_MANIFEST,Live2Dマニフェストを再構築中...
+SPLASH_PACK_MIGRATION_STEP_COMMIT,更新されたパックを保存中...
+SPLASH_PACK_MIGRATION_STEP_MOUNT,アセットパックをマウント中...
+SPLASH_PACK_MIGRATION_STEP_GENERIC,アセット構造を更新中...
+TOAST_USER_DIR_MIGRATED,ユーザーデータを新しいフォルダ（kamishibai/oreimouto）へ移行しました。
+TOAST_USER_DIR_MIGRATION_FAILED,一部の旧ファイルを新しいデータフォルダへ移行できませんでした。
+TOAST_PACK_MIGRATION_SUCCESS,ゲームパックを v%d に更新しました。
+TOAST_PACK_MIGRATION_FAILED,ゲームパックの更新に失敗しました。
+INSTALLER_BTN_OPEN_DATA_FOLDER,データフォルダを開く
+INSTALLER_STORAGE_INFO_FMT,データ: %s  •  パック v%d  •  セーブ v%d
+INSTALLER_STORAGE_SCHEMA_FMT,パック v%d  •  セーブ v%d

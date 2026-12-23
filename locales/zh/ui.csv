@@ -279,15 +279,15 @@ INSTALLER_OPT_AUDIO_TITLE,音频格式
 INSTALLER_OPT_AUDIO_STD,Opus 标准
 INSTALLER_OPT_AUDIO_STD_SUB,~0.9 GB
 INSTALLER_OPT_AUDIO_STD_BADGE,推荐
-INSTALLER_OPT_AUDIO_STD_DESC,"预计算口型同步的紧凑资源包 (32–96 kbps Opus)。推荐用于大多数设备。"
+INSTALLER_OPT_AUDIO_STD_DESC,预计算口型同步的紧凑资源包 (32–96 kbps Opus)。推荐用于大多数设备。
 INSTALLER_OPT_AUDIO_HIGH,Opus 高音质
 INSTALLER_OPT_AUDIO_HIGH_SUB,~1.3 GB
 INSTALLER_OPT_AUDIO_HIGH_BADGE,高保真
-INSTALLER_OPT_AUDIO_HIGH_DESC,"预计算口型同步的更高音质 (64–160 kbps Opus)。资源包体积略大。"
+INSTALLER_OPT_AUDIO_HIGH_DESC,预计算口型同步的更高音质 (64–160 kbps Opus)。资源包体积略大。
 INSTALLER_OPT_AUDIO_HCA,原始 HCA
 INSTALLER_OPT_AUDIO_HCA_SUB,~1.8 GB
 INSTALLER_OPT_AUDIO_HCA_BADGE,最快 · 无损原音
-INSTALLER_OPT_AUDIO_HCA_DESC,"无转码最速安装并保留 PSP 原始音频。体积较大，改用实时口型同步。"
+INSTALLER_OPT_AUDIO_HCA_DESC,无转码最速安装并保留 PSP 原始音频。体积较大，改用实时口型同步。
 INSTALLER_SECTION_ACTIONS,3. 构建与启动
 INSTALLER_SECTION_INFO,系统与资源详情
 INSTALLER_CONTENT_SUMMARY,"包含内容：12条主线剧情路线、6位女主角Live2D模型、约18,200条语音、背景CG、事件CG与BGM"
@@ -831,7 +831,7 @@ UPSCALER_BTN_BUILD_ALL,生成所选材质包
 UPSCALER_BTN_BUILD_SHORT,生成
 UPSCALER_BTN_BUILD_MISSING,仅生成缺失 (%d)
 UPSCALER_ADVANCED_TITLE,高级管线
-UPSCALER_ADVANCED_DESC,"自定义模型、去振铃、多阶段"
+UPSCALER_ADVANCED_DESC,自定义模型、去振铃、多阶段
 UPSCALER_PRESET_TAG_TURBO,极速 · 约1-2分钟
 UPSCALER_PRESET_TAG_FAST,高速平衡
 UPSCALER_PRESET_TAG_STUDIO,推荐
@@ -1111,7 +1111,7 @@ LAN_BTN_REFRESH,Refresh
 LAN_MANUAL_TITLE,Manual Connect (Fallback if Auto-Discovery is Blocked)
 LAN_MANUAL_PLACEHOLDER,"IPv4, [IPv6], or hostname (e.g. 192.168.1.42 or [2001:db8::1]:47583)"
 LAN_BTN_PASTE,Paste
-LAN_QR_HINT,"Scan QR with phone camera to open the app and connect automatically."
+LAN_QR_HINT,Scan QR with phone camera to open the app and connect automatically.
 LAN_BTN_CONNECT,Connect
 LAN_BTN_DISCONNECT,Disconnect
 LAN_BTN_START_DOWNLOAD,Start Download
@@ -1134,7 +1134,7 @@ LAN_TAG_MATCHING,Already Installed
 LAN_TAG_RESUMED,Resumed from
 LAN_TAG_RESUME_PCT,Resume (%d%%)
 LAN_STATUS_LISTENING,Waiting for a Receiver device to connect on your Wi-Fi...
-LAN_STATUS_INCOMING_REQUEST,"Incoming connection request — respond in the confirmation popup."
+LAN_STATUS_INCOMING_REQUEST,Incoming connection request — respond in the confirmation popup.
 LAN_STATUS_PREPARING_CATALOG,Computing pack checksums for transfer catalog...
 LAN_STATUS_WAITING_RECEIVER_CHOICE,Connected · Waiting for Receiver to select packs...
 LAN_STATUS_SENDING,Sending packs to Receiver...
@@ -1152,7 +1152,7 @@ LAN_RESULT_ALL_UP_TO_DATE,All %d pack(s) are already up to date on this device!
 LAN_RESULT_CANCELLED,Transfer cancelled. Partial downloads are saved and will resume on reconnect.
 LAN_RESULT_FAILED,Transfer failed: %s
 LAN_ERR_INVALID_ADDR,"Invalid address. Enter IPv4, [IPv6]:Port, or hostname (port defaults to 47583)."
-LAN_ERR_LINK_LOCAL_IPV6,"Link-local IPv6 addresses (fe80::) are not supported. Use the IPv4 or global/local IPv6 address shown on the Sender."
+LAN_ERR_LINK_LOCAL_IPV6,Link-local IPv6 addresses (fe80::) are not supported. Use the IPv4 or global/local IPv6 address shown on the Sender.
 LAN_ERR_REJECTED,Connection was rejected by the Sender.
 LAN_ERR_TIMEOUT,Approval request timed out on the Sender.
 LAN_ERR_START_SERVER,Failed to start local transfer server.
@@ -1297,6 +1297,21 @@ SETTINGS_LANG_TAG_PATCHED_TOOLTIP,检测到修改过的非日文 Base ISO。外�
 INSTALLER_STATUS_SUCCESS_NORMALIZED,游戏资源安装完成！已规范化 %d 个补丁版 Disc 1 脚本以兼容外部语言包。
 INSTALLER_STATUS_SUCCESS_PATCHED,游戏资源安装完成！检测到修改版 Base ISO — 使用外部语言包时，不匹配的场景将安全回退至 Base ISO 文本。
 SETTINGS_ASSET_MANAGER_TITLE,资源管理器
-SETTINGS_ASSET_MANAGER_DESC,"安装、校验、传输或管理原版游戏资源包（BYOG）"
+SETTINGS_ASSET_MANAGER_DESC,安装、校验、传输或管理原版游戏资源包（BYOG）
 SETTINGS_ASSET_MANAGER_BTN,打开资源管理器
-SETTINGS_ASSET_MANAGER_INGAME_CONFIRM,"打开资源管理器？未保存的游戏进度将会丢失。"
+SETTINGS_ASSET_MANAGER_INGAME_CONFIRM,打开资源管理器？未保存的游戏进度将会丢失。
+SPLASH_PACK_MIGRATION_TITLE,正在更新游戏资源包 (v%d → v%d)...
+SPLASH_PACK_MIGRATION_SUBTITLE,仅需一次更新 — 请勿关闭应用。
+SPLASH_PACK_MIGRATION_STEP_LIVE2D,正在优化 Live2D 资源结构...
+SPLASH_PACK_MIGRATION_STEP_CROP,正在裁剪 PSP 背景黑边...
+SPLASH_PACK_MIGRATION_STEP_MANIFEST,正在重建 Live2D 清单...
+SPLASH_PACK_MIGRATION_STEP_COMMIT,正在保存更新后的资源包...
+SPLASH_PACK_MIGRATION_STEP_MOUNT,正在挂载资源包...
+SPLASH_PACK_MIGRATION_STEP_GENERIC,正在更新资源结构...
+TOAST_USER_DIR_MIGRATED,用户数据已迁移至新目录 kamishibai/oreimouto。
+TOAST_USER_DIR_MIGRATION_FAILED,部分旧文件未能迁移至新的数据目录。
+TOAST_PACK_MIGRATION_SUCCESS,游戏资源包已更新至 v%d。
+TOAST_PACK_MIGRATION_FAILED,游戏资源包更新失败。
+INSTALLER_BTN_OPEN_DATA_FOLDER,打开数据目录
+INSTALLER_STORAGE_INFO_FMT,数据: %s  •  资源包 v%d  •  存档 v%d
+INSTALLER_STORAGE_SCHEMA_FMT,资源包 v%d  •  存档 v%d
