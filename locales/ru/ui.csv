@@ -1011,7 +1011,7 @@ COND_GENERIC_CMP,%s %s %d
 SETTINGS_REBIND_SWAPPED,Поменяно местами с «%s»
 SETTINGS_HEADER_GAMEPAD,Геймпад
 SETTINGS_GAMEPAD_LAYOUT_TITLE,Кнопка подтверждения
-SETTINGS_GAMEPAD_LAYOUT_DESC,"Кнопка подтверждения на геймпаде (Авто: правая на Switch, нижняя на PlayStation/Xbox)"
+SETTINGS_GAMEPAD_LAYOUT_DESC,"Кнопка подтверждения на геймпаде (Авто: правая на Switch, нижняя на Steam Deck/PlayStation/Xbox)"
 SETTINGS_GAMEPAD_LAYOUT_AUTO,Авто
 SETTINGS_GAMEPAD_LAYOUT_SOUTH,Нижняя
 SETTINGS_GAMEPAD_LAYOUT_EAST,Правая
@@ -1315,3 +1315,32 @@ TOAST_PACK_MIGRATION_FAILED,Не удалось обновить игровые 
 INSTALLER_BTN_OPEN_DATA_FOLDER,Папка данных
 INSTALLER_STORAGE_INFO_FMT,Данные: %s  •  Паки v%d  •  Сохранения v%d
 INSTALLER_STORAGE_SCHEMA_FMT,Паки v%d  •  Сохранения v%d
+SETTINGS_FPS_90,90 FPS
+SETTINGS_FPS_40,40 FPS
+SETTINGS_GAMEPAD_GLYPH_TITLE,Иконки кнопок геймпада
+SETTINGS_GAMEPAD_GLYPH_DESC,Выберите стиль значков кнопок для отображения на экране
+SETTINGS_GAMEPAD_GLYPH_AUTO,Автоопределение
+SETTINGS_GAMEPAD_GLYPH_DECK,Steam Deck
+SETTINGS_GAMEPAD_GLYPH_XBOX,Xbox
+SETTINGS_GAMEPAD_GLYPH_PS,PlayStation
+SETTINGS_GAMEPAD_GLYPH_SWITCH,Nintendo Switch
+BLOCK_GAME_HELP_CONTROLS_GAMEPAD,"Платформа: левый стик / крестовина / A-D / ←-→ • Запуск / выбор: A (или Пробел) • Пауза: Start • Справка: Y • Назад: B"
+BLOCK_GAME_LAUNCH_HINT_GAMEPAD,Нажмите A для запуска
+INSTALLER_BOOKMARK_DOWNLOADS,Загрузки
+INSTALLER_BOOKMARK_HOME,Домашняя папка
+INSTALLER_BOOKMARK_SD,microSD
+INSTALLER_PACKS_LOCATION_TITLE,Папка хранения паков
+INSTALLER_PACKS_PATH_FREE_FMT,"%s  •  Свободно: %s"
+INSTALLER_BTN_CHANGE_FOLDER,Сменить папку...
+INSTALLER_BTN_RESET_FOLDER,Сбросить по умолчанию
+INSTALLER_PACKS_UNMOUNTED_WARNING,"Указанная папка паков сейчас недоступна или не примонтирована. Вставьте накопитель/microSD или сбросьте путь на стандартный."
+INSTALLER_PACKS_ENV_OVERRIDE_NOTE,Переопределено переменной окружения OREIMO_PACKS_DIR.
+INSTALLER_MOVE_PACKS_TITLE,Перенести паки игры?
+INSTALLER_MOVE_PACKS_MSG,"Перенести установленные паки игры в:\n%s"
+INSTALLER_BTN_MOVE_PACKS,Перенести паки
+INSTALLER_MOVING_PACKS_START,Подготовка к переносу паков...
+INSTALLER_MOVING_PACKS_PROGRESS,"Перенос паков (%d/%d): %s"
+INSTALLER_MOVE_PACKS_DONE,Паки игры успешно перенесены.
+INSTALLER_MOVE_PACKS_FAILED,"Не удалось перенести паки: %s"
+INSTALLER_PACKS_FOLDER_SWITCHED,Папка хранения паков обновлена.
+INSTALLER_PACKS_FOLDER_ERROR,"Не удалось использовать выбранную папку (ошибка %d)."

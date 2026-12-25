@@ -1010,7 +1010,7 @@ COND_GENERIC_CMP,%s %s %d
 SETTINGS_REBIND_SWAPPED,Swapped with %s
 SETTINGS_HEADER_GAMEPAD,Gamepad
 SETTINGS_GAMEPAD_LAYOUT_TITLE,Confirm Button
-SETTINGS_GAMEPAD_LAYOUT_DESC,"Gamepad button used to confirm (Auto: East on Switch, South on PlayStation/Xbox)"
+SETTINGS_GAMEPAD_LAYOUT_DESC,"Gamepad button used to confirm (Auto: East on Switch, South on Steam Deck/PlayStation/Xbox)"
 SETTINGS_GAMEPAD_LAYOUT_AUTO,Auto
 SETTINGS_GAMEPAD_LAYOUT_SOUTH,Bottom
 SETTINGS_GAMEPAD_LAYOUT_EAST,Right
@@ -1314,3 +1314,32 @@ TOAST_PACK_MIGRATION_FAILED,Failed to update game asset packs.
 INSTALLER_BTN_OPEN_DATA_FOLDER,Open Data Folder
 INSTALLER_STORAGE_INFO_FMT,Data: %s  •  Packs v%d  •  Saves v%d
 INSTALLER_STORAGE_SCHEMA_FMT,Packs v%d  •  Saves v%d
+SETTINGS_FPS_90,90 FPS
+SETTINGS_FPS_40,40 FPS
+SETTINGS_GAMEPAD_GLYPH_TITLE,Controller Button Prompts
+SETTINGS_GAMEPAD_GLYPH_DESC,Choose which button icons to display on screen
+SETTINGS_GAMEPAD_GLYPH_AUTO,Auto-Detect
+SETTINGS_GAMEPAD_GLYPH_DECK,Steam Deck
+SETTINGS_GAMEPAD_GLYPH_XBOX,Xbox
+SETTINGS_GAMEPAD_GLYPH_PS,PlayStation
+SETTINGS_GAMEPAD_GLYPH_SWITCH,Nintendo Switch
+BLOCK_GAME_HELP_CONTROLS_GAMEPAD,Move paddle with Left Stick / D-Pad / A-D / ←-→ • Launch / Confirm: A (or Space) • Pause: Start • Help: Y • Back: B
+BLOCK_GAME_LAUNCH_HINT_GAMEPAD,Press A to Launch
+INSTALLER_BOOKMARK_DOWNLOADS,Downloads
+INSTALLER_BOOKMARK_HOME,Home
+INSTALLER_BOOKMARK_SD,microSD
+INSTALLER_PACKS_LOCATION_TITLE,Packs Storage Folder
+INSTALLER_PACKS_PATH_FREE_FMT,%s  •  Free: %s
+INSTALLER_BTN_CHANGE_FOLDER,Change Folder...
+INSTALLER_BTN_RESET_FOLDER,Reset to Default
+INSTALLER_PACKS_UNMOUNTED_WARNING,Configured packs folder is not currently mounted or accessible. Insert your drive/microSD card or reset to the default location.
+INSTALLER_PACKS_ENV_OVERRIDE_NOTE,Overridden by OREIMO_PACKS_DIR environment variable.
+INSTALLER_MOVE_PACKS_TITLE,Move Game Packs?
+INSTALLER_MOVE_PACKS_MSG,Move installed game packs to:\n%s
+INSTALLER_BTN_MOVE_PACKS,Move Packs
+INSTALLER_MOVING_PACKS_START,Preparing to move packs...
+INSTALLER_MOVING_PACKS_PROGRESS,Moving packs (%d/%d): %s
+INSTALLER_MOVE_PACKS_DONE,Game packs moved successfully.
+INSTALLER_MOVE_PACKS_FAILED,Failed to move packs: %s
+INSTALLER_PACKS_FOLDER_SWITCHED,Packs storage folder updated.
+INSTALLER_PACKS_FOLDER_ERROR,Could not use selected folder (Error %d).
